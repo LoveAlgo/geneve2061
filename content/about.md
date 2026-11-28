@@ -17,7 +17,7 @@ The picture comes from Verity’s walk through Geneva in the first Grooters book
 >
 > “Of course!” exclaimed all the Grooters simultaneously.
 >
-> Grooters, Book 1, Part 17 “Sauna and Fondue”
+> Grooters Book 1, Part 17 “Sauna and Fondue”
 
 Read backwards, 2061 becomes 1602: the year of the Escalade, when Geneva fought off a surprise night attack by the Duke of Savoy’s troops and kept its independence as a Reformed city. Genevans still celebrate it every year in December.
 

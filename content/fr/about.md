@@ -17,7 +17,7 @@ L’image vient de la balade de Verity dans Genève, dans le premier livre des G
 >
 > — Bien sûr ! s’exclamèrent tous les Grooters simultanément.
 >
-> Grooters, Livre 1, partie 17 « Sauna et Fondue »
+> Grooters Livre 1, partie 17 « Sauna et Fondue »
 
 Lu à l’envers, 2061 devient 1602 : l’année de l’Escalade, quand Genève repoussa l’attaque surprise nocturne des troupes du duc de Savoie et préserva son indépendance de ville réformée. Les Genevois la célèbrent encore chaque année en décembre.
 
