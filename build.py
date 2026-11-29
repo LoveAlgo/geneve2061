@@ -17,6 +17,7 @@ from markupsafe import Markup, escape
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "_site"
+SITE_URL = "https://geneve2061.ch"  # used for sitemap.xml
 LANGS = ("fr", "en")
 PREFIX = {"fr": "", "en": "en/"}
 SECTION = {"fr": {"ideas": "idees", "about": "a-propos"}, "en": {"ideas": "ideas", "about": "about"}}
@@ -189,6 +190,8 @@ def main():
             return p + "grooters/"
         return p
 
+    written = []
+
     def write(lang, rel, template, alt, **ctx):
         depth = len([x for x in rel.split("/") if x])
         root = "../" * depth
@@ -205,6 +208,7 @@ def main():
             theme_url=lambda key: root + page_path(lang, "theme", key),
             idea_url=lambda i: root + page_path(lang, "idea", i["id"]),
             **ctx)
+        written.append(rel)
         target = OUT / rel / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(html, encoding="utf-8")
@@ -284,6 +288,15 @@ def main():
         meta["html"] = md(body)
         write(lang, page_path(lang, "grooters"), "grooters.html", page_path(other, "grooters"), nav="grooters",
               page_title=meta.get("title", "Grooters"), page=meta)
+
+    # Sitemap and robots.txt, so search engines find every page
+    urls = "".join(f"  <url><loc>{SITE_URL}/{rel}</loc></url>\n" for rel in written)
+    (OUT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n",
+        encoding="utf-8")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n",
+                                    encoding="utf-8")
 
     n_en = sum(1 for e, f in pairs if visible(e))
     n_fr = sum(1 for e, f in pairs if visible(f))
