@@ -53,10 +53,14 @@ precedents:
     laid down strict design rules for the 20 new buildings of its rebuilt old town, which opened in 2018,
     so that they would take up the typical elements of the old town and fit in with the 15 reconstructions.
   source_needed: false
-- place: Sweden
+- place: Switzerland
   text: >-
-    adopted a national architecture policy in 2018, whose aim, in the words of its national building agency,
-    is that quality and sustainability always take precedence over short-term financial interests.
+    published the Davos Baukultur Quality System in 2021, through its Federal Office of Culture, starting
+    from the idea that the quality of a place is not purely subjective but can be assessed. Beauty is
+    one of its eight criteria, stated plainly: “A place of high-quality Baukultur is beautiful.” Its questions
+    ask whether a place makes people feel at ease, whether they perceive it as beautiful, and whether
+    its beauty adds to their well-being. The tool is not yet binding, but it gives Geneva a Swiss, ready-made
+    basis for a positive beauty standard.
   source_needed: false
 patterns: []
 path:
@@ -118,14 +122,21 @@ sources:
     UK Government: response to the NPPF and National Model Design Code consultation (July 2021)
   url: >-
     https://www.gov.uk/government/consultations/national-planning-policy-framework-and-national-model-design-code-consultation-proposals/outcome/government-response-to-the-national-planning-policy-framework-and-national-model-design-code-consultation-proposals
-- title: 'DomRömer GmbH: the new DomRömer Quarter in Frankfurt'
-  url: https://domroemer.de/node/425
-- title: 'Boverket: With architecture and design we can create a better society'
+- title: >-
+    DomRömer: overview map of the reconstructions and new buildings of Frankfurt’s new old town (in German)
+  url: https://www.domroemer.de/ubersichtskarte
+- title: >-
+    Federal Office of Culture: Davos Baukultur Quality System, eight criteria for a high-quality Baukultur
+    (2021)
   url: >-
-    https://www.boverket.se/en/start/about-boverket/with-architecture-and-design-we-can-create-a-better-society/
+    https://www.bak.admin.ch/dam/bak/en/dokumente/baukultur/qualtaet/davos_baukultur_kurzbroschure.pdf.download.pdf/01-EN_DAVOS_BAUKULTUR_KURZBROSCHURE_WEB_210428.pdf
+- title: >-
+    Federal Office of Culture: FOC develops first-ever method of assessing quality of Baukultur (May 2021)
+  url: https://www.bak.admin.ch/bak/en/home/news/nsb-news.msg-id-83550.html
 notes: >-
   Background: Bridge Map section 4 (heritage standard, architects’ names, heritage lists including disliked
   buildings) and Rethink Everything (Rethink Architecture/Design: public art, no unemployment for a hundred
   years). Quote: Smaranda’s story of Belinda, Book 1 chapter 2061; the Plainpalais quote reused in the
-  2061 milestone.
+  2061 milestone. Sweden removed at Henrik’s request (2 Dec 2026): its 2018 policy speaks of a well-designed
+  living environment, not of beauty. Replaced by the Swiss Davos Baukultur Quality System.
 ---
