@@ -160,7 +160,7 @@ sources:
   - title: >-
       Federal Office of Culture: FOC develops first-ever method of assessing
       quality of Baukultur (May 2021)
-    url: https://www.bak.admin.ch/bak/en/home/news/nsb-news.msg-id-83550.html
+    url: https://www.bak.admin.ch/en/foc-develops-first-ever-method-of-assessing-quality-of-baukultur
 notes: >-
   Background: Bridge Map section 4 (heritage standard, architects’ names,
   heritage lists including disliked buildings) and Rethink Everything (Rethink
