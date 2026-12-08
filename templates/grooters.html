@@ -54,7 +54,7 @@
   var v=document.getElementById('trailer'); if(!v) return;
   v.querySelector('.video-play').addEventListener('click',function(){
     var f=document.createElement('iframe');
-    f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.id+'?autoplay=1&rel=0';
+    f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.id+'?autoplay=1&rel=0'+{{ (t.trailer_params or '') | tojson }};
     f.title={{ t.trailer_play | tojson }};
     f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
     f.allowFullscreen=true;

@@ -679,15 +679,41 @@ content:
   - name: title
     label: Title
     type: string
+  - name: trailer_id
+    label: YouTube video ID of the trailer (the part after youtu.be/)
+    type: string
+  - name: trailer_image
+    label: Trailer thumbnail (file name in assets/images)
+    type: string
+  - name: trailer_heading
+    label: Trailer name (read out by screen readers)
+    type: string
+  - name: trailer_caption
+    label: Text under the trailer
+    type: string
   - name: body
     label: Introduction
     type: rich-text
-  - name: hut_caption
-    label: Caption under the hut image
+  - name: gallery_heading
+    label: Heading above the images
     type: string
-  - name: crystal_caption
-    label: Caption under the Crystal of Love image
-    type: string
+  - name: gallery
+    label: Images
+    type: object
+    list: true
+    fields:
+    - name: image
+      label: File name in assets/images
+      type: string
+    - name: alt
+      label: Description for screen readers
+      type: string
+    - name: caption
+      label: Caption
+      type: string
+    - name: wide
+      label: Full width
+      type: boolean
 - name: site
   label: Site settings and footer (English)
   type: file

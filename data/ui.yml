@@ -92,7 +92,7 @@ en:
     - year: "2061"
       text: Verity walks through the Geneva of her dreams.
   side_series_title: The Grooters series
-  side_series_text: The books, the soundtrack and the Visual Companion, with images of the characters and scenes.
+  side_series_text: The books, upcoming films, soundtrack and Visual Companion, with images of the characters and scenes.
   side_series_button: Visit thegrooters.com
 
 fr:
@@ -149,6 +149,7 @@ fr:
   trailer_play: Lancer la bande-annonce des Grooters
   trailer_note: La vidéo ne se lance que si vous cliquez dessus, et elle est alors lue depuis YouTube.
   trailer_youtube: Voir sur YouTube
+  trailer_params: "&hl=fr&cc_lang_pref=fr&cc_load_policy=1"
   rainbow_alt: Le Jet d’Eau de Genève sous un double arc-en-ciel, avec un bateau à vapeur sur le lac
   levers: {Law: Loi, Culture: Culture, Investment: Investissement, Technology: Technologie, Research: Recherche}
   footer_disclaimer: Mentions légales
@@ -189,5 +190,5 @@ fr:
     - year: "2061"
       text: Verity se promène dans la Genève de ses rêves.
   side_series_title: La série des Grooters
-  side_series_text: Les livres, la bande originale et l’album visuel, avec des images des personnages et des scènes.
+  side_series_text: Les livres, les films à venir, la bande originale et l’album visuel, avec des images des personnages et des scènes.
   side_series_button: Visiter thegrooters.com
