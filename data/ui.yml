@@ -50,6 +50,9 @@ en:
   cover_alt: "Cover of Grooters, Book 1: the circle with the star on a yellow background"
   hut_alt: Six children relaxing on a sofa and on cushions in a wooden hut decorated with 1980s posters
   crystal_alt: A woman in a red qipao holding a glowing heart-shaped red crystal in front of old bookshelves
+  trailer_play: Play the Grooters trailer
+  trailer_note: The video starts only when you click it, and then plays from YouTube.
+  trailer_youtube: Watch on YouTube
   rainbow_alt: The Jet d’Eau in Geneva under a double rainbow, with a paddle steamer on the lake
   levers: {Law: Law, Culture: Culture, Investment: Investment, Technology: Technology, Research: Research}
   footer_disclaimer: Disclaimer
@@ -143,6 +146,9 @@ fr:
   cover_alt: "Couverture de Grooters, Livre 1 : le cercle avec l’étoile sur fond jaune"
   hut_alt: Six enfants détendus sur un canapé et sur des coussins dans une cabane en bois décorée d’affiches des années 1980
   crystal_alt: Une femme en qipao rouge tenant un cristal rouge lumineux en forme de cœur devant de vieilles étagères de livres
+  trailer_play: Lancer la bande-annonce des Grooters
+  trailer_note: La vidéo ne se lance que si vous cliquez dessus, et elle est alors lue depuis YouTube.
+  trailer_youtube: Voir sur YouTube
   rainbow_alt: Le Jet d’Eau de Genève sous un double arc-en-ciel, avec un bateau à vapeur sur le lac
   levers: {Law: Loi, Culture: Culture, Investment: Investissement, Technology: Technologie, Research: Recherche}
   footer_disclaimer: Mentions légales

@@ -3,6 +3,18 @@
 {% block main %}
 <div class="measure">
   <h1>{{ page.title }}</h1>
+  {% if page.trailer_id %}
+  <section class="g-trailer" aria-label="{{ page.trailer_heading }}">
+    <div class="video" id="trailer" data-id="{{ page.trailer_id }}">
+      <button type="button" class="video-play" aria-label="{{ t.trailer_play }}">
+        <img src="{{ root }}assets/images/{{ page.trailer_image }}" alt="" width="1280" height="720">
+        <span class="video-icon" aria-hidden="true"></span>
+      </button>
+      <noscript><a class="video-link" href="https://www.youtube.com/watch?v={{ page.trailer_id }}">{{ t.trailer_youtube }}</a></noscript>
+    </div>
+    <p class="video-note">{% if page.trailer_caption %}{{ page.trailer_caption }} {% endif %}{{ t.trailer_note }} <a href="https://youtu.be/{{ page.trailer_id }}" target="_blank" rel="noopener">{{ t.trailer_youtube }}</a></p>
+  </section>
+  {% endif %}
   <div class="g-intro">
     <img class="g-cover" src="{{ root }}assets/images/grooters-1-cover.jpg" alt="{{ t.cover_alt }}" width="700" height="1120">
     <div class="prose">{{ page.html | safe }}</div>
@@ -14,6 +26,17 @@
     <a class="dl" href="{{ root }}assets/downloads/{{ t.download_file }}" download>{{ t.download }}<small>{{ t.download_meta }}</small></a>
   </div>
 
+  {% if page.gallery %}
+  {% if page.gallery_heading %}<h2>{{ page.gallery_heading }}</h2>{% endif %}
+  <div class="g-gallery">
+    {% for g in page.gallery %}
+    <figure class="g-fig{% if g.wide %} g-wide{% endif %}">
+      <img src="{{ root }}assets/images/{{ g.image }}" alt="{{ g.alt }}" loading="lazy">
+      <figcaption>{{ g.caption }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+  {% else %}
   <figure class="g-fig">
     <img src="{{ root }}assets/images/young-grooters-hut.jpg" alt="{{ t.hut_alt }}" width="1400" height="1400" loading="lazy">
     <figcaption>{{ page.hut_caption }}</figcaption>
@@ -22,7 +45,23 @@
     <img src="{{ root }}assets/images/verity-crystal-of-love.jpg" alt="{{ t.crystal_alt }}" width="1045" height="1400" loading="lazy">
     <figcaption>{{ page.crystal_caption }}</figcaption>
   </figure>
+  {% endif %}
 
 </div>
+{% if page.trailer_id %}
+<script>
+(function(){
+  var v=document.getElementById('trailer'); if(!v) return;
+  v.querySelector('.video-play').addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.id+'?autoplay=1&rel=0';
+    f.title={{ t.trailer_play | tojson }};
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen=true;
+    v.innerHTML=''; v.appendChild(f); f.focus();
+  });
+})();
+</script>
+{% endif %}
 {% endblock %}
 {% block aside %}{{ side.series() }}{% endblock %}
