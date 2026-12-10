@@ -45,10 +45,12 @@ precedents:
 - place: Berlin
   text: >-
     has let the tenants of its six municipal housing companies, about 300,000 households, swap flats through
-    a shared online portal since September 2018, and both flats keep their existing rents. A family that
-    needs more room and an older couple whose children have left can simply exchange homes. Uptake was
-    slow at first: by mid-2019, only 19 swaps had succeeded, mainly because far more tenants wanted a
-    larger flat than a smaller one. Swapping needs personal advice and good conditions, not just a website.
+    a shared online portal since September 2018. Both households keep paying the rent per square metre
+    of the flat they move into, as the previous tenant did, so nobody pays a new-tenant price. A family
+    that needs more room and an older couple whose children have left can simply exchange homes. Uptake
+    was slow at first, with only 19 swaps by mid-2019, mainly because far more tenants wanted a larger
+    flat than a smaller one. It then grew to 158 swaps in 2019 and 193 in 2020: a modest start, which
+    shows that swapping needs personal advice and good conditions, not just a website.
   source_needed: false
 - place: Zurich
   text: >-
@@ -102,9 +104,18 @@ sources:
 - title: 'Canton of Geneva: “Envie”, brochure of the cantonal master plan 2030 (in French)'
   url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_00_BrochureEnvie_CE.pdf
 - title: >-
-    HOWOGE: the municipal housing companies’ swap portal goes online (September 2018, in German)
+    Berlin House of Representatives: written question 19/11792 on flat swaps in the municipal housing
+    companies, answer of 24 May 2022 (in German)
   url: >-
-    https://www.howoge.de/fileadmin/News/September-2018/PM_Vorstellung_Wohnungstauschportal_-final-.pdf
+    https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-11792.pdf
+- title: >-
+    Berlin House of Representatives: written question 18/27074 on flat swaps, with the number of swaps
+    per year, answer of 1 April 2021 (in German)
+  url: >-
+    https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/S18-27074.pdf
+- title: 'degewo: flat swapping, your way to a new home (in German)'
+  url: >-
+    https://www.degewo.de/fileadmin/user_upload/degewo/Service/Ratgeber/Downloads/degewo_Handout_Tauschportal_D_200421.pdf
 - title: 'Berliner Mieterverein: the swap portal falls short of expectations (in German)'
   url: https://www.berliner-mieterverein.de/?p=60585
 - title: 'Comparis: how to get a cooperative flat'

@@ -39,7 +39,7 @@ today_facts:
 - >-
   Shared space saves private space. Residents of Zurich’s Kalkbreite cooperative use about 33 m² each,
   and those of mehr als wohnen less than 32 m², against about 45 m² for the average Swiss resident, while
-  enjoying many more shared rooms.
+  enjoying many more shared rooms such as workspaces, guest rooms and large kitchens.
 precedents:
 - place: Denmark
   text: >-
@@ -94,9 +94,8 @@ sources:
 - title: 'swissinfo.ch: noise and laundry cause most conflict with neighbours (July 2020)'
   url: >-
     https://www.swissinfo.ch/eng/noise-and-laundry-cause-most-conflict-with-neighbours/45934720
-- title: 'City of Zurich: opening of the Kalkbreite building (2014, in German)'
-  url: >-
-    https://www.stadt-zuerich.ch/misc/de/mitteilungsarchiv/medienmitteilungen/2014/08/140823a.html
+- title: 'De Gruyter, Building Types Online: Kalkbreite, Zurich'
+  url: https://bdt.degruyter.com/?p=20487
 - title: >-
     Federal Office for Housing: mehr als wohnen, key figures of the Hunziker Areal (in German)
   url: https://www.bwo.admin.ch/dam/de/sd-web/YmrD3NxlCbYv/04_Handout-Haller.pdf

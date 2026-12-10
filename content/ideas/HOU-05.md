@@ -27,16 +27,24 @@ vision: >-
   social mask at home.
 quote_text: And people are so nice and friendly, smiling all the time.
 quote_cite: Grooters Book 1, Part 16 “2061”
-today_headline: About 9% of Geneva’s population feels lonely or isolated
+today_headline: >-
+  Half of Geneva’s population feels lonely at least sometimes, the highest share of all cantons surveyed
 today_detail: >-
-  The University Hospitals of Geneva found this share across all genders and ages in their Specchio population
-  study for 2025. Meanwhile, who lives next to whom is mostly left to chance: in Geneva’s participatory
-  cooperatives, for example, buying a share only gives access to a waiting list, not to a community of
-  one’s choice.
+  In 2022, 51.7% of Geneva’s population said they felt lonely sometimes, quite often or very often, against
+  42.3% in Switzerland as a whole: the highest share among the eighteen cantons with a large enough sample.
+  11.3% felt lonely quite often or very often, more than twice the 5.0% of 2002, and young people are
+  the most affected: two thirds of 15 to 34-year-olds feel lonely at least sometimes. Meanwhile, who lives
+  next to whom is mostly left to chance.
 today_source: >-
-  University Hospitals of Geneva (HUG), How is Geneva’s population doing in 2025? (Specchio study); Canton
-  of Geneva, applying for a subsidised cooperative home
+  Swiss Health Observatory (Obsan), La santé dans le canton de Genève, report 03/2025, based on the Swiss
+  Health Survey 2022
 today_facts:
+- >-
+  Figures on loneliness depend heavily on the question asked. Asked whether they feel lonely or isolated,
+  rather than how often, about 9% of Geneva’s population said yes in the HUG’s Specchio study of 2025.
+- >-
+  In Geneva’s participatory cooperatives, buying a share only gives access to a waiting list, not to a
+  community of one’s choice (Canton of Geneva).
 - >-
   In a 2017 survey, 64% of Swiss respondents said something about their neighbours bothered them, from
   noise and cigarette smoke to unfriendliness and nosiness (comparis.ch).
@@ -56,8 +64,8 @@ precedents:
   text: >-
     is home to the Kalkbreite cooperative, which opened in 2014 on top of a tram depot. Those who want
     to live there must meet clear criteria: no car, about 35 m² of living space per person, and a real
-    wish to have contact with other people. About 250 residents share a large household kitchen and canteen,
-    a roof garden and terraces.
+    wish to have contact with other people. About 240 residents moved in when it opened, and they share
+    a large household kitchen and canteen, a roof garden and terraces.
   source_needed: false
 patterns:
 - number: 37
@@ -99,6 +107,10 @@ view: |-
 sensitive: false
 sources:
 - title: >-
+    Swiss Health Observatory (Obsan): La santé dans le canton de Genève, report 03/2025 (in French)
+  url: >-
+    https://www.obsan.admin.ch/sites/default/files/2025-06/obsan_03_2025_rapport_ge.pdf
+- title: >-
     University Hospitals of Geneva (HUG): How is Geneva’s population doing in 2025? (in French)
   url: https://www.hug.ch/node/48158
 - title: 'Canton of Geneva: applying for a subsidised cooperative home (in French)'
@@ -126,9 +138,6 @@ sources:
 - title: 'SRF: a new piece of city on top of the tram depot (in German)'
   url: >-
     https://www.srf.ch/news/zuerich-schaffhausen-ein-neues-stueck-stadt-auf-dem-tramdepot
-- title: 'City of Zurich: opening of the Kalkbreite building (2014, in German)'
-  url: >-
-    https://www.stadt-zuerich.ch/misc/de/mitteilungsarchiv/medienmitteilungen/2014/08/140823a.html
 notes: >-
   Background: Rethink Everything (Rethink Communities: casting analogy, choosing our neighbours, social
   mask; Rethink Jobs: Apply for a Life, community database); Book 3 draft, Part 43 “Algo” (Love Thy Neighbour,
