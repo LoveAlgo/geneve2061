@@ -43,14 +43,14 @@ today_facts:
 precedents:
 - place: Denmark
   text: >-
-    built the world’s first modern cohousing community, Sættedammen, near Copenhagen in 1972. About 35
-    households share a common house and eat dinner together every day, and more than fifty years later
-    it is still a lively community of several generations. Denmark now has about 400 cohousing communities
-    of all kinds, with some 10,000 homes, and at least 1% of Danes live in cohousing.
+    built the world’s first modern cohousing community, Sættedammen, at Hammersholt north of Copenhagen,
+    in 1972. Its 27 households share a common house and eat dinner together every day, and more than fifty
+    years later it is still a lively community of several generations. Denmark now has about 400 cohousing
+    communities of all kinds, with some 10,000 homes, and an estimated 1% or more of Danes live in cohousing.
   source_needed: false
 - place: Zurich
   text: >-
-    has the Hunziker Areal of the cooperative mehr als wohnen, where about 1,200 people have lived since
+    has the Hunziker Areal of the cooperative mehr als wohnen, where about 1,300 people have lived since
     2015 in 13 buildings. Alongside family flats, it offers “cluster” flats where small private units
     share a large kitchen and living room, plus a music room, a meditation room, a sauna, guest rooms
     and extra “joker” rooms that residents can rent when they need them.

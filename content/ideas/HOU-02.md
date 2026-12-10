@@ -48,13 +48,23 @@ today_facts:
   sharply because of demand from cross-border workers, which makes housing harder to afford for local
   people earning French salaries.
 precedents:
-- place: Denmark and Sweden
+- place: Baarle (Belgium and the Netherlands)
   text: >-
-    agreed when they built the Øresund Bridge, opened in 2000, to create a single region with a common
-    labour and housing market. Many Danes moved to Sweden for cheaper housing, and today more than 90%
-    of the region’s cross-border workers live in Sweden and work in Denmark. The bridge removed the physical
-    barrier, but differences in wages, currencies and housing prices still shape where people live: the
-    same lesson as in Geneva.
+    is one village of about 9,000 people made of two communes, Belgian Baarle-Hertog and Dutch Baarle-Nassau,
+    with the border criss-crossing its streets, shops and even houses. Each house belongs to the country
+    of its front door, and where the border runs through the front door, the house simply has two addresses.
+    The two communes share a cultural centre with a combined library, and their police work from the same
+    office. Baarle shows that people can live together across a border every day. It also shows that tax
+    differences still matter: some residents have moved their front door into the other country to pay
+    less tax.
+  source_needed: false
+- place: Haparanda and Tornio (Sweden and Finland)
+  text: >-
+    face each other across the Torne river and have worked together officially since 1987. Together they
+    form a twin city of about 32,000 inhabitants, with a shared travel centre, a shared museum since 2014
+    and a new common town centre built on the border itself. Many residents speak both Swedish and Finnish,
+    and the European Union often cites the twin city as one of the most advanced examples of cross-border
+    cooperation.
   source_needed: false
 - place: Switzerland and the European Union
   text: >-
@@ -92,7 +102,8 @@ questions:
   Who should pay for the housing, schools and transport used on the French side by people who work in
   Geneva?
 - >-
-  What can the Grand Genève learn from other cross-border regions, such as Øresund, Basel or Luxembourg?
+  What can the Grand Genève learn from other border regions, such as Haparanda and Tornio, Baarle, Basel
+  or Luxembourg?
 view: |-
   Borders limit our freedom. Where we are allowed to live still depends on a passport or a residence permit, and in the Grand Genève it also depends on salaries, taxes and currencies that differ from one side of a line to the other.
 
@@ -116,12 +127,18 @@ sources:
 - title: 'Le Temps: moving back to Switzerland, but where to live? (in French)'
   url: >-
     https://www.letemps.ch/suisse/geneve/rentrer-en-suisse-mais-pour-loger-ou-ces-genevois-frontaliers-qui-font-face-a-des-vents-contraires
-- title: 'OECD: Cross-border work in the Greater Copenhagen Region'
+- title: 'Wikipedia: Baarle'
+  url: https://en.wikipedia.org/wiki/Baarle
+- title: 'The Brussels Times: the house with a border running through the front door'
   url: >-
-    https://www.oecd.org/en/publications/mobility-and-integrated-labour-markets-for-third-country-nationals-in-greater-copenhagen_ba2a4777-en/full-report/executive-summary_2410e5fa.html
-- title: 'Øresundsbron: The Øresund Bridge and its region (2015)'
+    https://www.brusselstimes.com/1987760/hidden-belgium-the-house-with-a-border-running-through-the-front-door
+- title: >-
+    European Commission, Futurium: twin cities as a tool for social and economic cohesion, the Haparanda-Tornio
+    case
   url: >-
-    https://data.oresundsbron.com/cms/download/The%20%C3%98resund%20Bridge%20and%20its%20Region%202015.pdf
+    https://futurium.ec.europa.eu/en/border-focal-point-network/good-practices/twin-cities-tool-improving-social-and-economic-cohesion-haparanda-tornio-case
+- title: 'City of Tornio: cross-border cooperation'
+  url: https://tornio.fi/?p=17016
 notes: >-
   Background: Rethink Everything (Rethink Freedom: border controls, where you are allowed to live); United
   Cultures; Book 1 Part 16 (Boss: we cannot close the borders, change the whole world). Grand Genève vision:

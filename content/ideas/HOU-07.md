@@ -44,16 +44,17 @@ today_facts:
 precedents:
 - place: Berlin
   text: >-
-    has let the 300,000 tenants of its six municipal housing companies swap flats through a shared online
-    portal since September 2018, for example when a flat has become too large after the children have
-    left. Uptake has been slower than hoped, showing that swapping needs personal advice and good conditions,
-    not just a website.
+    has let the tenants of its six municipal housing companies, about 300,000 households, swap flats through
+    a shared online portal since September 2018, and both flats keep their existing rents. A family that
+    needs more room and an older couple whose children have left can simply exchange homes. Uptake was
+    slow at first: by mid-2019, only 19 swaps had succeeded, mainly because far more tenants wanted a
+    larger flat than a smaller one. Swapping needs personal advice and good conditions, not just a website.
   source_needed: false
 - place: Zurich
   text: >-
-    applies a simple rule in its municipal flats and in many cooperatives: the number of rooms minus one
-    gives the minimum number of residents. When a household shrinks, many cooperatives ask it to move
-    to a smaller flat, so that large flats go to the families who need them.
+    applies a simple rule of thumb in many cooperatives: the number of rooms minus one gives the minimum
+    number of residents. When a household shrinks, cooperatives often ask it to move to a smaller flat,
+    so that large flats go to the families who need them.
   source_needed: false
 patterns:
 - number: 35
@@ -98,16 +99,14 @@ sources:
 - title: >-
     Cantonal Statistics Office (OCSTAT): rents in the canton of Geneva in 2026, infographic (in French)
   url: https://statistique.ge.ch/statistique/infographies/05/05_04/Info_Loyers.pdf
-- title: 'Canton of Geneva: Plan directeur cantonal 2030 (in French)'
-  url: https://www.ge.ch/plandirecteur2030
+- title: 'Canton of Geneva: “Envie”, brochure of the cantonal master plan 2030 (in French)'
+  url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_00_BrochureEnvie_CE.pdf
 - title: >-
     HOWOGE: the municipal housing companies’ swap portal goes online (September 2018, in German)
   url: >-
     https://www.howoge.de/fileadmin/News/September-2018/PM_Vorstellung_Wohnungstauschportal_-final-.pdf
 - title: 'Berliner Mieterverein: the swap portal falls short of expectations (in German)'
   url: https://www.berliner-mieterverein.de/?p=60585
-- title: 'City of Zurich: rental conditions for city flats (in German)'
-  url: https://www.stadt-zuerich.ch/web/de/lebenslagen/wohnen/mietbedingungen.html
 - title: 'Comparis: how to get a cooperative flat'
   url: https://en.comparis.ch/immobilien/wohnungssuche/genossenschaftswohnung
 notes: >-

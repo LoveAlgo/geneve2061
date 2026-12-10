@@ -59,7 +59,7 @@ precedents:
     maps ecovillages and community projects worldwide on ecovillage.org, so that people looking for a
     different way of life can find places that share their values.
   source_needed: false
-- place: Placealgo (Geneva)
+- place: Placealgo
   text: >-
     is the author’s own research project. It calculates how compatible a person’s name is with the places
     they are considering moving to, and adds a questionnaire on their personal connection to each place.
@@ -125,7 +125,7 @@ sources:
   url: https://pubmed.ncbi.nlm.nih.gov/11999918/
 - title: >-
     Simonsohn: Spurious? Name similarity effects in marriage, job and moving decisions (2011)
-  url: https://repository.upenn.edu/oid_papers/233
+  url: https://core.ac.uk/download/132271558.pdf
 - title: 'Placealgo: find your place to settle'
   url: https://placealgo.com
 - title: 'Foundation for Intentional Communities: directory'

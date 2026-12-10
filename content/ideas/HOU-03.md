@@ -105,8 +105,8 @@ view: |-
   The fact that some countries need special courts just for disputes between landlords and tenants should be a red flag: it is a side effect of greed and of a broken property market. Let’s organise ourselves into intentional communities that place land and buildings in a trust, to keep them away from speculation.
 sensitive: false
 sources:
-- title: 'Canton of Geneva: Plan directeur cantonal 2030 (in French)'
-  url: https://www.ge.ch/plandirecteur2030
+- title: 'Canton of Geneva: “Envie”, brochure of the cantonal master plan 2030 (in French)'
+  url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_00_BrochureEnvie_CE.pdf
 - title: >-
     immobilier.ch: Genevans want to remain a people of tenants (September 2026, in French)
   url: >-

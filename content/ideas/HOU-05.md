@@ -48,8 +48,9 @@ precedents:
   text: >-
     has seen the habitat participatif movement grow over the past fifteen years. Future neighbours form
     a group first, then design and build or renovate their building together, so they know each other
-    before they move in. The movement gained its own legal status in the ALUR law of 2014, and by 2024
-    counted 1,172 projects, 488 of them completed.
+    before they move in. The movement gained its own legal status in a French law of 2014, and by 2024
+    counted 1,172 projects, 488 of them completed, with the number of projects growing by 10 to 15% a
+    year.
   source_needed: false
 - place: Zurich
   text: >-
@@ -110,12 +111,18 @@ sources:
   url: >-
     https://realdania.dk/-/media/realdaniaorg/publications/cohousing-communities-for-seniors2.pdf
 - title: >-
-    French Ministry of Ecological Transition: habitat participatif, a legal framework for living differently
-    (in French)
+    Habitat Participatif France: facts and figures on habitat participatif, 2021 to 2024 (January 2025,
+    in French)
   url: >-
-    https://www.ecologie.gouv.fr/politiques-publiques/habitat-participatif-cadre-juridique-habiter-autrement
+    https://base.socioeco.org/docs/rcap_chiffr_2024_01_habitat_participatif_france_bd.pdf
 - title: 'SeLoger: how habitat participatif works (in French)'
-  url: https://edito.seloger.com/node/20465
+  url: >-
+    https://edito.seloger.com/conseils-d-experts/copropriete/comprendre-fonctionnement-d-un-habitat-participatif-article-20465
+- title: >-
+    Eurométropole de Strasbourg: inspiration booklet for habitat participatif, 24 pioneering projects
+    in France (2024, in French)
+  url: >-
+    https://www.strasbourg.eu/documents/976405/1598729/Brochure+Rseau+national+des+collectivit+habitat+participatif.pdf/bdcb3bc9-a814-2ddc-8f58-e43f7c5aee4c
 - title: 'SRF: a new piece of city on top of the tram depot (in German)'
   url: >-
     https://www.srf.ch/news/zuerich-schaffhausen-ein-neues-stueck-stadt-auf-dem-tramdepot
@@ -125,6 +132,6 @@ sources:
 notes: >-
   Background: Rethink Everything (Rethink Communities: casting analogy, choosing our neighbours, social
   mask; Rethink Jobs: Apply for a Life, community database); Book 3 draft, Part 43 “Algo” (Love Thy Neighbour,
-  the three energies applied to neighbours). Habitat participatif figures from Habitat Participatif France,
-  as reported by SeLoger. Pattern 37 summary to be checked against the book.
+  the three energies applied to neighbours). Habitat participatif figures from Habitat Participatif France
+  (report of January 2025). Pattern 37 summary to be checked against the book.
 ---
