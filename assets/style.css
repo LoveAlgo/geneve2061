@@ -227,3 +227,7 @@ nav.main a:hover{color:var(--terra)}
 .g-gallery figure{margin:0}
 .g-gallery .g-wide{grid-column:1/-1}
 @media (max-width:560px){ .g-gallery{grid-template-columns:1fr} }
+
+/* previous / next navigation on idea pages */
+.idea-nav a{color:var(--forest);text-decoration:none}
+.idea-nav a:hover{color:var(--terra)}
