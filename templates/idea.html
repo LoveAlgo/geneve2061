@@ -2,7 +2,17 @@
 {% from "macros.html" import badge, needs_block with context %}
 {% import "side.html" as side with context %}
 {% block main %}
-<p class="crumbs"><a href="{{ base }}themes/">{{ t.themes_title }}</a> / <a href="{{ theme_url(e.theme) }}">{{ theme.name }}</a> / {{ e.id }}</p>
+{# Previous / next idea within the same theme, with Themes / theme in the middle #}
+{% macro idea_nav() %}
+{% set ids = theme.ideas | map(attribute='id') | list %}
+{% set i = ids.index(e.id) if e.id in ids else -1 %}
+<nav class="crumbs idea-nav" style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem">
+  <span style="flex:1;text-align:left">{% if i > 0 %}{% set p = theme.ideas[i - 1] %}<a href="{{ idea_url(p) }}" title="{{ p.title }}" rel="prev">←&nbsp;{{ p.id }}</a>{% endif %}</span>
+  <span style="flex:2;text-align:center"><a href="{{ base }}themes/">{{ t.themes_title }}</a> / <a href="{{ theme_url(e.theme) }}">{{ theme.name }}</a></span>
+  <span style="flex:1;text-align:right">{% if i >= 0 and i < ids | length - 1 %}{% set n = theme.ideas[i + 1] %}<a href="{{ idea_url(n) }}" title="{{ n.title }}" rel="next">{{ n.id }}&nbsp;→</a>{% endif %}</span>
+</nav>
+{% endmacro %}
+{{ idea_nav() }}
 <div class="e-head measure">
   <div class="e-meta">{{ badge(e.readiness) }} <span class="code">{{ e.id }}</span></div>
   <h1>{{ e.title }}</h1>
@@ -69,7 +79,7 @@
   <ol class="sources">{% for s in e.sources %}<li>{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}</li>{% endfor %}</ol>
   {% endif %}
 {% endif %}
-  <p><a href="{{ theme_url(e.theme) }}">{{ t.back_to | replace('{theme}', theme.name) }}</a></p>
+  <div style="margin-top:2.5rem">{{ idea_nav() }}</div>
 </div>
 {% endblock %}
 {% block aside %}
