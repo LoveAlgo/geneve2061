@@ -4,20 +4,33 @@ themes:
   - code: COM
     covers: Information et médias, internet et réseaux numériques
   - code: CON
-    covers: "Comment on construit : matériaux, bâtiments frais, conduites et
-      réseaux, chantiers"
+    covers: >-
+      Comment on construit : matériaux, bâtiments frais, conduites et réseaux,
+      chantiers
   - code: ECO
     covers: Monnaie, impôts, banques, revenu de base, monnaies locales
   - code: EDU
-    covers: Écoles, universités, formation indépendante et apprentissage tout au
-      long de la vie
+    covers: >-
+      Écoles, universités, formation indépendante et apprentissage tout au long
+      de la vie
   - code: ENE
-    covers: Production, chauffage et rafraîchissement, maisons autonomes, énergie libre
+    covers: >-
+      Production, chauffage et rafraîchissement, maisons autonomes, énergie
+      libre
   - code: FOD
     covers: Fermes, marchés, approvisionnement local, additifs, restaurants
   - code: GOV
-    covers: Prise de décision, consentement, participation, administration,
-      relations transfrontalières et extérieures
+    covers: >-
+      Prise de décision, consentement, participation, administration, relations
+      transfrontalières et extérieures
+    intro: >-
+      Au parc des Bastions, Verity découvre un Mur des Réformateurs transformé :
+      POST TENEBRAS LUX a laissé place à REFORME GENEVE. Sans accent, reformer
+      veut dire redonner forme à des choses physiques, ce que font surtout les
+      urbanistes. Avec l'accent, réformer veut dire transformer les
+      comportements, les mentalités, les lois et les processus politiques, comme
+      Calvin en 1536. Les idées ci-dessous portent sur cette seconde réforme :
+      comment Genève décide, qui la pilote, et ce qu'elle ne tolère plus.
   - code: HEA
     covers: Prévention, soins, accidents, le HUG-Centre
     heading: "Santé : vers une ville sans maladie ni accident"
@@ -33,13 +46,17 @@ themes:
       réalisées ailleurs ; une ou deux restent des questions ouvertes pour la
       recherche.
   - code: HER
-    covers: Patrimoine bâti et vivant, histoire, traditions et fêtes, identité, langues
+    covers: >-
+      Patrimoine bâti et vivant, histoire, traditions et fêtes, identité,
+      langues
   - code: HOU
-    covers: Qui habite où, accessibilité financière, coopératives, communautés
+    covers: >-
+      Qui habite où, accessibilité financière, coopératives, communautés
       intentionnelles, spéculation
   - code: IND
-    covers: "Ce que l’on fabrique et transporte : artisanat, production, logistique,
-      livraisons"
+    covers: >-
+      Ce que l’on fabrique et transporte : artisanat, production, logistique,
+      livraisons
   - code: INT
     covers: ONU et organisations internationales, des Nations Unies renouvelées
   - code: JUS
@@ -49,14 +66,15 @@ themes:
   - code: MOB
     covers: Marche, vélo, métro, véhicules
     heading: "Mobilité : une ville où se déplacer est un plaisir"
-    intro: "Quand Verity arrive dans la Genève de 2061, l’une des premières choses
+    intro: >-
+      Quand Verity arrive dans la Genève de 2061, l’une des premières choses
       qu’elle remarque, c’est à quel point tout est calme : les gens se
       déplacent surtout à pied ou à vélo, les rares véhicules sont des
       camionnettes de livraison silencieuses, et les seules voitures sont des
       véhicules de location automatiques garés à la périphérie pour les trajets
       plus longs. Un métro a remplacé les rails du tram. Les idées ci-dessous
       décrivent comment Genève peut y parvenir : des distances plus courtes, de
-      meilleurs réseaux et beaucoup moins de voitures."
+      meilleurs réseaux et beaucoup moins de voitures.
   - code: NAT
     covers: Arbres, parcs, biodiversité, animaux, rives du lac
   - code: NEI
@@ -74,10 +92,12 @@ themes:
   - code: WOR
     covers: Emplois, métiers, orientation professionnelle, placement
   - code: CAL
-    covers: Routes silencieuses, technologie silencieuse, solutions de réduction du
+    covers: >-
+      Routes silencieuses, technologie silencieuse, solutions de réduction du
       bruit, calme mental
     heading: "Calme : une ville où l’on s’entend penser"
-    intro: "En se promenant dans la Genève de 2061, l’une des premières choses que
+    intro: >-
+      En se promenant dans la Genève de 2061, l’une des premières choses que
       remarque Verity, c’est à quel point tout est calme : aucun véhicule à
       essence bruyant, seulement des gens à pied et à vélo, et sur le lac, des
       voiliers qui glissent silencieusement. Le calme est l’une des qualités les
@@ -86,7 +106,8 @@ themes:
       tandis que le silence nous aide à nous reposer, à réfléchir et à vivre
       ensemble. Les idées ci-dessous couvrent le calme pour les oreilles, des
       rues aux logements et aux machines, et le calme pour l’esprit, de la
-      surcharge d’informations au débat public."
+      surcharge d’informations au débat public.
   - code: SPA
-    covers: Astronomie, recherche et industrie spatiales, exploration spatiale, ciel
+    covers: >-
+      Astronomie, recherche et industrie spatiales, exploration spatiale, ciel
       nocturne
