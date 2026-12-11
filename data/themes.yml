@@ -36,10 +36,19 @@ themes:
     code_fr: ALI
   - code: GOV
     name: Governance
-    covers: Decision-making, consent, participation, administration, cross-border
-      and external relations
+    covers: >-
+      Decision-making, consent, participation, administration, cross-border and
+      external relations
     name_fr: Gouvernance
     code_fr: GOU
+    intro: >-
+      In the Parc des Bastions, Verity finds the Reformation Wall changed: POST
+      TENEBRAS LUX has given way to REFORME GENEVE. Without its accent, reformer
+      means reshaping physical things, which is mostly what urban planners do.
+      With the accent, réformer means reshaping behaviours, mindsets, laws and
+      political processes, as Calvin did in 1536. The ideas below are about that
+      second reformation: how Geneva decides, who steers it, and what it no
+      longer tolerates.
   - code: HEA
     name: Health
     covers: Prevention, care, accidents, the HUG-Centre
@@ -58,13 +67,15 @@ themes:
       achieved elsewhere; one or two are still open research questions.
   - code: HER
     name: Heritage and culture
-    covers: Built and living heritage, history, traditions and festivals, identity,
+    covers: >-
+      Built and living heritage, history, traditions and festivals, identity,
       languages
     name_fr: Patrimoine et culture
     code_fr: PAT
   - code: HOU
     name: Housing
-    covers: Who lives where, affordability, cooperatives, intentional communities,
+    covers: >-
+      Who lives where, affordability, cooperatives, intentional communities,
       speculation
     name_fr: Logement
     code_fr: LOG
@@ -94,12 +105,13 @@ themes:
     name_fr: Mobilité
     code_fr: MOB
     heading: "Mobility: a city where getting around is a pleasure"
-    intro: "When Verity arrives in the Geneva of 2061, one of the first things she
+    intro: >-
+      When Verity arrives in the Geneva of 2061, one of the first things she
       notices is how quiet everything is: people get around mostly on foot or by
       bicycle, the few vehicles are silent delivery vans, and the only cars are
       self-driving rental cars parked on the outskirts for longer trips. A metro
       has replaced the tram rails. The ideas below describe how Geneva can get
-      there: shorter distances, better networks, and far fewer cars."
+      there: shorter distances, better networks, and far fewer cars.
   - code: NAT
     name: Nature
     covers: Trees, parks, biodiversity, animals, lakeshore
@@ -146,14 +158,15 @@ themes:
     name_fr: Calme
     code_fr: CAL
     heading: "Calm: a city where you can hear yourself think"
-    intro: "As Verity walks through Geneva in 2061, one of the first things she
+    intro: >-
+      As Verity walks through Geneva in 2061, one of the first things she
       notices is how quiet everything is: no noisy petrol vehicles, only people
       on foot and on bicycles, and on the lake, sailing boats gliding silently.
       Calm is one of the most underestimated qualities of a city. Noise causes
       stress, harms health and is one of the main causes of quarrels between
       neighbours, while silence helps us rest, think and live together. The
       ideas below cover calm for the ears, from streets to homes and machines,
-      and calm for the mind, from information overload to public debate."
+      and calm for the mind, from information overload to public debate.
   - code: SPA
     name: Space
     covers: Astronomy, space research and industry, space exploration, the night sky
