@@ -88,8 +88,10 @@ questions:
   How do we avoid a technocracy, where specialists decide in their own interest rather than the residents’?
 - Who chooses the specialists, and how can residents replace them?
 - >-
-  Walden Two worked in communities of a few dozen or a hundred people. What has to change for it to work
-  in a city of 200,000?
+  Walden Two was designed for a community of about 1,000 people, and Skinner suggested that, rather than
+  growing beyond that size, a community should found a new one elsewhere, much as Alexander proposes with
+  his Community of 7,000. Can specialists steward a city of 200,000, or should the city first become a
+  federation of smaller communities?
 view: |-
   Like many others, I have been inspired by B. F. Skinner’s book Walden Two, which was a big source of inspiration for the early ecovillages and intentional communities. In Walden Two, a group of managers who specialise in various areas take most of the decisions, and residents are free to spend their time on what they love.
 

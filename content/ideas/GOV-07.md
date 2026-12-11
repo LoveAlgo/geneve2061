@@ -52,11 +52,11 @@ precedents:
   source_needed: false
 - place: Porto Alegre (Brazil)
   text: >-
-    invented participatory budgeting in 1989. Residents met in neighbourhood assemblies across the city’s
-    16 districts and decided which local projects, such as schools, water supply or sewers, should be
-    funded first. Participation grew from fewer than 1,000 people a year in 1990 to about 40,000 in 1999,
-    and more than 2,700 governments around the world have since copied the idea. In Porto Alegre itself,
-    the practice was suspended in 2017, a reminder that it needs lasting political commitment.
+    invented participatory budgeting in 1989. Residents met in district assemblies and decided which local
+    projects, such as schools, water supply or sewers, should be funded first. Participation grew from
+    fewer than 1,000 people a year in 1990 to about 40,000 in 1999, and more than 2,700 governments around
+    the world have since copied the idea. In Porto Alegre itself, the practice was suspended for two years
+    in 2017, citing a lack of resources, a reminder that it needs lasting political commitment.
   source_needed: false
 - place: Switzerland
   text: >-
@@ -121,9 +121,6 @@ sources:
     World Resources Institute: participatory budgeting might be abandoned in its birthplace
   url: >-
     https://www.wri.org/insights/what-if-citizens-set-city-budgets-experiment-captivated-world-participatory-budgeting
-- title: 'Local Government Association: participatory budgeting in Porto Alegre'
-  url: >-
-    https://www.local.gov.uk/case-studies/participatory-budgeting-brazilian-town-distributes-160m-public-money-where-needed
 notes: >-
   Background: Rethink Everything (Rethink Consensus: Pattern 12; Rethink Governance; Rethink Town Planning:
   community consultation; Rethink Neighbourhoods: governance and community work). Pattern 12 summary to

@@ -23,8 +23,9 @@ vision: >-
   for information it already has, every procedure can be done online in plain language, and nothing needs
   to be printed, signed and posted. Tax returns have disappeared: either taxes are calculated automatically,
   or, as in Belinda’s story, the income tax itself is gone. Every new rule must show that it is really
-  needed, and old rules expire unless someone proves they still serve a purpose. The time saved goes back
-  to residents, and to the civil servants, who can do more meaningful work.
+  needed, and old rules expire unless someone proves they still serve a purpose. Nobody’s job consists
+  of producing paperwork that nobody needs, in the administration or in business. The time saved goes
+  back to residents, and to the people who used to do that work, who can now do something meaningful.
 quote_text: >-
   Income taxes were abandoned, forcing the government to work more efficiently with only the value-added
   tax income.
@@ -43,6 +44,12 @@ today_facts:
 - >-
   Each year, residents spend hours on forms that a well-designed system could fill in for them. In Estonia,
   filing a tax return takes about three minutes, because the form arrives already filled in (e-Estonia).
+- >-
+  The problem is not limited to government. In 2015, a YouGov poll found that 37% of working British adults
+  felt their job made no meaningful contribution to the world, and another 13% were unsure. The poll was
+  inspired by anthropologist David Graeber’s 2013 essay on “bullshit jobs”, which he expanded into the
+  bestselling book Bullshit Jobs: A Theory (2018): jobs so pointless that even the people doing them cannot
+  justify them.
 precedents:
 - place: Estonia
   text: >-
@@ -83,6 +90,10 @@ view: |-
 
   Bureaucracy is not only a waste of time; it is a source of stress, and anything that lacks ease and smoothness in daily life wears people down. Every form we fill in with information the State already has is a small theft of our life energy.
 
+  Geneva’s administration announced “zero paper” tax returns in 2016. Yet in 2025, I still received a huge paper package by post for my tax declaration, and then could not file it online, because I was living abroad again. Digital promises are only kept when they work for everyone.
+
+  And the problem is not only in government administration. In Bullshit Jobs, David Graeber describes the many jobs in companies and institutions that exist only to fill in forms, tick boxes, supervise people who need no supervision or fix problems that should not exist. In Geneva 2061, these people use their talents for work that makes the city and the world better.
+
   By 2061, tax declarations will most likely have been relegated to the history books, or at least been fully automated. And if money takes a smaller role in society, as I believe it will, a large part of today’s administration will simply have nothing left to administer.
 sensitive: false
 sources:
@@ -90,13 +101,16 @@ sources:
     Canton of Geneva: the “zero paper” tax return, press release of 14 January 2016 (in French)
   url: >-
     https://www.ge.ch/document/declaration-zero-papier-etape-decisive-demarches-administratives-ligne
-- title: 'Canton of Geneva: how to send my tax return (in French)'
-  url: >-
-    https://www.ge.ch/remplir-ma-declaration-impot-tant-que-particulier/comment-envoyer-ma-declaration-impot
-- title: 'Canton of Geneva: supporting documents for the tax return (in French)'
+- title: 'Canton of Geneva: filling in my tax return as a private individual (in French)'
   url: https://www.ge.ch/node/60
 - title: 'e-Estonia: e-Tax'
   url: https://e-estonia.com/components/e-tax
+- title: 'YouGov: 37% of British workers think their jobs are meaningless (2015)'
+  url: https://yougov.com/en-gb/articles/13005-british-jobs-meaningless
+- title: >-
+    New Statesman: David Graeber’s crusade against the rise of “bullshit jobs” (2018)
+  url: >-
+    https://www.newstatesman.com/encounter/2018/05/us-anarchist-david-graeber-s-crusade-against-rise-bullshit-jobs
 - title: 'Invest in Estonia: why tax declaration is a favourite sport for Estonians'
   url: >-
     https://investinestonia.com/why-tax-declaration-is-a-favourite-sport-for-estonians-how-much-time-would-your-company-save-on-tax-compliance-if-it-paid-taxes-in-estonia/
