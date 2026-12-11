@@ -42,13 +42,13 @@ themes:
     name_fr: Gouvernance
     code_fr: GOU
     intro: >-
-      In the Parc des Bastions, Verity finds the Reformation Wall changed: POST
-      TENEBRAS LUX has given way to REFORME GENEVE. Without its accent, reformer
-      means reshaping physical things, which is mostly what urban planners do.
-      With the accent, réformer means reshaping behaviours, mindsets, laws and
-      political processes, as Calvin did in 1536. The ideas below are about that
-      second reformation: how Geneva decides, who steers it, and what it no
-      longer tolerates.
+      In the Parc des Bastions, in 2061, Verity finds the Reformation Wall
+      changed: POST TENEBRAS LUX has given way to REFORME GENEVE. Without its
+      accent, reformer means reshaping physical things, which is mostly what
+      urban planners do. With the accent, réformer means reshaping behaviours,
+      mindsets, laws and political processes, as Calvin did in 1536. The ideas
+      below are about that second reformation: how Geneva decides, who steers
+      it, and what it no longer tolerates.
   - code: HEA
     name: Health
     covers: Prevention, care, accidents, the HUG-Centre
