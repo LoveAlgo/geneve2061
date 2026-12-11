@@ -24,6 +24,13 @@ themes:
     covers: Schools, universities, independent learning, lifelong learning
     name_fr: Éducation
     code_fr: EDU
+    intro: >-
+      In Rousseau's Émile (1762), a child learns from experience and things more
+      than from books, and in 1912 the Institut Jean-Jacques Rousseau made
+      Geneva a centre of the "école active". Geneva 2061 picks up that thread.
+      The ideas below are about learning how to live, not only how to earn a
+      living: knowing yourself and others, using your hands, finding your way
+      through all of human knowledge, and never stopping learning.
   - code: ENE
     name: Energy
     covers: Production, heating and cooling, off-grid homes, free energy
