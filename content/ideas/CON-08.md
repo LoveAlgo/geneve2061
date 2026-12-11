@@ -23,8 +23,7 @@ vision: >-
   Town Verity walks through. When a pipe needs repairing, workers lift the stones by hand, stack them,
   open the shallow duct where the networks run side by side, and lay the same stones back the next day.
   There is no jackhammer, no fresh asphalt and no waste, and the paving can last more than a century.
-  Between the stones, a little rain soaks into the ground and small plants find a place. The few roads
-  that carry heavy traffic have galleries beneath them.
+  Between the stones, a little rain soaks into the ground and small plants find a place.
 quote_text: …the Old Town, which now had cobblestone streets everywhere instead of asphalt.
 quote_cite: Grooters Book 1, Part 16 “2061”
 today_headline: Geneva expects to be “an open-air building site” for several years

@@ -105,8 +105,8 @@ sources:
   url: https://www.ge.ch/document/40942/telecharger
 - title: 'City of Helsinki: key considerations for the use of underground space'
   url: https://www.hel.fi/static/kv/Geo/CasePankki/0-LAND_USE.pdf
-- title: 'World Highways: Helsinki’s tunnel project'
-  url: https://d9dev.worldhighways.com/wh2/wh10/feature/helsinkis-tunnel-project
+- title: 'City of Helsinki: underground master plan, brochure (2009)'
+  url: https://www.hel.fi/hel2/ksv/julkaisut/esitteet/esite_2009-8_en.pdf
 - title: 'Subterranea Britannica: Prague kolektory'
   url: https://www.subbrit.org.uk/sites/prague-kolektory/
 - title: >-
@@ -118,6 +118,9 @@ sources:
     (2016)
   url: >-
     https://www.nccs.gov.sg/media/speech-by-minister-lawrence-wong-at-the-commissioning-of-the-marina-bay-district-cooling-network-3-march-2016/
+- title: 'Urban Redevelopment Authority, Singapore: an underground of possibilities'
+  url: >-
+    https://www.ura.gov.sg/land-planning/master-plan/master-plan-2025/themes/strengthening-urban-resilience/an-underground-of-possibilities/
 notes: >-
   Background: Henrik’s message of 11 Dec 2026 (Australian wooden poles, birds, storms, constant roadworks
   in Geneva); MOB theme (gallery beneath the Rues Basses: link to that page). Helsinki: waste water stays
