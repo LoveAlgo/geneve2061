@@ -107,14 +107,15 @@ sources:
 - title: 'Commune of Versoix: communal climate plan, presentation of the axes (in French)'
   url: https://versoix.ch/media/document/2/pccom_presentation_axes.pdf
 - title: 'Solar Impulse Foundation: Hempcrete block by IsoHemp'
-  url: https://www.solarimpulse.com/solutions-explorer/hempcrete-block-by-isohemp
+  url: https://solarimpulse.com/efficient-solutions/hempcrete-block-by-isohemp
 - title: 'IsoHemp: launch of RecyHemp, press kit (September 2025)'
   url: >-
     https://www.isohemp.com/sites/default/files/2025-09/IH_RECY_INNAUG_Dossier-Presse_A4_UK.pdf
 - title: 'Azure Magazine: hempcrete'
   url: https://www.azuremagazine.com/?p=149418
-- title: 'Federal Office for Housing: Rue Soubeyran, Geneva (in French)'
-  url: https://www.wbs.admin.ch/sites/default/files/wbs_objekt_pdf_rue_soubeyran_fr.pdf
+- title: >-
+    Canton of Geneva: sustainable visits, the buildings of the Équilibre cooperative (in French)
+  url: https://www.ge.ch/document/14413/telecharger
 - title: 'Terre&Nature: straw takes the lift in a Geneva building (2016, in French)'
   url: >-
     https://www.rfcp.fr/wp-content/uploads/presse/presse-ecrite/janvier2017/Terre&nature%20_parution_sept2016.pdf

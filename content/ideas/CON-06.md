@@ -98,8 +98,8 @@ sources:
     https://www.kmu.admin.ch/fr/la-sante-et-la-securite-du-personnel-sont-primordiales
 - title: 'Suva: building construction (in French)'
   url: https://www.suva.ch/batiment
-- title: 'Canton of Geneva: Plan directeur cantonal 2030 (in French)'
-  url: https://www.ge.ch/plandirecteur2030
+- title: 'Canton of Geneva: Plan directeur cantonal 2030, brochure “Envie” (in French)'
+  url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_00_BrochureEnvie_CE.pdf
 - title: Jessica Mille Architecte
   url: https://jessicamillearchitecte.com
 - title: 'Wikipedia: Guédelon Castle'

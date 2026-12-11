@@ -46,9 +46,10 @@ precedents:
   source_needed: false
 - place: Grand-Saconnex
   text: >-
-    has the cooperative homes of Rue Sonnex 30–36, built in 2010–2011 by three Geneva cooperatives, among
-    them the Codha, on land lent by the State. Part of the project reached the Minergie-P-Eco label, the
-    Swiss equivalent of the passive house standard with healthy, low-impact materials.
+    has a cooperative apartment building in the Pommier district, built to the Minergie-P standard, the
+    Swiss equivalent of the passive house, and inaugurated in 2012 by the Société coopérative d’habitation
+    Genève (SCHG) with the Rhône-Arve cooperative. It uses about three times less energy than a traditional
+    building.
   source_needed: false
 patterns:
 - number: 128
@@ -98,14 +99,12 @@ sources:
     Passive House Institute: world’s first passive house upgraded to Passive House Plus (2016)
   url: >-
     https://passivehouse-international.org/upload/20163011_Pressemitteilung_Zertifikat_Kranichstein_Passivhaus_Plus_EN.pdf
-- title: >-
-    architectes.ch: Rue Sonnex 30–36, HM homes Minergie-P and Minergie-Eco (in French)
-  url: https://architectes.ch/fr/pdf/63224
+- title: 'Minergie: high-performance housing, ten years on (in French)'
+  url: https://www.minergie.ch/media/180921_habitation_print.pdf
 - title: 'Australian Government: Your Home'
   url: https://www.yourhome.gov.au
 notes: >-
   Background: Rethink Everything (Rethink Construction: Your Home, north/south facing, insulation advice);
   Book 1 Part 16 (off the grid, free energy). Energy production itself belongs to the Energy theme (ENE).
-  The Rue Sonnex source says one building reached Minergie-P-Eco; check which. Pattern 128 summary to
-  be checked against the book.
+  Pattern 128 summary to be checked against the book.
 ---
