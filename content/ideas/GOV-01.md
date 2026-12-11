@@ -1,6 +1,6 @@
 ---
 id: GOV-01
-title: The pilot of time
+title: The pilots of time
 theme: GOV
 readiness: will
 status: ready
@@ -53,9 +53,12 @@ today_facts:
 precedents:
 - place: Bhutan
   text: >-
-    has measured its progress by Gross National Happiness for decades, and checks new policies against
-    their effect on people’s well-being, not only on the economy.
-  source_needed: true
+    has measured its progress by Gross National Happiness since its fourth king coined the phrase in the
+    late 1970s. The GNH Index covers nine equally weighted domains, from psychological well-being, health
+    and time use to good governance, community vitality and ecological resilience, measured with 33 indicators
+    in national surveys. Since 2008, a GNH Policy Screening Tool has assessed the likely effects of proposed
+    policies on these indicators before they are adopted.
+  source_needed: false
 - place: New Zealand
   text: >-
     presented its first Wellbeing Budget in May 2019. All new spending had to serve one of five well-being
@@ -93,7 +96,7 @@ questions:
 - >-
   Which few indicators would tell residents, like a flight display, how far the city has come?
 view: |-
-  When you board a plane or a train, you know exactly where it is going. If you want to go somewhere else, you board another plane or another train. Politicians do the same job as pilots and train drivers, with one difference: they take their residents from point A to point B in time, not in space. Notice, by the way, that the first five letters of “politician” are almost the same as “pilot”.
+  When you board a plane or a train, you know exactly where it is going. If you want to go somewhere else, you board another plane or another train. Politicians do the same job as pilots and train drivers, with one difference: they take their residents from point A to point B in time, not in space. Notice, by the way, that the first five letters of “politician” are exactly the letters of “pilot”, only in a different order.
 
   Travelling in time is much more abstract than flying, and far more complex. That is one reason why so many politicians are disliked: most of them have no clear vision of where they are taking the people. Ask them where Geneva will be in 2061, and you will hear about housing targets and tram lines, not about the life of the people who live there.
 
@@ -111,6 +114,8 @@ sources:
 - title: 'OECD Trust Survey 2025: Switzerland'
   url: >-
     https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_c88c8869-en/switzerland_61dcc0e6-en
+- title: 'OPHI (University of Oxford): Gross National Happiness'
+  url: https://ophi.org.uk/gross-national-happiness
 - title: 'Welsh Government: the Well-being of Future Generations Act, the essentials'
   url: https://gov.wales/well-being-future-generations-act-essentials-html
 - title: 'Future Generations Commissioner for Wales: international guide'
@@ -120,6 +125,5 @@ sources:
   url: https://treasury.govt.nz/publications/wellbeing-budget/wellbeing-budget-2019
 notes: >-
   Background: Rethink Everything (Rethink Leadership: airline/train destination; Rethink Governance: vision
-  and mission). Bhutan precedent from general knowledge (source needed). New Zealand: ‘more than 60 indicators’
-  from ANZSOG (Mintrom, 2019).
+  and mission). New Zealand: ‘more than 60 indicators’ from ANZSOG (Mintrom, 2019).
 ---

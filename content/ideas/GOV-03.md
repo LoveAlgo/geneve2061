@@ -36,6 +36,11 @@ today_detail: >-
 today_source: Blick / ATS, 18 June 2026; La Télé, December 2025
 today_facts:
 - >-
+  In his 2013 book If Mayors Ruled the World, political theorist Benjamin Barber argued that mayors, unlike
+  presidents and prime ministers, are mostly pragmatic problem-solvers: ideology and political parties
+  serve them poorly, because a city’s streets and schools have to work whoever is in charge. The book
+  led to the founding of the Global Parliament of Mayors in 2016.
+- >-
   Switzerland’s own federal government shows that cooperation can work: since 1959, the main parties have
   shared the seven seats of the Federal Council, and decisions are taken jointly and defended together
   by all members (Federal Chancellery).
@@ -47,6 +52,14 @@ precedents:
     Its members decide together and defend the decisions together, whichever party they come from. Swissinfo
     explains it with the belief that a decision only lasts if both the majority and the minority support
     it.
+  source_needed: false
+- place: Temora (New South Wales, Australia)
+  text: >-
+    is a rural shire of about 6,000 people, run by nine councillors who are elected for four years and
+    choose the mayor among themselves. All nine councillors elected in 2024 stood as independents. In
+    their end-of-term reflections, councillors spoke of working as a team for the whole shire. The council
+    actively welcomes newcomers, with a welcome event and a pool party for new residents, and takes part
+    in regional programmes such as Country Change that help city dwellers move to the countryside.
   source_needed: false
 patterns: []
 path:
@@ -91,12 +104,27 @@ sources:
     https://latele.ch/articles/budget-2026-geneve-se-dirige-vers-les-douziemes-provisoires
 - title: 'Swiss Federal Chancellery: federal councillors and their parties'
   url: https://www.admin.ch/en/federal-councillors-and-their-parties
-- title: 'Swiss Federal Chancellery: history of the Federal Council'
-  url: https://admin.ch/gov/en/start/bundesrat/geschichte-des-bundesrats.html
 - title: 'Swissinfo: the ‘magic formula’ of Switzerland’s direct democracy'
   url: >-
     https://www.swissinfo.ch/eng/swiss-democracy/the-magic-formula-of-switzerland-s-direct-democracy/48673222
+- title: >-
+    LSE USAPP blog: the proposal for a Global Parliament of Mayors (on Benjamin Barber’s If Mayors Ruled
+    the World)
+  url: >-
+    https://blogs.lse.ac.uk/usappblog/2013/11/16/the-proposal-for-a-global-parliament-of-mayors-reflects-their-distinctive-locally-rooted-form-of-legitimacy
+- title: 'TED: Benjamin Barber'
+  url: https://www.ted.com/speakers/benjamin_barber
+- title: 'Wikipedia: Temora Shire (2024 election results)'
+  url: https://en.wikipedia.org/wiki/Temora_Shire
+- title: >-
+    Temora Shire Council: end of term report 2016–2021, with councillors’ reflections
+  url: >-
+    https://www.temora.nsw.gov.au/files/assets/public/v/1/council-business/annual-reports/end-of-term-report-with-councillor-reflections.pdf
+- title: 'Temora Shire Council: Narraburra News, January 2024 (new residents’ pool party)'
+  url: >-
+    https://www.temora.nsw.gov.au/files/assets/public/v/1/narraburra-news/2024/final-nn-january-2024.pdf
 notes: >-
   Background: Rethink Everything (Rethink Governance: label irrelevant if everyone agrees on a direction;
-  Rethink Consensus: magnetic domains). Only one precedent: a second one could be added.
+  Rethink Consensus: magnetic domains). Temora: two of the nine councillors are listed as ‘Independent
+  National’ on Wikipedia. Population 6,023 (NSW Office of Local Government).
 ---

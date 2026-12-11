@@ -106,8 +106,6 @@ sources:
   url: https://channel4.com/news/taxes-are-an-open-secret-in-scandinavia
 notes: >-
   Background: Rethink Everything (Rethink Power, Rethink Leadership, Rethink Business Ethics); United
-  Cultures (natural power, 555-word messages). Geneva-specific case left out on purpose: in 2023 the Conseil
-  d’État was re-elected with a member found guilty of accepting an advantage, and sanctions for pseudonymous
-  donations were later upheld against his support association (Le Temps; Canton of Geneva). Henrik to
-  decide whether to name it. Sweden precedent: Channel 4 source; a Swedish official source would be better.
+  Cultures (natural power, 555-word messages). Sweden precedent: Channel 4 source; a Swedish official
+  source would be better.
 ---

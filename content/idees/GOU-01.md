@@ -1,6 +1,6 @@
 ---
 id: GOU-01
-title: Le pilote du temps
+title: Les pilotes du temps
 status: draft
 summary: >-
   Un pilote emmène ses passagers d’un point A à un point B dans l’espace ; un politicien emmène les habitants

@@ -43,10 +43,11 @@ today_facts:
 precedents:
 - place: Geneva
   text: >-
-    is home to the Pictet bank, which has been run for more than two centuries by a small group of managing
-    partners who each hold an equal share and an equal vote. They meet three times a week, and new partners
-    are invited only when all partners agree. In 2015, the senior partner told Swissinfo that he could
-    not remember the last time the partners had voted: they work by consensus.
+    is home to the Pictet bank, founded in 1805 and run ever since by a small group of partners: only
+    47 in more than 220 years. Today’s seven managing partners each hold an equal share and an equal vote,
+    but in a 2026 interview, senior partner Marc Pictet explained that they do not actually vote: they
+    discuss until everyone is comfortable with a decision, which in practice means unanimity. They meet
+    three times a week, and new partners are invited only by unanimous decision.
   source_needed: false
 - place: Rotterdam
   text: >-
@@ -111,10 +112,6 @@ sources:
     https://www.pictet.com/ch/en/corporate-news/partners-media/marc-pictet-interview-wir-magazin-july-2026
 - title: 'Pictet: the partners of the Pictet Group'
   url: https://www.pictet.com/ch/en/about/partners
-- title: >-
-    Swissinfo: eighth-generation banker, Pictet seeks to retain the family touch (2015)
-  url: >-
-    https://swissinfo.ch/eng/business/eighth-generation-banker-_pictet-private-bank-seeks-to-retain-the-family-touch/42259278
 - title: 'Sociocracy.info: Gerard Endenburg and the Sociocratic Circle-Organization Method'
   url: https://sociocracy.info/gerard-endenburg
 - title: 'Ballotpedia: approval voting'
