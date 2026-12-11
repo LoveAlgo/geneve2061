@@ -25,9 +25,9 @@ vision: >-
   took from the air. They regulate humidity and temperature: the walls breathe,
   the way cotton breathes better than polyester. No glue, no toxic preservatives
   and no plastic vapour barriers are needed, so the air inside is clean. The
-  wood comes from the forests of the Jura, the Salève and the Alps, the hemp and
-  straw from the region’s farms, and the same natural materials keep out the
-  noise of the neighbours.
+  wood comes from the forests of the Jura and the Alps, the hemp and straw from
+  the region’s farms, and the same natural materials keep out the noise of the
+  neighbours.
 quote_text: >-
   Changes like this will take some time, especially to let the newly planted
   trees grow…
