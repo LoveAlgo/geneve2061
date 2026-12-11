@@ -57,7 +57,7 @@ precedents:
     Carouge towers.
   source_needed: false
 patterns:
-- number: 21
+- number: '21'
   name: Four-story limit
   text: >-
     Christopher Alexander argues that high buildings make people crazy: above about four storeys, people

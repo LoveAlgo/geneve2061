@@ -61,7 +61,7 @@ precedents:
     question « où vais-je m’épanouir ? ».
   source_needed: false
 patterns:
-- number: 8
+- number: '8'
   name: Mosaic of subcultures
   text: >-
     Christopher Alexander soutient qu’une ville devrait être une mosaïque de nombreuses sous-cultures

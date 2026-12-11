@@ -44,7 +44,7 @@ precedents:
     immeuble traditionnel.
   source_needed: false
 patterns:
-- number: 128
+- number: '128'
   name: Indoor sunlight
   text: >-
     Christopher Alexander recommande de placer les pièces les plus importantes d’un bâtiment le long de

@@ -63,7 +63,7 @@ precedents:
     are 20 to 40% lower than in the private market.
   source_needed: false
 patterns:
-- number: 79
+- number: '79'
   name: Your own home
   text: >-
     Christopher Alexander argues that people cannot be truly comfortable and healthy in a home that is

@@ -64,7 +64,7 @@ precedents:
     through an elected parliament. Almost half of Swiss voters live in such a commune.
   source_needed: false
 patterns:
-- number: 12
+- number: '12'
   name: Community of 7000
   text: >-
     Christopher Alexander argues that people can have an effective voice only in communities of about

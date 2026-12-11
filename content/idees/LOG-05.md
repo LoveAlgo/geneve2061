@@ -62,7 +62,7 @@ precedents:
     et ils partagent une grande cuisine collective avec cantine, un jardin sur le toit et des terrasses.
   source_needed: false
 patterns:
-- number: 37
+- number: '37'
   name: House cluster
   text: >-
     Christopher Alexander observe que l’on se sent chez soi dans de petits groupes de maisons, environ

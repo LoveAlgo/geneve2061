@@ -56,7 +56,7 @@ precedents:
     and extra “joker” rooms that residents can rent when they need them.
   source_needed: false
 patterns:
-- number: 147
+- number: '147'
   name: Communal eating
   text: >-
     Christopher Alexander describes the shared meal as one of the oldest ways of holding a group of people

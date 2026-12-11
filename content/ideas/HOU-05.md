@@ -68,7 +68,7 @@ precedents:
     a large household kitchen and canteen, a roof garden and terraces.
   source_needed: false
 patterns:
-- number: 37
+- number: '37'
   name: House cluster
   text: >-
     Christopher Alexander observes that people feel at home in small clusters of houses, around eight

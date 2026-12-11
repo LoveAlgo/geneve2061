@@ -56,7 +56,7 @@ precedents:
     plutôt que par un parlement élu. Près de la moitié des électeurs suisses vivent dans une telle commune.
   source_needed: false
 patterns:
-- number: 12
+- number: '12'
   name: Communauté de 7000
   text: >-
     Christopher Alexander soutient que les gens ne peuvent avoir une voix effective que dans des communautés

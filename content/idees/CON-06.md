@@ -47,7 +47,7 @@ precedents:
     000 visiteurs par an.
   source_needed: false
 patterns:
-- number: 208
+- number: '208'
   name: Gradual stiffening
   text: >-
     Christopher Alexander recommande que la structure d’un bâtiment se construise progressivement, afin

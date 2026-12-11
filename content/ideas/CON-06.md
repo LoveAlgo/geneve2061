@@ -54,7 +54,7 @@ precedents:
     a year.
   source_needed: false
 patterns:
-- number: 208
+- number: '208'
   name: Gradual stiffening
   text: >-
     Christopher Alexander recommends that a building’s structure be built up gradually, so that its design

@@ -59,7 +59,7 @@ precedents:
     so that large flats go to the families who need them.
   source_needed: false
 patterns:
-- number: 35
+- number: '35'
   name: Household mix
   text: >-
     Christopher Alexander recommends that every neighbourhood and every cluster of homes mix all kinds

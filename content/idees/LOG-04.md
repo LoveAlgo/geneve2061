@@ -57,7 +57,7 @@ precedents:
     de 20 à 40 % inférieurs à ceux du marché privé.
   source_needed: false
 patterns:
-- number: 79
+- number: '79'
   name: Your own home
   text: >-
     Christopher Alexander soutient que l’on ne peut être vraiment à l’aise et en bonne santé dans un logement

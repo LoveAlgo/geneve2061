@@ -59,7 +59,7 @@ precedents:
     reduced truck journeys and costs (HEPIA).
   source_needed: false
 patterns:
-- number: 248
+- number: '248'
   name: Soft tile and brick
   text: >-
     Christopher Alexander prefers soft, low-fired bricks and tiles, made with little energy, that age

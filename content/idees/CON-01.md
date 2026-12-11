@@ -48,7 +48,7 @@ precedents:
     le quartier adjacent des tours de Carouge ».
   source_needed: false
 patterns:
-- number: 21
+- number: '21'
   name: Four-story limit
   text: >-
     Christopher Alexander affirme que les immeubles élevés rendent les gens fous : au-delà d’environ quatre

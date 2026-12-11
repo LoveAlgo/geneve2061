@@ -57,7 +57,7 @@ precedents:
     besoin.
   source_needed: false
 patterns:
-- number: 35
+- number: '35'
   name: Household mix
   text: >-
     Christopher Alexander recommande que chaque quartier et chaque groupe de logements mélangent tous

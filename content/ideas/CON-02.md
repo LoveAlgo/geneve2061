@@ -52,7 +52,7 @@ precedents:
     building.
   source_needed: false
 patterns:
-- number: 128
+- number: '128'
   name: Indoor sunlight
   text: >-
     Christopher Alexander recommends placing the most important rooms of a building along its south side,

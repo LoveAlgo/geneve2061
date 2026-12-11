@@ -49,7 +49,7 @@ precedents:
     louer quand ils en ont besoin.
   source_needed: false
 patterns:
-- number: 147
+- number: '147'
   name: Communal eating
   text: >-
     Christopher Alexander décrit le repas partagé comme l’une des plus anciennes manières de souder un

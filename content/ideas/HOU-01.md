@@ -66,7 +66,7 @@ precedents:
     It is an early, experimental step towards a scientific answer to the question “where will I thrive?”.
   source_needed: false
 patterns:
-- number: 8
+- number: '8'
   name: Mosaic of subcultures
   text: >-
     Christopher Alexander argues that a city should be a mosaic of many distinct subcultures, each with

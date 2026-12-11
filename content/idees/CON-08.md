@@ -45,7 +45,7 @@ precedents:
     à 140 ans.
   source_needed: false
 patterns:
-- number: 247
+- number: '247'
   name: Paving with cracks between the stones
   text: >-
     Christopher Alexander recommande de paver les espaces extérieurs avec des pierres ou des briques posées
