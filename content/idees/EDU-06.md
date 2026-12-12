@@ -46,7 +46,7 @@ precedents:
   source_needed: false
 patterns:
 - number: 83
-  name: Maîtres et apprentis
+  name: Master and apprentices
   text: >-
     Christopher Alexander recommande d’organiser le travail dans chaque atelier, bureau et industrie de
     manière que travail et apprentissage avancent main dans la main, autour de maîtres entourés chacun

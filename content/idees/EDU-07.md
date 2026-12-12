@@ -47,7 +47,7 @@ precedents:
   source_needed: false
 patterns:
 - number: 43
-  name: L’université comme marché
+  name: University as a marketplace
   text: >-
     Christopher Alexander recommande de remplacer l’université fermée par un marché de l’apprentissage
     : chacun peut proposer un cours et chacun peut en suivre un, les cours sont annoncés en un lieu central,

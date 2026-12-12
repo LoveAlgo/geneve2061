@@ -48,7 +48,7 @@ precedents:
   source_needed: false
 patterns:
 - number: 18
-  name: Réseau d’apprentissage
+  name: Network of learning
   text: >-
     Christopher Alexander affirme que dans une société qui met l’accent sur l’enseignement, les gens deviennent
     passifs, et que des personnes actives et créatives grandissent là où l’on met l’accent sur l’apprentissage.
@@ -57,7 +57,7 @@ patterns:
     enseignent chez elles, professionnels qui prennent de jeunes aides, grands enfants qui enseignent
     aux plus petits, musées et bibliothèques.
 - number: 85
-  name: Écoles de quartier
+  name: Shopfront schools
   text: >-
     Christopher Alexander recommande, plutôt que de grandes écoles publiques, de petites écoles indépendantes
     d’une trentaine d’enfants, créées une à une dans des arcades commerciales de rues animées, pour que

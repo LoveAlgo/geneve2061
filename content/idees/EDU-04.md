@@ -46,7 +46,7 @@ precedents:
   source_needed: false
 patterns:
 - number: 98
-  name: Domaines de circulation
+  name: Circulation realms
   text: >-
     Christopher Alexander recommande d’organiser les grands bâtiments et les ensembles de bâtiments en
     une suite de domaines, chacun marqué par un portail et facile à reconnaître, pour que l’on sache toujours
