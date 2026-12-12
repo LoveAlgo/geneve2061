@@ -77,7 +77,7 @@ questions:
 view: |-
   Consistent and unique designs of street lamps, public benches, fountains, gates and entrance doors make a neighbourhood unique. New York has its yellow taxis; every neighbourhood should have a few features of its own that people remember.
 
-  In Rethink Everything, I argue that everything we do should be a work of art, and that good art is both functional and aesthetic. A bench or a street lamp is a perfect example: it has a clear function, and it can lift our spirits every day if it is beautiful and fits its surroundings. Designed neighbourhood by neighbourhood, these everyday objects become one of the easiest ways to give each place its own identity.
+  Everything we do should be a work of art, and good art should be both functional and aesthetic. A bench or a street lamp is a perfect example: it has a clear function, and it can lift our spirits every day if it is beautiful and fits its surroundings. Designed neighbourhood by neighbourhood, these everyday objects become one of the easiest ways to give each place its own identity.
 sensitive: false
 sources:
 - title: 'City of Geneva: public bench models (in French)'

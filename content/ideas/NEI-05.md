@@ -106,8 +106,8 @@ sources:
 - title: >-
     National Trust for Historic Preservation: small-town renaissance in Water Valley, Mississippi (2014)
   url: https://savingplaces.org/stories/small-town-renaissance-water-valley-miss
-- title: 'Planet Forward: Shop Fresh, the B.T.C. Old-Fashioned Grocery'
-  url: https://planetforward.org/story/shop-fresh/
+- title: B.T.C. Old-Fashioned Grocery, Water Valley
+  url: https://www.btcgrocery.com
 notes: >-
   Background: Rethink Everything (Rethink Town Planning: walkability, 1,000–3,000 people per grocery,
   BTC Old-Fashioned Grocery; Rethink Neighbourhoods: village-style neighbourhood). The story of the town

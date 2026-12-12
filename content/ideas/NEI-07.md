@@ -110,8 +110,8 @@ sources:
 - title: 'Poundbury: Design and Community Code (2019)'
   url: >-
     https://poundbury.co.uk/wp-content/uploads/2019/08/Poundbury-Design-and-Community-Code-2019.pdf
-- title: 'ULI case study: Poundbury'
-  url: https://casestudies.uli.org/wp-content/uploads/2015/12/C031014.pdf
+- title: 'Congress for the New Urbanism, Public Square: Assessing Poundbury at 30 (2023)'
+  url: https://www.cnu.org/publicsquare/2023/04/04/assessing-poundbury-30
 - title: 'Congress for the New Urbanism: Seaside, Florida'
   url: https://www.cnu.org/node/7378
 - title: 'Wikipedia: Form-based code (Seaside)'

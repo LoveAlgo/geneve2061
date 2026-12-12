@@ -101,8 +101,8 @@ sources:
     https://www.radiolac.ch/actualite/les-maisons-de-quartier-genevoises-sous-la-loupe-de-la-cour-des-comptes/
 - title: 'Wikipedia: Biblioteca de España (Medellín)'
   url: https://en.wikipedia.org/wiki/Biblioteca_de_Espa%C3%B1a_(Medell%C3%ADn)
-- title: 'De Gruyter, Building Types: Parque Biblioteca España'
-  url: https://bdt.degruyter.com/?p=19732
+- title: 'Architectural Record: Parque Biblioteca España, by Giancarlo Mazzanti (2008)'
+  url: https://www.architecturalrecord.com/articles/8132-parque-biblioteca-espaa
 - title: >-
     City of Medellín: reconstruction of the Parque Biblioteca de Santo Domingo (in Spanish)
   url: https://www.medellin.gov.co/es/?p=155293
