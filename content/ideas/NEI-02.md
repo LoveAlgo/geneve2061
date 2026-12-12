@@ -52,8 +52,8 @@ precedents:
   source_needed: false
 - place: Seattle (United States)
   text: >-
-    ran a citizen-led Neighborhood Planning Program from 1995 to 1999. More than 20,000 residents took
-    part in writing plans for 38 neighbourhoods, which the City Council then adopted.
+    ran a citizen-led Neighborhood Planning Program in the second half of the 1990s. More than 20,000
+    residents took part in writing plans for 38 neighbourhoods, which the City Council then adopted.
   source_needed: false
 patterns: []
 path:
@@ -98,7 +98,7 @@ sources:
   url: https://grea.ch/?p=4699
 - title: >-
     Canton of Geneva: Plan directeur cantonal 2030, first update, Concept (2021, in French)
-  url: https://www.ge.ch/plandirecteur2030
+  url: https://www.ge.ch/document/plan-directeur-cantonal-2030-mis-jour
 - title: 'Planning Portal: neighbourhood planning in England'
   url: >-
     https://www.planningportal.co.uk/permission/common-projects/neighbourhood-planning
@@ -108,9 +108,8 @@ sources:
   url: >-
     https://www.seattle.gov/documents/Departments/SeattlePlanningCommission/finalreport.pdf
 - title: >-
-    Crosscut: Seattle process demystified, an introduction to neighborhood planning (2008)
-  url: >-
-    https://www.cascadepbs.org/2008/04/seattle-process-demystified-introduction-neighborh
+    Teresa Lingafelter: Democratic Planning in Seattle, UCLA doctoral dissertation (2012)
+  url: https://escholarship.org/content/qt5j1034sk/qt5j1034sk.pdf
 notes: >-
   Background: Rethink Everything (Rethink Neighbourhoods: checklist for the planning and organisation
   of a local community; Rethink Town Planning: community consultation); Book 3 draft, Part “Modeltown”

@@ -43,8 +43,9 @@ precedents:
   text: >-
     was already seen as a collection of communities in Patrick Abercrombie’s County of London Plan (1943),
     which mapped the existing communities and aimed to strengthen each one around a neighbourhood centre.
-    Today the Greater London Authority uses a map of more than 600 localities, because Londoners recognise
-    places like Portobello, Hampstead or Brixton far more readily than administrative wards.
+    In 2013, the Greater London Authority’s Design for London team drew a map of London’s localities as
+    rounded shapes rather than administrative boundaries, because Londoners know places like Portobello,
+    Hampstead or Brixton far better than their official wards.
   source_needed: false
 - place: Siena (Italy)
   text: >-
@@ -101,12 +102,12 @@ sources:
     https://statistique.ge.ch/tel/publications/2026/donnees_generales/memento/dg-ms-2026.pdf
 - title: >-
     Canton of Geneva: Plan directeur cantonal 2030, first update, Concept (2021, in French)
-  url: https://www.ge.ch/plandirecteur2030
+  url: https://www.ge.ch/document/plan-directeur-cantonal-2030-mis-jour
 - title: 'Wikipedia: Greater London Plan (Abercrombie’s communities)'
   url: https://en.wikipedia.org/wiki/Greater_London_Plan
-- title: 'Greater London Authority: map layer of over 600 London localities'
-  url: >-
-    https://gis.london.gov.uk/arcgis/rest/services/apps/GGF_data_tool_3/MapServer/layers
+- title: >-
+    Mapping London: London’s Localities, a map by the Greater London Authority (2013)
+  url: https://mappinglondon.co.uk/?p=1882
 - title: 'Wikipedia: Contrade of Siena'
   url: https://en.wikipedia.org/wiki/Contrade_of_Siena
 - title: 'Visit Tuscany: contrada museums in Siena'

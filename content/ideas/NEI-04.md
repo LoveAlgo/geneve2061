@@ -97,7 +97,7 @@ sensitive: false
 sources:
 - title: >-
     Canton of Geneva: Plan directeur cantonal 2030, first update, Concept (2021, in French)
-  url: https://www.ge.ch/plandirecteur2030
+  url: https://www.ge.ch/document/plan-directeur-cantonal-2030-mis-jour
 - title: 'City of Ghent: the Circulation Plan'
   url: https://stad.gent/en/mobility-ghent/circulation-plan
 - title: 'Transport & Environment: how a Belgian city is cutting rush-hour traffic'
