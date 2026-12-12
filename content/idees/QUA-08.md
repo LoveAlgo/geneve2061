@@ -1,24 +1,24 @@
 ---
 id: QUA-08
-title: Un mobilier propre à chaque quartier
+title: Un design propre à chaque quartier
 status: ready
 summary: >-
   Genève utilise presque partout les mêmes bancs, lampadaires et panneaux. En 2061, chaque quartier a
   sa propre famille cohérente de lampadaires, bancs, fontaines, panneaux, pavages, portails et portes
   d’entrée, ce qui le rend unique et facile à reconnaître.
 vision: >-
-  En 2061, chaque quartier de Genève a son propre mobilier. Ses lampadaires, bancs, fontaines, bornes,
-  plaques de rue, numéros de maison, pavages, garde-corps, portails et même portes d’entrée partagent
-  le même style, les mêmes couleurs et le même emblème, dessinés par des artistes et des artisans locaux.
-  En traversant la ville, on remarque le changement de lampadaires et de bancs en passant dans le quartier
-  suivant, comme on remarque un changement de langue en Suisse.
+  En 2061, chaque quartier de Genève a son propre design. Ses lampadaires, bancs, fontaines, bornes, plaques
+  de rue, numéros de maison, pavages, garde-corps, portails et même portes d’entrée partagent le même
+  style, les mêmes couleurs et le même emblème, dessinés par des artistes et des artisans locaux. En traversant
+  la ville, on remarque le changement de lampadaires et de bancs en passant dans le quartier suivant,
+  comme on remarque un changement de langue en Suisse.
 today_headline: Genève a remplacé ses bancs disparates par un seul modèle pour toute la ville
 today_detail: >-
   La Ville de Genève a conçu son propre banc « Genève » pour remplacer les nombreux modèles plus anciens,
   sauf les modèles historiques ; un second modèle, le banc « Lausanne », complète la gamme. La Ville compte
   près de 3000 bancs, et une étude patrimoniale a défini des zones où seuls certains types de bancs peuvent
   être installés. Genève a rendu son mobilier urbain cohérent à l’échelle de toute la ville ; la prochaine
-  étape est de le rendre cohérent et distinct dans chaque quartier.
+  étape est de donner à chaque quartier un design cohérent et distinct.
 today_source: Ville de Genève, modèles de bancs publics et réponse à la question écrite QE-704
 today_facts:
 - >-
@@ -42,22 +42,22 @@ patterns: []
 path:
 - year: '2028'
   text: >-
-    La vision de chaque quartier décrit l’apparence de son mobilier urbain, dans le cadre de son style.
+    La vision de chaque quartier décrit le design de ses lampadaires, bancs, fontaines et panneaux, dans
+    le cadre de son style.
 - year: '2032'
   text: >-
-    Genève organise des concours pour le mobilier de chaque quartier, ouverts aux artistes et aux artisans
+    Genève organise des concours pour le design de chaque quartier, ouverts aux artistes et aux artisans
     locaux.
 - year: '2040'
   text: >-
-    Les lampadaires, bancs, panneaux et fontaines neufs ou remplacés respectent le mobilier propre à chaque
+    Les lampadaires, bancs, panneaux et fontaines neufs ou remplacés respectent le design propre à chaque
     quartier.
 - year: '2061'
   text: >-
-    Chaque quartier a sa propre famille cohérente de mobilier urbain, et l’on sait où l’on est en voyant
-    un seul banc.
+    Chaque quartier a son propre design cohérent, et l’on sait où l’on est en voyant un seul banc.
 questions:
 - >-
-  Comment un mobilier propre à chaque quartier peut-il rester abordable à fabriquer, entretenir et réparer
+  Comment un design propre à chaque quartier peut-il rester abordable à fabriquer, entretenir et réparer
   par rapport à une gamme unique pour toute la ville ?
 - >-
   Quels éléments comptent le plus pour reconnaître un quartier : lampadaires, bancs, pavages, panneaux

@@ -52,8 +52,8 @@ precedents:
   text: >-
     built its town centre in the 1860s and 1870s from local whitestone. Since the 1980s, a residents’
     trust has restored the Victorian precinct, and the town has given itself a new identity around it:
-    Steampunk HQ, an art gallery in a former grain elevator, now draws steampunk enthusiasts from around
-    the world.
+    Steampunk HQ, a museum in a former grain elevator, now draws steampunk enthusiasts from around the
+    world.
   source_needed: false
 patterns:
 - number: 99

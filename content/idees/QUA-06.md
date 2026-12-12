@@ -42,8 +42,8 @@ precedents:
   text: >-
     a construit son centre-ville dans les années 1860 et 1870 en pierre blanche locale. Depuis les années
     1980, une fondation d’habitants a restauré le quartier victorien, et la ville s’est donné une nouvelle
-    identité autour de lui : Steampunk HQ, une galerie d’art installée dans un ancien silo à grains, attire
-    aujourd’hui des passionnés de steampunk du monde entier.
+    identité autour de lui : Steampunk HQ, un musée installé dans un ancien silo à grains, attire aujourd’hui
+    des passionnés de steampunk du monde entier.
   source_needed: false
 patterns:
 - number: 99

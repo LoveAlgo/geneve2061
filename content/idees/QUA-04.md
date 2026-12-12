@@ -81,7 +81,7 @@ questions:
   Les habitants des arrières calmes se sentent-ils vraiment plus détendus et plus à l’abri des regards,
   et peut-on le mesurer ?
 view: |-
-  Une autre bonne technique d’urbanisme consiste à placer les principaux équipements à l’entrée d’un quartier. Ils servent de zone tampon, et les habitants peuvent profiter du calme et de l’intimité à l’arrière du quartier sans que des touristes s’y promènent. Je l’ai observé dans l’écovillage de Crystal Waters en Australie et dans la ville du New Urbanism de Habersham en Caroline du Sud.
+  Une autre bonne technique d’urbanisme consiste à placer les principaux commerces à l’entrée d’un quartier. Ils servent de zone tampon, et les habitants peuvent profiter du calme et de l’intimité à l’arrière du quartier sans que des touristes s’y promènent. Je l’ai observé dans l’écovillage de Crystal Waters en Australie et dans la ville du New Urbanism de Habersham en Caroline du Sud.
 
   C’est l’équivalent, pour l’intimité, d’avoir le salon à l’entrée de sa maison, et cela fonctionne pour des villages entiers comme pour des logements. C’est plus facile dans les lieux en cul-de-sac, où l’on ne peut entrer que d’un côté, comme Zermatt dans sa vallée : aucun bruit de transit, les enfants peuvent jouer en sécurité, et les voisins se rencontrent plus facilement. En ville, les commerces et les bureaux le long d’une rue principale peuvent jouer le même rôle pour les rues plus calmes qui se trouvent derrière.
 sources:
