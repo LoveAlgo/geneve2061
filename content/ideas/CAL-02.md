@@ -119,7 +119,7 @@ sources:
     url: https://www.thoma.at/en/wooden-house/wood100/
   - title: "EcoCocon: The panel system, technical performance"
     url: https://ecococon.eu
-notes: "Background: Rethink Everything (Rethink Noise: soundproof materials,
+notes: "Background: personal research notes (Rethink Noise: soundproof materials,
   noise-blocking furniture, room layout, density; Rethink Construction:
   breathing walls, Thoma). Terrabloc (Geneva earth blocks) was replaced by
   EcoCocon because earth insulates poorly. The moon-phase wood claim from

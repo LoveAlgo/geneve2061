@@ -124,7 +124,7 @@ sources:
   url: >-
     https://www.temora.nsw.gov.au/files/assets/public/v/1/narraburra-news/2024/final-nn-january-2024.pdf
 notes: >-
-  Background: Rethink Everything (Rethink Governance: label irrelevant if everyone agrees on a direction;
+  Background: personal research notes (Rethink Governance: label irrelevant if everyone agrees on a direction;
   Rethink Consensus: magnetic domains). Temora: two of the nine councillors are listed as ‘Independent
   National’ on Wikipedia. Population 6,023 (NSW Office of Local Government).
 ---

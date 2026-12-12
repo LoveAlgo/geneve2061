@@ -145,7 +145,7 @@ sources:
   - title: "Edge Foundation: building and farming in Waldorf Class 3"
     url: https://www.edge.co.uk/practice/practice-library/exploring-the-waldorf-curriculum/session-3-integrating-economic-concepts-through-building-and-farming-in-class-3
 notes: >-
-  Background: Rethink Everything (Rethink Universities: expertise is for robots;
+  Background: personal research notes (Rethink Universities: expertise is for robots;
   Rethink Jobs: from specialist to generalist); Love University (Book 3:
   blending professions). Tekos: the arts, household tasks, administration and
   building work come from Henrik’s description; the sources confirm mutual

@@ -163,7 +163,7 @@ sources:
     url: https://www.bak.admin.ch/en/foc-develops-first-ever-method-of-assessing-quality-of-baukultur
 notes: >-
   Background: Bridge Map section 4 (heritage standard, architects’ names,
-  heritage lists including disliked buildings) and Rethink Everything (Rethink
+  heritage lists including disliked buildings) and personal research notes (Rethink
   Architecture/Design: public art, no unemployment for a hundred years). Quote:
   Smaranda’s story of Belinda, Book 1 chapter 2061; the Plainpalais quote reused
   in the 2061 milestone. Sweden removed at Henrik’s request (2 Dec 2026): its

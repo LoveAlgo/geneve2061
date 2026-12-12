@@ -122,6 +122,6 @@ sources:
   - title: "Karolinska Institutet: Brain training and healthy lifestyle may slow
       down cognitive decline (March 2015)"
     url: https://news.ki.se/brain-training-and-healthy-lifestyle-may-slow-down-cognitive-decline
-notes: "Background: Rethink Everything (Rethink Check Out: the hotel check-out
+notes: "Background: personal research notes (Rethink Check Out: the hotel check-out
   image and Philippe Petit)."
 ---

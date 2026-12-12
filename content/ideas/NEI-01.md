@@ -113,7 +113,7 @@ sources:
 - title: 'Visit Tuscany: contrada museums in Siena'
   url: https://www.visittuscany.com/en/ideas/contrada-museums-in-siena/
 notes: >-
-  Background: Rethink Everything (Rethink Neighbourhoods; How to Create a Community Profile, point 13
+  Background: personal research notes (Rethink Neighbourhoods; How to Create a Community Profile, point 13
   Theme); Book 3 draft, Parts “Modeltown” and “Algo” (what makes neighbours get along). The Siena saying
   is reported by several travel sources; worth keeping as a saying, not a statistic.
 ---

@@ -109,7 +109,7 @@ sources:
 - title: '42 Lausanne: the campus'
   url: https://42lausanne.ch/en/campus
 notes: >-
-  Background: Rethink Everything (Rethink Universities: underused assets, KPIs; Rethink Business Ethics:
+  Background: personal research notes (Rethink Universities: underused assets, KPIs; Rethink Business Ethics:
   knowledge freely available); Love University (Book 3: all ages). The curiosity-led research ideas and
   the academic jargon paragraph are kept for the Research theme.
 ---

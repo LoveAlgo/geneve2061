@@ -122,7 +122,7 @@ sources:
   url: >-
     https://www.wri.org/insights/what-if-citizens-set-city-budgets-experiment-captivated-world-participatory-budgeting
 notes: >-
-  Background: Rethink Everything (Rethink Consensus: Pattern 12; Rethink Governance; Rethink Town Planning:
+  Background: personal research notes (Rethink Consensus: Pattern 12; Rethink Governance; Rethink Town Planning:
   community consultation; Rethink Neighbourhoods: governance and community work). Pattern 12 summary to
   be checked against the book. City population: 39% of 524,379 (OCSTAT 2023) ≈ 204,500.
 ---

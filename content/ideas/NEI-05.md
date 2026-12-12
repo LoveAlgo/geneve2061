@@ -109,7 +109,7 @@ sources:
 - title: B.T.C. Old-Fashioned Grocery, Water Valley
   url: https://www.btcgrocery.com
 notes: >-
-  Background: Rethink Everything (Rethink Town Planning: walkability, 1,000–3,000 people per grocery,
+  Background: personal research notes (Rethink Town Planning: walkability, 1,000–3,000 people per grocery,
   BTC Old-Fashioned Grocery; Rethink Neighbourhoods: village-style neighbourhood). The story of the town
   whose residents committed to buy from their grocer is from Henrik’s reading; source not found, so it
   stays in the author’s view. Water Valley population (3,392) is from the 2014 article.

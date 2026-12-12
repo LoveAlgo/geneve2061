@@ -155,7 +155,7 @@ sources:
   - title: "University of York: Wayfinding and signage (2018)"
     url: https://www.york.ac.uk/campus-investment/projects/signage/
 notes: "Background: Henrik's message (campuses, Geneva vs Los Angeles, Old World
-  cities vs Manhattan, teaching orientation, bus letters); Rethink Everything
+  cities vs Manhattan, teaching orientation, bus letters); personal research notes
   (Rethink Universities: Orientation; Rethink Town Planning: Orientation). Quote
   from Book 1, Part 16. The tpg renumbering is due by the end of 2026: update
   the Geneva today section and the view once it has happened. Pattern 98 summary

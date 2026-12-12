@@ -111,7 +111,7 @@ sources:
 - title: 'GOOD: should children clean their own schools? Japan thinks so'
   url: https://good.is/articles/japan-children-clean-schools
 notes: >-
-  Background: Rethink Everything (Rethink Education: building houses, growing food, sewing; Rethink Priorities).
+  Background: personal research notes (Rethink Education: building houses, growing food, sewing; Rethink Priorities).
   The Steiner school’s pupil number (about 350) comes from a school directory (doris.school): please check
   it if you keep it.
 ---

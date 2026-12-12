@@ -114,7 +114,7 @@ sources:
   url: >-
     https://www.hesge.ch/hepia/sites/default/files/raetd/documents/remco_r05_belle_terres_fiche_0.pdf
 notes: >-
-  Background: Rethink Everything (Rethink Construction: local materials, Adelaide sandstone, list of natural
+  Background: personal research notes (Rethink Construction: local materials, Adelaide sandstone, list of natural
   materials). The ‘three quarters’ figure (76%) comes from a Vaud document citing Geneva data; check its
   year. Belle-Terre is in Thônex (Communaux d’Ambilly); confirm. Pattern 248 summary to be checked against
   the book.

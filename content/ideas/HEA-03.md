@@ -107,6 +107,6 @@ sources:
   - title: "University of Cambridge, MRC Epidemiology Unit: evaluation of the UK
       Soft Drinks Industry Levy (statement, 5 December 2023)"
     url: https://www.epi.ims.cam.ac.uk/?p=19108
-notes: "Background: Rethink Everything (Rethink Health, Rethink Illness, Rethink
+notes: "Background: personal research notes (Rethink Health, Rethink Illness, Rethink
   Food, Rethink Obesity); United Cultures (Transdisciplinary Research Center)."
 ---

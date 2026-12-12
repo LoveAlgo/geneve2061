@@ -122,7 +122,7 @@ sources:
   url: >-
     https://weforum.org/stories/2017/11/these-are-the-easiest-places-to-do-business-around-the-world
 notes: >-
-  Background: Rethink Everything (Rethink Beauty: bureaucracy listed among things lacking ease; Rethink
+  Background: personal research notes (Rethink Beauty: bureaucracy listed among things lacking ease; Rethink
   Money/Economy: less bureaucracy without money); United Cultures (555-word messages); Grooters Book 1
   (Belinda: income tax abandoned). Note: Henrik said one cannot file taxes online; in Geneva this has
   been possible since 2016, so the page focuses on pre-filling.

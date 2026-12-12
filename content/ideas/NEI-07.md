@@ -117,7 +117,7 @@ sources:
 - title: 'Wikipedia: Form-based code (Seaside)'
   url: https://en.wikipedia.org/wiki/Form-based_code
 notes: >-
-  Background: Rethink Everything (Rethink Neighbourhoods: architectural style; checklist: harmonious architecture,
+  Background: personal research notes (Rethink Neighbourhoods: architectural style; checklist: harmonious architecture,
   unique features); Book 3 draft, Part “Modeltown” (authenticity and local building materials). Overlap
   with BEA-04 and BEA-09: Beauty sets the quality standard for all buildings; this page asks for each
   neighbourhood to have its own consistent style.

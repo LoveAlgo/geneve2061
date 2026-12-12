@@ -132,7 +132,7 @@ sources:
   - title: "Bayerische Seenschifffahrt: About the company and the history of
       electric boats on the Königssee"
     url: https://www.seenschifffahrt.de/en/company/about-the-bss
-notes: "Background: Rethink Everything (Rethink Noise: walkability,
+notes: "Background: personal research notes (Rethink Noise: walkability,
   noise-absorbing asphalt, the pandemic and wildlife; Rethink Sound: the
   logarithmic decibel scale). Pattern summaries 11 and 59 to be checked against
   the book."

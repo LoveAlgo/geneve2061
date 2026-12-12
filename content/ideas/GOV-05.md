@@ -148,7 +148,7 @@ sources:
       democratic elections
     url: https://www.asianews.it/news-en/Only-university-graduates-to-run-for-office-in-Bhutans-first-democratic-elections-7604.html
 notes: >-
-  Background: Rethink Everything (Rethink Leadership; Rethink Town Planning:
+  Background: personal research notes (Rethink Leadership; Rethink Town Planning:
   walkability and community consultation). The militia fact is general
   knowledge. Date of the Le Temps article on department criteria to be checked.
 ---

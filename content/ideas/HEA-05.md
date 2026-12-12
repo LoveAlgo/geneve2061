@@ -113,6 +113,6 @@ sources:
   - title: "World Health Organization: Optimal timing of cord clamping for the
       prevention of iron deficiency anaemia in infants"
     url: https://www.who.int/tools/elena/interventions/cord-clamping
-notes: Neither Rethink Everything nor the published Grooters books cover births.
+notes: Neither personal research notes nor the published Grooters books cover births.
   Author’s view drafted by Claude for Henrik to review.
 ---

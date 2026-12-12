@@ -151,7 +151,7 @@ sources:
     url: https://www.taylorfrancis.com/books/9781315881379/chapters/10.4324/9781315881379-8
   - title: "Switzerland Tourism: Six kilometres of arcades in Bern"
     url: https://www.myswitzerland.com/en/experiences/six-kilometres-of-arcades
-notes: "Background: Rethink Everything (Rethink Art: everything a work of art,
+notes: "Background: personal research notes (Rethink Art: everything a work of art,
   elegance, Pattern 249, modern art ignores the principles) and Henrik’s message
   of 26 Nov 2026 (symmetry, colour theory, colormebeautiful.com). Pattern
   summaries 166, 249, 250 to be checked against the book."

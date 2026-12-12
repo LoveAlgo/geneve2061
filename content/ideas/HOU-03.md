@@ -129,7 +129,7 @@ sources:
 - title: 'Shelterforce: Zurich’s non-profit housing co-ops'
   url: https://shelterforce.org/?p=34452
 notes: >-
-  Background: Rethink Everything (Rethink the Property Market: profit motive, beneficiaries of high prices,
+  Background: personal research notes (Rethink the Property Market: profit motive, beneficiaries of high prices,
   the one-rule, landlord-tenant tribunals as a red flag, trusts; Rethink Money). Today section from the
   PDCn brochure Envie d’habiter (project file PDCn_00), pages 16-20. The former idea on landlords’ abuse
   of power is folded into this page (vision and author’s view).

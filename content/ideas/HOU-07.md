@@ -121,7 +121,7 @@ sources:
 - title: 'Comparis: how to get a cooperative flat'
   url: https://en.comparis.ch/immobilien/wohnungssuche/genossenschaftswohnung
 notes: >-
-  Background: Rethink Everything (Rethink Housemates: life phases). Merges former ideas 6 (dual market)
+  Background: personal research notes (Rethink Housemates: life phases). Merges former ideas 6 (dual market)
   and 10 (stage of life), as agreed on 10 Dec 2026. Check the two five-room figures (CHF 1,575 and 2,441)
   against the OCSTAT chart: the PDF text could not be read cleanly. No reliable figure found yet for an
   “expat premium”; the page only describes it in words. Pattern 35 summary to be checked against the book.

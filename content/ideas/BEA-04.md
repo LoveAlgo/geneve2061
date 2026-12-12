@@ -169,7 +169,7 @@ sources:
 - title: 'DPZ: Habersham'
   url: https://www.dpz.com/projects/habersham/
 notes: >-
-  Background: Rethink Everything (Rethink Architecture/Design: Emperor’s New Clothes, public art, Vitruvius,
+  Background: personal research notes (Rethink Architecture/Design: Emperor’s New Clothes, public art, Vitruvius,
   Montparnasse vs Eiffel; Rethink Construction: local materials, Adelaide). Egyptians from Henrik’s message
   of 26 Nov 2026. Pattern summaries 116 and 117 to be checked against the book. Poundbury, Cayalá and
   Habersham added at Henrik’s request (26 Nov 2026).

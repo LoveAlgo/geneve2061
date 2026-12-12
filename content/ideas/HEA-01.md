@@ -97,6 +97,6 @@ sources:
     url: https://bransch.trafikverket.se/en/startpage/operations/Operations-road/vision-zero-academy/Background-Vision-Zero/
   - title: "CIHT: Zero pedestrian and cyclist deaths in Oslo last year (January 2020)"
     url: https://www.ciht.org.uk/news/zero-pedestrian-and-cyclist-deaths-in-oslo-last-year/
-notes: "Background: Rethink Everything (Rethink Transport, Rethink Town
+notes: "Background: personal research notes (Rethink Transport, Rethink Town
   Planning, Rethink Noise)."
 ---

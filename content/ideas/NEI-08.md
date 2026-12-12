@@ -102,7 +102,7 @@ sources:
 - title: 'Wikimedia Commons: Siena (plaques and street lamps of the contrade)'
   url: https://commons.wikimedia.org/wiki/Siena
 notes: >-
-  Background: Rethink Everything (Rethink Art: everything should be a work of art; checklist: unique features,
+  Background: personal research notes (Rethink Art: everything should be a work of art; checklist: unique features,
   e.g. NYC yellow taxis). Overlap with BEA-05: Beauty asks for each lamp or bench to be beautiful; this
   page asks for each neighbourhood’s furniture to be consistent and its own. No pattern from A Pattern
   Language fits closely; Pattern 252 Pools of light is already used on BEA-05. Siena also appears on NEI-01,

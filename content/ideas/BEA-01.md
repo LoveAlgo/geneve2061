@@ -148,7 +148,7 @@ sources:
     Network Journal (2004)
   url: https://doi.org/10.1007/s00004-004-0002-y
 notes: >-
-  Background: Rethink Everything (Rethink Beauty: golden ratio as Nature's building code, beauty is order,
+  Background: personal research notes (Rethink Beauty: golden ratio as Nature's building code, beauty is order,
   the subconscious as an order-seeking machine, natural materials). HRV link from Henrik's message of
   26 Nov 2026. No Pattern Language pattern attached; symmetry, proportion and repetition (Pattern 166)
   belong to BEA-02. Le Corbusier removed at Henrik’s request (26 Nov 2026).

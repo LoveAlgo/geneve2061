@@ -117,6 +117,6 @@ sources:
   url: >-
     https://www.moe.gov.sg/news/parliamentary-replies/20260112-unutilised-skillsfuture-credits-and-transfer-options-to-immediate-family-members-especially-elderly-or-ones-with-debilitating-illnesses-or-disabilities
 notes: >-
-  Background: Rethink Everything (Rethink Education: lifelong learning, Australia); Love University (Book
+  Background: personal research notes (Rethink Education: lifelong learning, Australia); Love University (Book
   3: all ages); Book 1 Part 16 (career advisory and upskilling on Belinda’s island).
 ---

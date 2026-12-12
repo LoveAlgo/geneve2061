@@ -124,6 +124,6 @@ sources:
 - title: 'New Zealand Treasury: The Wellbeing Budget 2019'
   url: https://treasury.govt.nz/publications/wellbeing-budget/wellbeing-budget-2019
 notes: >-
-  Background: Rethink Everything (Rethink Leadership: airline/train destination; Rethink Governance: vision
+  Background: personal research notes (Rethink Leadership: airline/train destination; Rethink Governance: vision
   and mission). New Zealand: ‘more than 60 indicators’ from ANZSOG (Mintrom, 2019).
 ---

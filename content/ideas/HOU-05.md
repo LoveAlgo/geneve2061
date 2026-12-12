@@ -139,7 +139,7 @@ sources:
   url: >-
     https://www.srf.ch/news/zuerich-schaffhausen-ein-neues-stueck-stadt-auf-dem-tramdepot
 notes: >-
-  Background: Rethink Everything (Rethink Communities: casting analogy, choosing our neighbours, social
+  Background: personal research notes (Rethink Communities: casting analogy, choosing our neighbours, social
   mask; Rethink Jobs: Apply for a Life, community database); Book 3 draft, Part 43 “Algo” (Love Thy Neighbour,
   the three energies applied to neighbours). Habitat participatif figures from Habitat Participatif France
   (report of January 2025). Pattern 37 summary to be checked against the book.

@@ -133,7 +133,7 @@ sources:
 - title: Global Ecovillage Network
   url: https://ecovillage.org
 notes: >-
-  Background: Rethink Everything (Rethink Immigration: three aspects of well-being, bus tickets, names,
+  Background: personal research notes (Rethink Immigration: three aspects of well-being, bus tickets, names,
   algorithm; Rethink Jobs: Apply for a Life); Bridge Map v4 section 11 (people will move where they thrive,
   countryside); United Cultures (Universal Placement Coordination). Grand Genève vision: project file
   01_SYNTHESE, pages 8-9. Pattern 8 summary to be checked against the book.

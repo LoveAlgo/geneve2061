@@ -112,7 +112,7 @@ sources:
     Canton of Fribourg: good practices, the Hunziker quarter in Zurich (2022, in German)
   url: https://fr.ch/de/document/476066
 notes: >-
-  Background: Rethink Everything (Rethink Housemates: noise levels; Rethink Freedom; Rethink Noise). Materials
+  Background: personal research notes (Rethink Housemates: noise levels; Rethink Freedom; Rethink Noise). Materials
   (hempcrete, solid wood, straw) are covered in CAL-02 Quiet homes and the Construction theme, as agreed
   on 10 Dec 2026: link to them from this page if the site allows. French title proposal: “Moins on s’entend,
   mieux on s’entend”.

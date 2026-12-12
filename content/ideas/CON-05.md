@@ -97,7 +97,7 @@ sources:
   url: >-
     https://structurae.net/en/literature/journal-article/case-study-k-118-the-reuse-of-building-components-in-winterthur-switzerland
 notes: >-
-  Background: Rethink Everything (Rethink Architecture/Design: most buildings need to be fixed or replaced,
+  Background: personal research notes (Rethink Architecture/Design: most buildings need to be fixed or replaced,
   no unemployment for a hundred years; ugly buildings last less long). The Meyrin precedent comes from
   a slide in the baubüro in situ presentation; add a project source if possible. Links to the Waste theme
   (WAS).

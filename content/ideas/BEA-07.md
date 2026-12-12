@@ -119,7 +119,7 @@ sources:
   - title: Color Me Beautiful
     url: https://www.colormebeautiful.com
 notes: >-
-  Background: Rethink Everything (Rethink Beauty: needs, exercise, love,
+  Background: personal research notes (Rethink Beauty: needs, exercise, love,
   education; Rethink Fashion rules 1, 2 and 4, stylist and colour blindness).
   Fashion rule 3 (dress for your gender) left out of the page, to be decided by
   Henrik. No Pattern Language pattern attached.

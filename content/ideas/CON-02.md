@@ -104,7 +104,7 @@ sources:
 - title: 'Australian Government: Your Home'
   url: https://www.yourhome.gov.au
 notes: >-
-  Background: Rethink Everything (Rethink Construction: Your Home, north/south facing, insulation advice);
+  Background: personal research notes (Rethink Construction: Your Home, north/south facing, insulation advice);
   Book 1 Part 16 (off the grid, free energy). Energy production itself belongs to the Energy theme (ENE).
   Pattern 128 summary to be checked against the book.
 ---

@@ -111,7 +111,7 @@ sources:
     Teresa Lingafelter: Democratic Planning in Seattle, UCLA doctoral dissertation (2012)
   url: https://escholarship.org/content/qt5j1034sk/qt5j1034sk.pdf
 notes: >-
-  Background: Rethink Everything (Rethink Neighbourhoods: checklist for the planning and organisation
+  Background: personal research notes (Rethink Neighbourhoods: checklist for the planning and organisation
   of a local community; Rethink Town Planning: community consultation); Book 3 draft, Part “Modeltown”
   (Modella’s direction of a town and city visioning). No pattern from A Pattern Language fits closely;
   Pattern 12 Community of 7000 is already used on GOV-07.

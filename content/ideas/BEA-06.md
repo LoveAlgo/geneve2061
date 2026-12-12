@@ -115,7 +115,7 @@ sources:
   url: >-
     https://www.techniques-ingenieur.fr/actualite/articles/grenoble-bientot-liberee-de-la-publicite-3603/
 notes: >-
-  Background: Rethink Everything (Rethink Advertising; Rethink Fashion rule 1). Readiness changed from
+  Background: personal research notes (Rethink Advertising; Rethink Fashion rule 1). Readiness changed from
   Political will to Done somewhere because Vernier has done it within the canton. The vote margin of under
   1,700 votes is from the Bridge Map (22,401 to 20,733).
 ---

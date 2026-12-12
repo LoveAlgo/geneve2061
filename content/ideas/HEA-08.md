@@ -114,7 +114,7 @@ sources:
   - title: "Science News: Work on protein structure and design wins the 2024
       chemistry Nobel (October 2024)"
     url: https://www.sciencenews.org/article/nobel-prize-chemistry-2024-proteins
-notes: "Background: Rethink Everything (Rethink Illness: Laurence Magne quote,
+notes: "Background: personal research notes (Rethink Illness: Laurence Magne quote,
   symptoms vs causes, the dashboard image; Rethink Health: a world where doctors
   are not needed). Quote corrects the typo “princimple” in the printed Book 1,
   p. 288."

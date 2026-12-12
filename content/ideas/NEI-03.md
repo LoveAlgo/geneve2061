@@ -117,7 +117,7 @@ sources:
 - title: 'Expedia: La Promenade du Peyrou'
   url: https://expedia.ie/La-Promenade-Du-Peyrou-Ecusson.d6068889.Attraction
 notes: >-
-  Background: Rethink Everything (Community Boundaries: exact boundaries, entrance as “en trance”, natural
+  Background: personal research notes (Community Boundaries: exact boundaries, entrance as “en trance”, natural
   boundaries; Rethink Town Planning: orientation). Merges former ideas 2 (clear boundaries) and 3 (neighbourhood
   gates), as agreed on 12 Dec 2026. Gates were first planned under BEA-05; BEA-05 can now link here.
 ---

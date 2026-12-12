@@ -114,7 +114,7 @@ sources:
   url: >-
     https://d33zlqvn7ozo9w.cloudfront.net/wp-content/uploads/2021/01/MAW-Information-_EN-_Duplex-Architekten.pdf
 notes: >-
-  Background: Rethink Everything (Rethink Housemates: main causes of conflict, compatibility, house rules;
+  Background: personal research notes (Rethink Housemates: main causes of conflict, compatibility, house rules;
   Rethink Communities: co-housing developed in Denmark in the 1960s). Henrik’s note of 10 Dec 2026: the
   shared laundry is a bad example of shared space, Danish cohousing is the good one. Swiss average of
   about 45 m² per person as given in the Kalkbreite literature. Pattern 147 summary to be checked against

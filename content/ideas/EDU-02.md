@@ -104,6 +104,6 @@ sources:
     https://www.unige.ch/medias/2026/impro-meditation-et-jeux-soutiennent-les-ados-anxieux
 notes: >-
   Merges the former ideas 5 (social driver’s licence) and 6 (superpowers, apply for a life). Background:
-  Rethink Everything (Rethink Education, superpowers section, Rethink Universities); United Cultures (self-knowledge
+  personal research notes (Rethink Education, superpowers section, Rethink Universities); United Cultures (self-knowledge
   and relationships); Love University in Book 3. Marked sensitive because it mentions suicidal thoughts.
 ---

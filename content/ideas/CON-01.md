@@ -125,7 +125,7 @@ sources:
 - title: 'Canton of Geneva: Plan directeur cantonal 2030, brochure “Envie” (in French)'
   url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_00_BrochureEnvie_CE.pdf
 notes: >-
-  Background: Rethink Everything (Rethink Jobs: just because we can build skyscrapers doesn’t mean we
+  Background: personal research notes (Rethink Jobs: just because we can build skyscrapers doesn’t mean we
   should); Henrik’s message of 11 Dec 2026 (parents’ duplex, Haussmann buildings, Turning Torso). Carouge
   precedent from the PDCn brochure Envie d’habiter (project file PDCn_00), page 26. The claim that Turning
   Torso tenants move out after a few years has no source yet and is left out. Pattern 21 summary to be

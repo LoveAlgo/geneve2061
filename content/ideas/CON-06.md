@@ -111,7 +111,7 @@ sources:
   url: >-
     https://lebonbon.fr/paris/loisirs/a-2h-paris-ce-projet-medieval-unique-fascine-300-000-visiteurs-an/
 notes: >-
-  Background: Rethink Everything (Rethink Construction: who should build a building, village help, no
+  Background: personal research notes (Rethink Construction: who should build a building, village help, no
   heart, roommate anecdote, Thoma site in Germany, money a poor motivator, piece of art; Rethink Architecture/Design:
   a dozen professionals who fail to question the design). Jessica Mille suggested by Henrik on 11 Dec
   2026: her website only states that craftsmanship is at the heart of her projects; the description of

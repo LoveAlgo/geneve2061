@@ -128,7 +128,7 @@ sources:
     url: https://nhwstat.org/health/mortality-and-causes-death/suicide
   - title: "UK Government: Loneliness Annual Report (January 2020)"
     url: https://www.gov.uk/government/publications/loneliness-annual-report-the-first-year/loneliness-annual-report-january-2020--2
-notes: "Background: Rethink Everything (Rethink Check Out, Rethink Happiness,
+notes: "Background: personal research notes (Rethink Check Out, Rethink Happiness,
   Rethink Emotions, Rethink Your Life Setup); United Cultures (Universal
   Placement Coordination)."
 ---

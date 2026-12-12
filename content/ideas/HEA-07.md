@@ -107,7 +107,7 @@ sources:
     url: https://gcnf.org/how-japan-leverages-school-meals-as-a-living-textbook-for-lifelong-healthy-eating/
   - title: "South London Gallery: The Pioneer Health Centre"
     url: https://www.southlondongallery.org/archive-room/archive-and-local-history/the-pioneer-health-centre/
-notes: "Background: Rethink Everything (Rethink Health: the Healfi model,
+notes: "Background: personal research notes (Rethink Health: the Healfi model,
   symptoms and causes, taking responsibility; Rethink Illness). Pattern 47
   summary to be checked against the book."
 ---

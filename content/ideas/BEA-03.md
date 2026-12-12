@@ -133,7 +133,7 @@ sources:
     url: https://ich.unesco.org/en/RL/the-compagnonnage-network-of-knowledge-and-identity-in-apprenticeship-00441
   - title: "Wikipedia: Architectural Uprising (Arkitekturupproret)"
     url: https://en.wikipedia.org/wiki/Arkitekturupproret
-notes: "Background: Rethink Everything (Rethink Architecture/Design: the dozen
+notes: "Background: personal research notes (Rethink Architecture/Design: the dozen
   professionals, re-educating architects, lay people asking why). Quote: Modella
   in Sydney, Book 1 Part 9 (Modella studied at Notre Dame). Pattern 83 summary
   to be checked against the book. HEPIA’s architecture programme is from general

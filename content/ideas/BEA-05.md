@@ -153,7 +153,7 @@ sources:
   - title: "Sukovata, V.: The Moscow Underground of the Stalin Time (1934–1953),
       ICOMOS Hefte"
     url: https://journals.ub.uni-heidelberg.de/index.php/icomoshefte/article/view/103586/98501
-notes: "Background: Rethink Everything (Rethink Art: functional and aesthetic,
+notes: "Background: personal research notes (Rethink Art: functional and aesthetic,
   ugliness turned into beauty) and Bridge Map section 4 (metro stations).
   Henrik’s Bridge Map says the Léman Express stations have no art: the Mire
   video-art project exists, so the view was reworded. Street lamps, electric

@@ -117,6 +117,6 @@ sources:
 - title: 'EDK: vocational education and training (VET)'
   url: https://edk.ch/en/education-system-ch/post-compulsory/upper-secondary/vet
 notes: "No Grooters quote found in Book 1, Part 16 for this idea; the quote fields are left empty. Background:\
-  \ Rethink Everything (Thoma and his grandfather; Rethink Jobs: Civilian Conservation Corps); Love University\
+  \ personal research notes (Thoma and his grandfather; Rethink Jobs: Civilian Conservation Corps); Love University\
   \ (Book 3). "
 ---

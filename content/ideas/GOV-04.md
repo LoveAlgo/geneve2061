@@ -105,7 +105,7 @@ sources:
 - title: 'Channel 4 News: taxes are an open secret in Scandinavia'
   url: https://channel4.com/news/taxes-are-an-open-secret-in-scandinavia
 notes: >-
-  Background: Rethink Everything (Rethink Power, Rethink Leadership, Rethink Business Ethics); United
+  Background: personal research notes (Rethink Power, Rethink Leadership, Rethink Business Ethics); United
   Cultures (natural power, 555-word messages). Sweden precedent: Channel 4 source; a Swedish official
   source would be better.
 ---

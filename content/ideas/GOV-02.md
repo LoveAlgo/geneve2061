@@ -117,6 +117,6 @@ sources:
 - title: 'Ballotpedia: approval voting'
   url: https://ballotpedia.org/Approval_voting
 notes: >-
-  Background: Rethink Everything (Rethink Consensus, Rethink Power); Bridge Map section 1. Readiness:
+  Background: personal research notes (Rethink Consensus, Rethink Power); Bridge Map section 1. Readiness:
   research frontier, as in the Bridge Map (consent at city scale has no precedent).
 ---

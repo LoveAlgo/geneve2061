@@ -108,7 +108,7 @@ sources:
 - title: 'Habersham: homeowner amenities and the town centre Marketplace'
   url: https://habershamsc.com/amenities
 notes: >-
-  Background: Rethink Everything (Community Boundaries: boundaries inside the community and privacy, intimacy
+  Background: personal research notes (Community Boundaries: boundaries inside the community and privacy, intimacy
   gradient, cul-de-sac towns, Crystal Waters, Habersham, Zermatt). Crystal Waters is kept in the author’s
   view as Henrik’s own observation: published sources describe its village centre but do not say it is
   at the entrance. Witchcliffe Ecovillage was considered and dropped because its sources disagree on where

@@ -121,7 +121,7 @@ sources:
 - title: 'Housing Standardisation: Switzerland and Zurich'
   url: https://housingstandardisation.com/systems/switzerland
 notes: >-
-  Background: Rethink Everything (Rethink the Property Market: renovation anecdote, bonds, mortgages).
+  Background: personal research notes (Rethink the Property Market: renovation anecdote, bonds, mortgages).
   Codha’s purpose from its early statutes as quoted by socioeco.org. Pattern 79 summary to be checked
   against the book.
 ---

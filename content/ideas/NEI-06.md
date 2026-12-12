@@ -112,7 +112,7 @@ sources:
   url: >-
     https://nzherald.co.nz/nz/frank-film-how-oamaru-moved-forwards-by-going-backwards/OYWYGXUJHPOZNE4QAXRAR7JF6Y
 notes: >-
-  Background: Rethink Everything (The Importance of a Main Building; Rethink Landmarks, incl. Steampunk
+  Background: personal research notes (The Importance of a Main Building; Rethink Landmarks, incl. Steampunk
   HQ in Oamaru); Book 3 draft, Part “Modeltown” (main building capturing the direction of the community).
   Book 1, Part 15 “Steamaru” is set in Ōamaru. Overlap with MOB-07 (landmarks for orientation): this page
   is about identity and meeting, MOB-07 about finding the way.

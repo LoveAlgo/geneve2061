@@ -118,7 +118,7 @@ sources:
 - title: 'Science Friday: Can science help build happier cities? (Colin Ellard)'
   url: https://www.sciencefriday.com/segments/can-science-help-build-happier-cities/
 notes: >-
-  Background: Rethink Everything (Rethink Art: Sussman disproves the taste myth; Rethink Architecture/Design:
+  Background: personal research notes (Rethink Art: Sussman disproves the taste myth; Rethink Architecture/Design:
   subconscious stress, health) and Bridge Map section 4 (science-based decisions, research frontier).
   Quote: Smaranda’s story of Belinda, Book 1 chapter 2061. The Whole Foods finding is summarised from
   press coverage of Ellard’s study; his own publication would be a stronger source.

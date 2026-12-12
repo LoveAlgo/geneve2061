@@ -116,7 +116,7 @@ sources:
 - title: 'Wikipedia: Los Horcones'
   url: https://en.wikipedia.org/wiki/Los_Horcones
 notes: >-
-  Background: Rethink Everything (Rethink Consensus: Walden Two, Paul Wheaton, vegan community example).
+  Background: personal research notes (Rethink Consensus: Walden Two, Paul Wheaton, vegan community example).
   Readiness set to Engineering and scale: the principle works in communities and in single fields (SNB),
   but not yet for a whole city. Article 106 of the Geneva constitution: the Conseil d’État organises the
   departments, changes approved by the Grand Conseil.

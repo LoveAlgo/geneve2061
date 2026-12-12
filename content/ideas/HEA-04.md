@@ -108,7 +108,7 @@ sources:
     url: https://www.pbs.org/newshour/world/dutch-retirement-home-offers-rent-free-housing-students-one-condition
   - title: "UK Government: Loneliness Annual Report (January 2020)"
     url: https://www.gov.uk/government/publications/loneliness-annual-report-the-first-year/loneliness-annual-report-january-2020--2
-notes: "Background: Rethink Everything (Rethink Communication: touch and
+notes: "Background: personal research notes (Rethink Communication: touch and
   oxytocin; Rethink Food: healthy emotional food; Rethink the Future: love and
   the five love languages)."
 ---

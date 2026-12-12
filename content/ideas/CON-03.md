@@ -155,7 +155,7 @@ sources:
   - title: "Musée du patrimoine: the Maison Feuillette and its outbuildings"
     url: https://museedupatrimoine.fr/house-feuillete-and-its-outbuildings-loiret/45569.html?lang=en
 notes: >-
-  Background: Rethink Everything (Rethink Construction: natural and local
+  Background: personal research notes (Rethink Construction: natural and local
   materials, breathing walls, hempcrete, Thoma and moon wood; Rethink Noise:
   soundproof natural materials). The moon-wood claim is presented as the
   author’s belief and as an open question, because the scientific evidence is

@@ -140,7 +140,7 @@ sources:
 - title: 'City of Tornio: cross-border cooperation'
   url: https://tornio.fi/?p=17016
 notes: >-
-  Background: Rethink Everything (Rethink Freedom: border controls, where you are allowed to live); United
+  Background: personal research notes (Rethink Freedom: border controls, where you are allowed to live); United
   Cultures; Book 1 Part 16 (Boss: we cannot close the borders, change the whole world). Grand Genève vision:
   project file 01_SYNTHESE, page 9. Free Movement agreement date (2002) from general knowledge, add an
   official source if wanted.

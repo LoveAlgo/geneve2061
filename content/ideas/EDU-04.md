@@ -112,7 +112,7 @@ sources:
   url: >-
     https://www.dnb.de/EN/Professionell/DDC-Deutsch/DDC-international/ddcInternational.html
 notes: >-
-  Background: Rethink Everything (Rethink Education: Dewey, Indigenous knowledge; Rethink Universities:
+  Background: personal research notes (Rethink Education: Dewey, Indigenous knowledge; Rethink Universities:
   orientation); Love University’s library as a memory palace (Book 3). Quote: Xylon explaining Marstone’s
   memory-palace architecture to Verity (Book 2, Part 23). Please check Pattern 98 against your copy of
   A Pattern Language.
