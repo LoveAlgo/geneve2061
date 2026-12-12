@@ -79,7 +79,13 @@ en:
   side_glance_missing: "Still missing:"
   side_glance_also: Also relevant to
   side_glance_walk: On Verity’s walk
-  side_toc_title: On this page
+  search_label: Search
+  search_placeholder: "Search ideas and themes, e.g. Carouge, trees, HEA-01"
+  search_close: Close search
+  search_none: No results.
+  search_one: 1 result
+  search_many: "{n} results"
+  search_error: The search is not available at the moment. Please try again later.
   side_theme_ideas: "Ideas in this theme:"
   side_timeline_title: Five centuries of reform
   side_timeline:
@@ -177,7 +183,13 @@ fr:
   side_glance_missing: "Il manque encore :"
   side_glance_also: Concerne aussi
   side_glance_walk: Sur la balade de Verity
-  side_toc_title: Sur cette page
+  search_label: Rechercher
+  search_placeholder: "Rechercher des idées et des thèmes, p. ex. Carouge, arbres, SAN-01"
+  search_close: Fermer la recherche
+  search_none: Aucun résultat.
+  search_one: 1 résultat
+  search_many: "{n} résultats"
+  search_error: La recherche n’est pas disponible pour le moment. Veuillez réessayer plus tard.
   side_theme_ideas: "Idées de ce thème :"
   side_timeline_title: Cinq siècles de réforme
   side_timeline:

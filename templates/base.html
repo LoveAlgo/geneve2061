@@ -21,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@1,600&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ root }}assets/style.css">
+<script src="{{ root }}assets/search.js" defer></script>
 </head>
 <body>
 <header class="site">
@@ -31,8 +32,18 @@
       <a href="{{ base }}themes/"{% if nav == 'themes' %} aria-current="page"{% endif %}>{{ t.nav_themes }}</a>
       <a href="{{ base }}grooters/"{% if nav == 'grooters' %} aria-current="page"{% endif %}>{{ t.nav_grooters }}</a>
       <a href="{{ base }}{{ 'a-propos' if lang == 'fr' else 'about' }}/"{% if nav == 'about' %} aria-current="page"{% endif %}>{{ t.nav_about }}</a>
+      <button type="button" id="search-open" class="search-btn" aria-expanded="false" aria-controls="search" title="{{ t.search_label }}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="search-btn-text">{{ t.search_label }}</span></button>
       <a class="lang" href="{{ alt }}" hreflang="{{ other }}" lang="{{ other }}" title="{{ t.switch_label }}">{{ t.switch_short }}</a>
     </nav>
+  </div>
+  <div id="search" class="search" role="search" hidden data-root="{{ root }}" data-index="{{ root }}assets/search-{{ lang }}.json"
+       data-none="{{ t.search_none }}" data-one="{{ t.search_one }}" data-many="{{ t.search_many }}" data-error="{{ t.search_error }}">
+    <div class="search-row">
+      <input type="search" placeholder="{{ t.search_placeholder }}" aria-label="{{ t.search_label }}" autocomplete="off" spellcheck="false">
+      <button type="button" class="search-close" aria-label="{{ t.search_close }}" title="{{ t.search_close }}">×</button>
+    </div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ol class="search-results"></ol>
   </div>
 </header>
 <main id="main" class="frame">

@@ -4,6 +4,7 @@ Reads content/ and data/, writes the complete static site into _site/.
 Run:  python build.py   (add --strict to stop on problems)
 """
 import copy
+import json
 import unicodedata
 import re
 import shutil
@@ -64,6 +65,28 @@ def typo_all(obj):
     if isinstance(obj, dict):
         return {k: (v if k in ("url", "id", "code", "theme", "status", "readiness") else typo_all(v)) for k, v in obj.items()}
     return obj
+
+
+def plain(text):
+    """Text for the search index: no HTML tags, no [[CODE]] or [link](url) markup, single spaces."""
+    s = re.sub(r"<[^>]+>", " ", str(text or ""))
+    s = re.sub(r"\[\[([A-Za-z]{3}-\d{2})\]\]", r"\1", s)
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r"\1", s)
+    s = s.replace("&nbsp;", " ").replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"').replace("&#39;", "'")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def idea_text(e):
+    """All the readable text of an idea page, for the search index."""
+    parts = [e.get("vision"), e.get("quote_text"), e.get("today_headline"), e.get("today_detail")]
+    parts += list(e.get("today_facts") or [])
+    parts += [f"{p.get('place', '')} {p.get('text', '')}" for p in e.get("precedents") or []]
+    parts += [f"{p.get('number', '')} {p.get('name', '')} {p.get('text', '')}" for p in e.get("patterns") or []]
+    parts += [f"{p.get('year', '')} {p.get('text', '')}" for p in e.get("path") or []]
+    parts += list(e.get("questions") or [])
+    parts += [e.get("view")]
+    parts = [plain(x) for x in parts if x]
+    return " ".join(x if x[-1] in ".!?…:;»”\"" else x + "." for x in parts if x)
 
 
 def main():
@@ -288,6 +311,30 @@ def main():
         meta["html"] = md(body)
         write(lang, page_path(lang, "grooters"), "grooters.html", page_path(other, "grooters"), nav="grooters",
               page_title=meta.get("title", "Grooters"), page=meta)
+
+    # Search index, one file per language, read by assets/search.js in the visitor's browser
+    search = {"fr": [], "en": []}
+    for lang in LANGS:
+        for t in themes[lang]:
+            search[lang].append(dict(k="theme", id=t["code"], t=t["name"], u=page_path(lang, "theme", t["key"]),
+                                     s=plain(t.get("heading") or t.get("covers")),
+                                     x=plain(" ".join([t.get("covers", ""), t.get("intro_html", "")]))))
+    for e, f in pairs:
+        for lang, idea in (("en", e), ("fr", f)):
+            if not visible(idea):
+                continue
+            search[lang].append(dict(k="idea", id=idea["id"], t=idea.get("title", idea["id"]),
+                                     th=tkey[lang][e["theme"]]["name"], u=page_path(lang, "idea", idea["id"]),
+                                     s=plain(idea.get("summary")),
+                                     x=idea_text(idea) if idea.get("status") == "ready" else ""))
+    for lang in LANGS:
+        for kind, src in (("about", about_src), ("grooters", grooters_src)):
+            meta, body = load_front_matter(src[lang])
+            body = re.sub(r"\[\[bridge-diagram\]\]", " ", body)
+            search[lang].append(dict(k="page", id="", t=meta.get("title", ""), u=page_path(lang, kind),
+                                     s="", x=plain(md(body))))
+        (OUT / "assets" / f"search-{lang}.json").write_text(
+            json.dumps(search[lang], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     # Sitemap and robots.txt, so search engines find every page
     urls = "".join(f"  <url><loc>{SITE_URL}/{rel}</loc></url>\n" for rel in written)

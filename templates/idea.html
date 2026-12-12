@@ -95,19 +95,4 @@
   </dl>
 </section>
 {{ side.download() }}
-{% if e.status == 'ready' %}
-<section class="card card-toc">
-  <h2>{{ t.side_toc_title }}</h2>
-  <ul class="toc">
-    <li><a href="#s-vision">{{ t.h_vision }}</a></li>
-    <li><a href="#s-today">{{ t.h_today }}</a></li>
-    {% if e.precedents %}<li><a href="#s-done">{{ t.h_done }}</a></li>{% endif %}
-    {% if e.patterns %}<li><a href="#s-patterns">{{ t.h_patterns }}</a></li>{% endif %}
-    <li><a href="#s-far">{{ t.h_far }}</a></li>
-    {% if e.path %}<li><a href="#s-path">{{ t.h_path }}</a></li>{% endif %}
-    {% if e.questions %}<li><a href="#s-questions">{{ t.h_questions }}</a></li>{% endif %}
-    {% if e.sources %}<li><a href="#s-sources">{{ t.h_sources }}</a></li>{% endif %}
-  </ul>
-</section>
-{% endif %}
 {% endblock %}
