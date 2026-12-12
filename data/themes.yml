@@ -129,6 +129,15 @@ themes:
     covers: Urban form, density, local centres, villages
     name_fr: Quartiers
     code_fr: QUA
+    heading: "Neighbourhoods: a city of villages."
+    intro: >-
+      On her walk through Geneva in 2061, Verity crosses from the market on the
+      Plaine de Plainpalais to the Parc des Bastions, then up to the Old Town,
+      and each place feels like a world of its own. The ideas below show how
+      every neighbourhood in Geneva can become such a world: with its own
+      character and vision, clear boundaries and gateways, a lively front and a
+      quiet back, the shops of a village, a heart that its residents love, and
+      an architecture, greenery and street furniture you can recognise.
   - code: POP
     name: Population
     covers: Demographics, ageing, migration, the Great Migration
