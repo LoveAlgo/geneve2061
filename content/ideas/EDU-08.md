@@ -36,7 +36,11 @@ today_detail: >-
   granted, for a total of CHF 5.6 million, a scheme described as unique in Switzerland.
 today_source: >-
   Canton of Geneva, law on adult continuing education (LFCA); ifage, on the Court of Audit’s report (2021)
-today_facts: []
+today_facts:
+- >-
+  Geneva already has a home for learning in later life: Uni3, the University of Geneva’s university for
+  older people, has been open to everyone aged 55 and over since 1975, the first of its kind in Switzerland,
+  and runs largely on volunteers.
 precedents:
 - place: France
   text: >-
@@ -92,10 +96,22 @@ sources:
   url: >-
     https://www.ifage.ch/wp-content/uploads/2021/03/ifage_Communiqu%C3%A9-de-presse-20210316_Lifage-re%C3%A7oit-chaque-ann%C3%A9e-des-%C3%A9tudiants-b%C3%A9n%C3%A9ficiant-du-CAF.pdf
 - title: >-
+    University of Geneva, Le Journal: the University for older people turns 50 (2025, in French)
+  url: https://www.unige.ch/lejournal/evenements/automne-2025/50-ans-universite-seniors
+- title: 'Uni3: Bulletin 145, autumn 2025 (in French)'
+  url: https://www.unige.ch/uni3/download_file/view/702/243
+- title: >-
     Service-Public.fr: personal training account (CPF) of a private-sector employee (in French)
   url: https://www.service-public.gouv.fr/particuliers/vosdroits/F10705
-- title: 'SkillsFuture Singapore: SkillsFuture Credit'
-  url: https://skillsfuture.gov.sg/credit
+- title: >-
+    Ministry of Education, Singapore: new SkillsFuture Level-Up Programme, with a S$4,000 credit top-up
+    at 40 (March 2024)
+  url: >-
+    https://www.moe.gov.sg/news/press-releases/20240304-new-skillsfuture-level-up-programme-to-boost-mid-career-upskilling-and-reskilling
+- title: >-
+    Ministry of Education, Singapore: career impact of SkillsFuture credits (September 2025)
+  url: >-
+    https://www.moe.gov.sg/news/parliamentary-replies/20250925-career-impact-of-skillsfuture-credits-mid-career-training-allowance-and-level-up-programme
 - title: >-
     Ministry of Education, Singapore: parliamentary reply on unused SkillsFuture credits (January 2026)
   url: >-

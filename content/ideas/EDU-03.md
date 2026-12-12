@@ -35,8 +35,8 @@ today_detail: >-
   and none in the second and third years. In 2024, a pilot programme to let pupils discover craft trades
   such as woodworking and saddlery ran in just two Geneva classes, for twelve two-hour sessions.
 today_source: >-
-  Canton of Geneva, DIP, cantonal prescriptions for AC&M at the cycle d’orientation; Canton of Geneva,
-  MANUFACTO pilot (March 2024)
+  Canton of Geneva, DIP, cantonal prescriptions for AC&M at the cycle d’orientation (2023–2024); Canton
+  of Geneva, MANUFACTO pilot (March 2024)
 today_facts: []
 precedents:
 - place: Confignon (Geneva)
@@ -91,9 +91,9 @@ view: |-
 sensitive: false
 sources:
 - title: >-
-    Canton of Geneva, DIP: AC&M at the cycle d’orientation, cantonal prescriptions (in French)
-  url: >-
-    https://edu.ge.ch/enseignement/enseignement/system/files/2023-01/acm-co_prescriptions-cantonales.pdf
+    Canton of Geneva: nutrition education, from the blackboard to the plate (half of each class takes
+    AC&M for a semester, in French)
+  url: https://www.ge.ch/document/education-nutritionnelle-du-tableau-assiette-0
 - title: >-
     Canton of Geneva: a pilot programme lets two Geneva classes discover craft trades, March 2024 (in
     French)

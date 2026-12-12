@@ -33,9 +33,8 @@ today_headline: Outsiders may attend only the bachelor courses of the University
 today_detail: >-
   Anyone can enrol as an auditor at the University of Geneva, but only bachelor courses are open to auditors,
   and master courses only exceptionally. Older people are better served: in 1975, Geneva opened Switzerland’s
-  first university for older people, now Uni3, open to everyone aged 55 and over. But Uni3 runs largely
-  on volunteers, and while the university lends it rooms free of charge, the university’s own needs always
-  come first.
+  first university for older people, now Uni3, open to everyone aged 55 and over. The university lends
+  Uni3 rooms free of charge, but the university’s own needs always come first.
 today_source: >-
   Uni3 Université des seniors – Genève (website and Bulletin 146, 2026); University of Geneva, Le Journal
   (2025)
@@ -89,8 +88,6 @@ questions:
 view: |-
   Most universities have underused assets, and not only during the summer holidays: sports grounds are very often empty. When not in use, these assets should be made easily and cheaply available to the public, whose taxes finance part of them. I also believe that all knowledge should be freely available, like in libraries. Schools that hoard their knowledge by making it too expensive are practising unethical business.
 
-  If you don’t even understand the title of an academic article, how likely are you to read it? Academic jargon keeps knowledge locked inside a small circle. Tools such as the De-Jargonizer now measure how much of an article ordinary people cannot understand.
-
   Universities should measure their success differently: by their former students’ long-term career and life satisfaction, their health and even their divorce rates, and by their staff’s satisfaction, not only by the number of publications. And, as Verity says about her Love University, a university should not be a playground only for 19- to 22-year-olds, but welcome every age group.
 sensitive: false
 sources:
@@ -101,8 +98,6 @@ sources:
   url: https://www.unige.ch/lejournal/evenements/automne-2025/50-ans-universite-seniors
 - title: 'Uni3: Bulletin 146, winter 2026 (in French)'
   url: https://www.unige.ch/uni3/download_file/view/721/243
-- title: 'Uni3: Bulletin 145, autumn 2025 (in French)'
-  url: https://www.unige.ch/uni3/download_file/view/702/243
 - title: >-
     International Review of Education: the German Volkshochschulen at 100 (Springer, 2022)
   url: https://link.springer.com/doi/10.1007/s11159-022-09944-y
@@ -114,7 +109,7 @@ sources:
 - title: '42 Lausanne: the campus'
   url: https://42lausanne.ch/en/campus
 notes: >-
-  Background: Rethink Everything (Rethink Universities: underused assets, no academic jargon, KPIs; Rethink
-  Business Ethics: knowledge freely available); Love University (Book 3: all ages). The curiosity-led
-  research ideas are kept for the Research theme.
+  Background: Rethink Everything (Rethink Universities: underused assets, KPIs; Rethink Business Ethics:
+  knowledge freely available); Love University (Book 3: all ages). The curiosity-led research ideas and
+  the academic jargon paragraph are kept for the Research theme.
 ---

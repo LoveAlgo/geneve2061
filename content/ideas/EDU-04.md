@@ -23,13 +23,13 @@ vision: >-
   They learn early how the great libraries sort knowledge into ten main classes, so that they can find
   their way in any library in the world and let their curiosity guide them. Geneva’s libraries and campuses
   are laid out as memory palaces: each room, each courtyard and each building stands for a chapter of
-  knowledge, so that you remember what you learn by remembering where you learnt it. Children also learn
-  the memory techniques of oral cultures, which tie knowledge to places, stories and songs. And at the
-  heart of the city, a library collects the wisdom of the world’s cultures.
+  knowledge, so that you remember what you learn by remembering where you learnt it. As in Xylon’s Marstone,
+  children also learn the memory techniques of oral cultures, which tie knowledge to places, stories and
+  songs. And at the heart of the city, a library collects the wisdom of the world’s cultures.
 quote_text: >-
-  It was as if time had stood still for several centuries in this place. So calm and peaceful. And books
-  everywhere.
-quote_cite: Grooters Book 1, Part 16 “2061”
+  And each of these buildings represents a body of knowledge. One building is anatomy, one is painting,
+  one is architecture, another babies, another food, another law, etc.
+quote_cite: Grooters Book 2, Part 23 “Marstone”
 today_headline: Geneva’s seven municipal libraries lend their collections free of charge
 today_detail: >-
   The City of Geneva runs seven municipal libraries and a bibliobus, open to everyone and free, plus 11
@@ -99,8 +99,8 @@ sources:
 - title: 'City of Geneva: scientific and heritage libraries (in French)'
   url: >-
     https://www.geneve.ch/themes/culture/bibliotheques/bibliotheques-scientifiques-patrimoniales
-- title: 'University of Geneva: English library guide (Dewey classification)'
-  url: https://unige.ch/biblio/index.php/download_file/view/9711/2180
+- title: 'University of Geneva Library: finding documents (in French)'
+  url: https://www.unige.ch/biblio/trouver-des-documents
 - title: 'Monash Lens: how Indigenous knowledge can improve the memory'
   url: >-
     https://lens.monash.edu/@medicine-health/2021/06/03/1383336/how-taking-a-walk-and-telling-a-story-can-improve-the-memory
@@ -113,8 +113,7 @@ sources:
     https://www.dnb.de/EN/Professionell/DDC-Deutsch/DDC-international/ddcInternational.html
 notes: >-
   Background: Rethink Everything (Rethink Education: Dewey, Indigenous knowledge; Rethink Universities:
-  orientation); Love University’s library as a memory palace (Book 3). QUOTE IS PROVISIONAL: Henrik wants
-  a sentence from Book 2, Part 23 “Marstone”, where Xylon explains the memory palace to Verity; Book 2
-  is not in the project, so the Book 1 book-club sentence stands in for now. Please check Pattern 98 against
-  your copy of A Pattern Language.
+  orientation); Love University’s library as a memory palace (Book 3). Quote: Xylon explaining Marstone’s
+  memory-palace architecture to Verity (Book 2, Part 23). Please check Pattern 98 against your copy of
+  A Pattern Language.
 ---

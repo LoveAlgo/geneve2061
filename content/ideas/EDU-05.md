@@ -37,8 +37,8 @@ today_detail: >-
   and, for an apprenticeship, which profession. In Geneva, pupils are divided into three groups from the
   first year of the cycle d’orientation, around age 12, and into sections from the second year.
 today_source: >-
-  Swiss Confederation, vocational education and training in Switzerland; Canton of Geneva, welcome to
-  the cycle d’orientation (2025)
+  Swiss Confederation, vocational education and training in Switzerland; Canton of Geneva, statistical
+  yearbook of education
 today_facts: []
 precedents:
 - place: Tekos (Russia)
@@ -53,8 +53,8 @@ precedents:
 - place: Waldorf schools worldwide
   text: >-
     make practical life a core subject in the third year of school, at about age nine. Pupils study and
-    practise farming, gardening, food preparation, house building and clothing, for example by designing
-    and building small shelters or a model village together.
+    practise building, gardening, farming, cooking and clothing, for example by designing and building
+    small shelters or a model village together.
   source_needed: false
 patterns: []
 path:
@@ -91,8 +91,10 @@ sensitive: false
 sources:
 - title: 'Swiss Confederation: vocational education and training in Switzerland'
   url: https://www.admin.ch/en/vocational-education-and-training-in-switzerland
-- title: 'Canton of Geneva: welcome to the cycle d’orientation, 2025 edition (in French)'
-  url: https://www.ge.ch/document/19498/annexe/0
+- title: >-
+    Canton of Geneva: statistical yearbook of education, lower secondary (cycle d’orientation, in French)
+  url: >-
+    https://www.ge.ch/annuaire-statistique-enseignement-public-prive-geneve/enseignement-secondaire-i-cycle-orientation
 - title: 'Pedagogical Orientations: Pedagogics and the School of Michael Schetinin (2010)'
   url: https://journals.muni.cz/pedor/article/view/1380
 - title: 'Axinia Samoilova: the Schetinin school and the future of education (Medium)'
@@ -108,8 +110,8 @@ sources:
     Novaya Gazeta: who tried to close Mikhail Shchetinin’s experimental school, and why, 2020 (in Russian)
   url: >-
     https://novayagazeta.ru/articles/2020/01/30/83693-idet-voyna-est-ubitye-ranenye-i-kontuzhennye
-- title: 'Tamarack Waldorf School: the Waldorf third grade'
-  url: https://tamarack-waldorf-school.squarespace.com/blog/grade-3
+- title: 'Waldorf School of Atlanta: Waldorf grade 3, practical grounding'
+  url: https://www.waldorfatlanta.org/grade-3
 - title: 'Edge Foundation: building and farming in Waldorf Class 3'
   url: >-
     https://www.edge.co.uk/practice/practice-library/exploring-the-waldorf-curriculum/session-3-integrating-economic-concepts-through-building-and-farming-in-class-3

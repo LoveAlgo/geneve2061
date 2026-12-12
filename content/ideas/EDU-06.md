@@ -19,7 +19,7 @@ needs:
 - Purpose
 - Appreciation
 vision: >-
-  In 2061, every workshop, office, farm and hospital in Geneva is also a place of learning. Each master
+  In 2061, every workshop, office, farm and studio in Geneva is also a place of learning. Each master
   works with a few apprentices, who learn by watching, helping and gradually taking on more, as craftspeople
   have done for centuries. Apprentices may be 15 or 50: anyone who wants to learn a new craft can find
   a master. Choosing an apprenticeship is as respected as going to university, and many young people travel
