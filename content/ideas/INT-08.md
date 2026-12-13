@@ -45,15 +45,17 @@ today_facts:
 precedents:
 - place: Geneva
   text: >-
-    is where Placealgo was developed: an algorithm that suggests places where a person is likely to thrive.
-    Careeralgo, an algorithm to help people find a career that fits them, is in an early draft and needs
-    further work and research.
+    is where the creator of Placealgo grew up. Placealgo, developed in Sweden in 2025, is an algorithm
+    that suggests places where a person is likely to thrive. Its sister tool Careeralgo, which aims to
+    help people find a career that fits them, is in an early draft and needs further work and research.
   source_needed: false
-- place: Switzerland
+- place: United States
   text: >-
-    offers free career guidance to young people and adults in every canton; in Geneva, through the cantonal
-    office for guidance and vocational training (OFPC) and the Cité des métiers.
-  source_needed: true
+    is home to the Johnson O’Connor Research Foundation, a nonprofit that has been testing aptitudes and
+    researching them since 1922. In two sessions of about three hours, its tests measure 21 aptitudes,
+    from reasoning abilities to musical talent, to help people discover their natural potential and get
+    more satisfaction from their lives. It has testing centres in 15 US cities.
+  source_needed: false
 patterns: []
 path:
 - year: '2027'
@@ -92,10 +94,12 @@ sources:
   url: https://www.gallup.com/workplace/349484/state-of-the-global-workplace.aspx
 - title: 'Placealgo: the science'
   url: https://www.placealgo.com/science
+- title: Johnson O’Connor Research Foundation
+  url: https://www.jocrf.org
 notes: >-
   Background: United Cultures (2017), Universal Placement Coordination (to replace the ILO), the three
   stonebreakers; Book 4, Part 56 draft (Universal Placement Centre, “good algorithms”); Henrik’s message
-  of 13 December 2026 on Careeralgo. The ILO founding date and the Swiss career guidance example are general
-  knowledge; the latter needs a source before publishing. The Europe figure is read from Gallup’s regional
+  of 13 December 2026 on Careeralgo. Placealgo was developed in Sweden in 2025; its creator grew up in
+  Geneva. The ILO founding date is general knowledge. The Europe figure is read from Gallup’s regional
   ranking.
 ---

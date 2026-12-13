@@ -47,6 +47,19 @@ today_facts:
 - >-
   Merging agencies with similar mandates, such as UNHCR and IOM, both based in Geneva, has been discussed.
 precedents:
+- place: China
+  text: >-
+    is home to Haier, the appliance maker, whose founder Zhang Ruimin removed more than 12,000 middle
+    managers and reorganised the company into thousands of microenterprises in which employees manage
+    themselves and work directly for their users. He calls the model Rendanheyi.
+  source_needed: false
+- place: Germany
+  text: >-
+    is where Bayer introduced Dynamic Shared Ownership in 2024. The company says it has cut its management
+    layers by half and its management roles by two thirds, and that 95% of decisions are now made by those
+    doing the work, in 90-day work cycles instead of long annual plans. The change also cost more than
+    12,000 jobs.
+  source_needed: false
 - place: Netherlands
   text: >-
     is home to Buurtzorg, a home-care organisation built on self-managing teams of nurses, which grew
@@ -100,6 +113,17 @@ sources:
 - title: >-
     Swiss Confederation: International Geneva adapts to structural change, 14 September 2026 (in French)
   url: https://www.bag.admin.ch/fr/newnsb/Bmo1TyMJWOcW
+- title: 'McKinsey Quarterly: a conversation with Haier’s Zhang Ruimin'
+  url: >-
+    https://www.mckinsey.com/capabilities/people-and-organization/our-insights/shattering-the-status-quo-a-conversation-with-haiers-zhang-ruimin
+- title: 'Bayer: Dynamic Shared Ownership'
+  url: https://www.bayer.com/en/strategy/dynamic-shared-ownership
+- title: 'Bayer: FY/Q4 2025 results, transcript, 4 March 2026'
+  url: >-
+    https://www.bayer.com/sites/default/files/2026-03/bayer-transcript-q4-2025-clean.pdf
+- title: 'Fierce Pharma: Bayer’s layoff count now at 12,000-plus'
+  url: >-
+    https://www.fiercepharma.com/pharma/bayers-layoff-count-now-12000-plus-its-fortunes-begin-turn
 - title: Buurtzorg
   url: https://www.buurtzorg.com
 - title: 'Swissinfo: discontent in Geneva over the UN reform plans (in French)'

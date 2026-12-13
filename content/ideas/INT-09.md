@@ -31,22 +31,26 @@ quote_cite: Grooters Book 1, Part 16 “2061”
 today_headline: Geneva voted 34.7% yes to a basic income in 2016, against 23.1% nationally
 today_detail: >-
   On 5 June 2016, Swiss voters rejected the popular initiative for an unconditional basic income by 76.9%.
-  In the canton of Geneva, 34.7% voted yes. In 2019, members of the Grand Conseil asked for a basic income
-  pilot in Geneva lasting at least five years, citing among other reasons the changes that artificial
-  intelligence brings to work. The Grand Conseil rejected the motion on 31 May 2024, by 53 votes to 23.
+  In the canton of Geneva, 34.7% voted yes. In 2019, a motion asking for a five-year basic income pilot
+  in Geneva was sent to the Grand Conseil’s economy committee; its supporters pointed, among other things,
+  to tasks and even whole jobs being replaced by artificial intelligence. The Grand Conseil rejected the
+  motion on 31 May 2024, by 53 votes to 23.
 today_source: Swiss Federal Chancellery; Grand Conseil of Geneva, M 2587
 today_facts: []
 precedents:
 - place: Finland
   text: >-
-    ran a two-year basic income trial in 2017–2018, paying a monthly income to 2,000 unemployed people
-    with no conditions attached.
-  source_needed: true
+    ran a two-year basic income experiment in 2017–2018. 2,000 randomly selected people who were receiving
+    unemployment benefit got 560 euros a month, tax-free and with no conditions. They worked slightly
+    more days than the control group, and reported greater life satisfaction and less mental strain, depression
+    and loneliness.
+  source_needed: false
 - place: Kenya
   text: >-
-    is the site of a long-term study by the charity GiveDirectly, in which whole villages receive a basic
-    income for up to twelve years.
-  source_needed: true
+    is the site of a long-term study by the charity GiveDirectly, started in 2016–2017, covering about
+    20,000 people in nearly 200 villages. Some receive 22.50 dollars a month for twelve years, others
+    for two years, and a comparison group gets a single payment.
+  source_needed: false
 patterns: []
 path:
 - year: '2030'
@@ -81,13 +85,16 @@ sources:
   url: https://www.bk.admin.ch/ch/f/pore/va/20160605/can601.html
 - title: 'Le Temps: the Swiss did not believe in the basic income adventure (in French)'
   url: https://www.letemps.ch/suisse/suisses-nont-cru-laventure-revenu-base
-- title: >-
-    Grand Conseil of Geneva: motion 2587 for a basic income pilot in Geneva (in French)
-  url: https://ge.ch/grandconseil/grandconseil/data/texte/M02587.pdf
 - title: 'Grand Conseil of Geneva: debate and vote on M 2587-A, 31 May 2024 (in French)'
   url: https://ge.ch/grandconseil/m/memorial/seances/030202/9/41/
+- title: 'Finland Toolbox: Finland’s basic income experiment 2017–2018'
+  url: >-
+    https://toolbox.finland.fi/life-society/finlands-basic-income-experiment-2017-2018/
+- title: 'GiveDirectly: universal basic income in Kenya'
+  url: https://www.givedirectly.org/ubi
 notes: >-
   Background: United Cultures (2017), Universal Basic Income Coordination (may replace parts of the IMF);
-  personal research notes (Rethink Money, Universal Basic Income); Bridge Map v4 (Finland, Kenya). The
-  Finland and Kenya examples are from general knowledge and need a source before publishing.
+  personal research notes (Rethink Money, Universal Basic Income); Bridge Map v4 (Finland, Kenya). GiveDirectly’s
+  page gives slightly different figures in different places (20,000 to 23,000 people, 195 to 197 villages,
+  start in 2016 or 2017); the page uses rounded figures.
 ---

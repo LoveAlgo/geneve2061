@@ -5,9 +5,9 @@ theme: INT
 readiness: front
 status: ready
 summary: >-
-  Today, only nation-states have a seat at the U.N. In 2061, a chamber of communities works beside the
-  nations in Geneva: thousands of Coordination Centres bring in the views of cultures, cities and intentional
-  communities, and decisions move forward by consent.
+  Today, only nation-states have a seat at the U.N. In 2061, communities have a voice of their own in
+  Geneva: thousands of Coordination Centres bring in the views of cultures, cities and intentional communities,
+  and decisions move forward by consent.
 also_relevant:
 - GOV
 - NEI
@@ -19,14 +19,13 @@ needs:
 - Equality
 - Choice
 vision: >-
-  In 2061, the nations still meet in Geneva, but beside them works a chamber of communities. Pink flags
-  fly on the Pont du Mont-Blanc. Any community of people who share values and head in the same direction
-  can take part: the Basques or the Sami, a city, a diaspora, an intentional community. Each runs its
-  own Coordination Centre, legally independent, which gathers the needs and views of its members, passes
-  them on to Geneva, receives the suggestions that come back, translates them and explains them at home.
-  When a community cannot accept a proposal, it says why, and the proposal is improved. A fund helps communities
-  in poor regions to take part. Over the decades, attention and money have moved towards whichever chamber
-  works better.
+  In 2061, a chamber of communities meets in Geneva, and pink flags fly on the Pont du Mont-Blanc. Any
+  community of people who share values and head in the same direction can take part: the Basques or the
+  Sami, a city, a diaspora, an intentional community. Each runs its own Coordination Centre, legally independent,
+  which gathers the needs and views of its members, passes them on to Geneva, receives the suggestions
+  that come back, translates them and explains them at home. When a community cannot accept a proposal,
+  it says why, and the proposal is improved. A fund helps communities in poor regions to take part. Wherever
+  nations still meet beside it, attention and money move towards whichever of the two chambers works better.
 quote_text: >-
   I know that there are many grassroots communities here in Geneva that want to change things. Maybe we
   should reach out to them?
@@ -53,9 +52,10 @@ precedents:
 - place: Switzerland
   text: >-
     gives every canton, large or small, a voice of its own in the Council of States, next to the National
-    Council, which represents the population. The cantons chose to join the Confederation; no one forced
-    them to.
-  source_needed: true
+    Council, which represents the population. Switzerland grew from the alliance of Uri, Schwyz and Unterwalden
+    in 1291; Lucerne, Zurich, Glarus, Zug and Bern joined between 1332 and 1353, while others, such as
+    Aargau, were conquered. Most cantons chose to join the Confederation; no one forced them to.
+  source_needed: false
 patterns: []
 path:
 - year: '2030'
@@ -83,8 +83,6 @@ view: |-
   We need to get clear on the concept of nations. Within many official nations, groups of people are definitely not going in the same direction. Africa is the most obvious example, where artificial borders were forced upon most peoples. If you have to force someone to do something, it will never work optimally. You must inspire people to choose to join. That is the strength of Switzerland: the cantons chose to join the Confederation.
 
   In 2017 I proposed a United Cultures. In the Grooters, Verity goes one step further with a United Communities, because cultures are often too big as well, with too many people pointing in different directions. Every intentional community of people who point in the same direction should have a voice.
-
-  I do not think the nations will disappear by 2061. The realistic path is a second chamber beside them, which earns its authority through the quality of its work.
 sensitive: false
 sources:
 - title: 'United Nations: NGOs in consultative status with ECOSOC (as of 31 December 2024)'
@@ -95,6 +93,9 @@ sources:
   url: https://participedia.net/case/8246
 - title: 'Wikipedia: Global Assembly'
   url: https://en.wikipedia.org/wiki/Global_Assembly
+- title: 'MySwitzerland: the rise of the Swiss Confederation'
+  url: >-
+    https://www.myswitzerland.com/en/planning/about-switzerland/history-of-switzerland/rise-of-the-swiss-confederation/
 - title: >-
     Carnegie Endowment: a Global Citizens’ Assembly on the Climate and Ecological Crisis
   url: >-
@@ -105,6 +106,7 @@ notes: >-
   Background: United Cultures (2017), United Cultures and Cultural Coordination Centers; Book 4, Part
   56 draft (United Communities, consent); Book 2 (the pink flags on the Pont du Mont-Blanc). Part 56 uses
   both “Cultural Coordination Centre” and “Communities Coordination Centers”; the site uses Community
-  Coordination Centres. The Swiss Council of States example is general knowledge and needs a source before
-  publishing.
+  Coordination Centres. Henrik is open on whether nations still exist in 2061, so the page does not assume
+  they do. The Council of States fact is general knowledge; the MySwitzerland link covers how the cantons
+  joined.
 ---
