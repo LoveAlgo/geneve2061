@@ -28,10 +28,9 @@ vision: >-
   work, and a central place for elders who mentor and advise. Genevans know the ten Play Stages, inspired
   by Erikson’s life cycle, in three groups: the Discovery Stages (Discovery Play, Childhood Play, Early
   Love Play), the Party Stages (Party Play, Learn to Play, Fantasies Play) and the Legacy Stages (Parents
-  Play, Life Work’s Play, Relay Play and the Wisdom Stage). Stage six, Fantasies Play, will be explained
-  in Grooters Book 3, due to be published in 2027. When something keeps “nagging” a person, friends and
-  coaches help them see which stage they have not yet fully lived, and the city offers a place to live
-  it.
+  Play, Life Work’s Play, Relay Play and the Wisdom Stage). When something keeps “nagging” a person, friends
+  and coaches help them see which stage they have not yet fully lived, and the city offers a place to
+  live it.
 quote_text: >-
   And like in a video game, a person cannot properly access the next stage until he or she has addressed
   a certain development task, until he or she has solved a kind of life conflict.
@@ -116,8 +115,11 @@ sources:
     Federal Statistical Office: slight fall in births and stable deaths in Switzerland in 2025, 18 June
     2026 (in French)
   url: https://www.admin.ch/fr/newnsb/yANNV2HjVdl3TBRnObUA6
-- title: 'Canton of Geneva: Assises de la transition démographique, May 2025 (in French)'
-  url: https://www.ge.ch/document/39384/telecharger
+- title: >-
+    Canton of Geneva: Geneva builds its policy for ageing well with the Assises de la transition démographique,
+    May 2025 (in French)
+  url: >-
+    https://www.ge.ch/document/geneve-construit-sa-politique-du-bien-vieillir-avec-assises-transition-demographique
 - title: >-
     Canton of Geneva: Plan directeur cantonal 2030, first update (2021), concept (in French)
   url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_01_Concept_CH.pdf

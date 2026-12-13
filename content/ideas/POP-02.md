@@ -108,7 +108,7 @@ questions:
 - Which streets of Geneva could become play streets first?
 - How much should children have a say in the design of their neighbourhood?
 view: |-
-  When I grew up, we roamed freely with the neighbour children, and those years taught us more than any classroom. Today, many children are driven from school to hobbies to home, and never get to explore on their own.
+  When I grew up, we had a summer house in a cul-de-sac development in Sweden. There was very little traffic and my brothers and me could roam freely in nature and on the adjacent golf course. Unfortunately, there were not many other kids to play with.
 
   In my research notes I compare two families. In the first, Mom drives the kids to their hobbies for at least an hour on the days she does not work. In the second, the children roam freely and safely in a car-free village and play with their friends. Common sense tells me which one is wiser.
 
@@ -127,8 +127,10 @@ sources:
 - title: 'ATE/VCS: executive summary of the 2026 study on the way to school (in French)'
   url: >-
     https://www.verkehrsclub.ch/assets/files/Kampagnen/Schulwege/Schulwegstudie-2026/Executive-Summary-Schulwegstudie-FR.pdf
-- title: 'Centre for Public Impact: the City of Children in Fano'
-  url: https://www.centreforpublicimpact.org/case-study/city-of-children
+- title: >-
+    Lazio Region: the City of Children project, born in Fano in 1991 (2013, in Italian)
+  url: >-
+    https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_408_26_11_2013_Allegato_A.pdf
 - title: >-
     CNR, Institute of Cognitive Sciences and Technologies: can children go to school alone?
   url: https://istc.cnr.it/en/node/54492

@@ -59,9 +59,9 @@ precedents:
   source_needed: false
 - place: Edogawa, Tokyo (Japan)
   text: >-
-    is home to Kotoen, which in 1976 combined a nursing home with a nursery school. About a hundred toddlers
-    and a hundred elderly residents share daily activities, and the idea has spread to other facilities
-    in Japan.
+    is home to Kotoen, which in 1976 combined a nursing home with a nursery school. About a hundred preschool
+    children aged one to five and a hundred elderly residents share morning exercises, meals, crafts such
+    as origami and daily visits, and the idea has spread to other facilities in Japan.
   source_needed: false
 patterns:
 - number: '40'
@@ -120,11 +120,10 @@ sources:
   url: >-
     https://www.geneve.ch/actualites/participez-grande-etude-liens-sociaux-seniors-geneve
 - title: >-
-    City of Geneva: the City launches a large study on the social ties of older people (in French)
+    Canton of Geneva: Geneva builds its policy for ageing well with the Assises de la transition démographique,
+    May 2025 (in French)
   url: >-
-    https://www.geneve.ch/actualites/ville-geneve-lance-vaste-etude-liens-sociaux-agees
-- title: 'Canton of Geneva: Assises de la transition démographique, May 2025 (in French)'
-  url: https://www.ge.ch/document/39384/telecharger
+    https://www.ge.ch/document/geneve-construit-sa-politique-du-bien-vieillir-avec-assises-transition-demographique
 - title: >-
     University of Geneva: the 1h par m² intergenerational housing programme (in French)
   url: https://www.unige.ch/logements/1hparm2/presentation
