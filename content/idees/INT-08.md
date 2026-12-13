@@ -47,7 +47,7 @@ precedents:
   source_needed: false
 patterns: []
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Careeralgo est testé avec des volontaires, et ses résultats sont comparés à ceux de conseillers en
     orientation.

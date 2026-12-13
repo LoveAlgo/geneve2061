@@ -52,7 +52,7 @@ precedents:
   source_needed: false
 patterns: []
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Les universités et les organisations internationales de Genève testent des outils d’IA ouverts et
     contrôlés pour la délibération, dans de petites consultations pilotes.

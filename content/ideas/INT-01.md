@@ -64,7 +64,7 @@ precedents:
   source_needed: false
 patterns: []
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     The canton, the City and the international organisations launch a host programme matching every international
     newcomer with a local family or individual.

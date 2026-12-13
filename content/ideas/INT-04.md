@@ -59,7 +59,7 @@ precedents:
   source_needed: false
 patterns: []
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Geneva’s universities and international organisations test open, audited AI tools for deliberation
     in small pilot consultations.

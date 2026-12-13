@@ -58,7 +58,7 @@ precedents:
   source_needed: false
 patterns: []
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Les organisations de Genève partagent leur administration, leur informatique et leurs bâtiments grâce
     à des plateformes communes.

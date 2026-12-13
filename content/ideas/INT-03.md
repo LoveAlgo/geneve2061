@@ -68,7 +68,7 @@ precedents:
   source_needed: false
 patterns: []
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Geneva’s organisations share their administration, IT and buildings through common platforms.
 - year: '2030'

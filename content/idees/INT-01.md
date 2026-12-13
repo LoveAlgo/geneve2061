@@ -53,7 +53,7 @@ precedents:
   source_needed: false
 patterns: []
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Le canton, la Ville et les organisations internationales lancent un programme d’hôtes qui associe
     chaque international nouvellement arrivé à une famille ou à une personne de Genève.

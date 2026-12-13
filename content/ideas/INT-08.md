@@ -58,7 +58,7 @@ precedents:
   source_needed: false
 patterns: []
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Careeralgo is tested with volunteers, and its results are compared with those of career coaches.
 - year: '2030'
