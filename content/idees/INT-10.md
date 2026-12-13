@@ -9,16 +9,16 @@ summary: >-
   Lune et sur Mars soient conçus autour des humains : comment ils s’entendent, comment ils cultivent leur
   nourriture et fabriquent leurs vêtements, et comment leurs villes sont aménagées.
 vision: >-
-  En 2061, les premiers établissements permanents hors de la Terre sont en construction, et ce ne sont
-  pas de simples projets d’ingénierie. La Coordination des établissements spatiaux, à Genève, fait travailler
-  psychologues, agriculteurs, architectes, urbanistes, enseignants, artistes et conteurs aux côtés des
-  ingénieurs. Elle étudie comment de petits groupes s’entendent pendant des années d’isolement, comment
-  cultiver de la nourriture, recycler l’eau et fabriquer des vêtements loin de la Terre, et comment aménager
-  de belles villes où chaque besoin humain universel est satisfait. Les colons sont choisis avec la Coordination
-  universelle du placement, et les leçons des villes prototypes sur Terre sont appliquées, pour que les
-  erreurs commises sur Terre ne se répètent pas sur d’autres planètes. La Coordination travaille main
-  dans la main avec le Bureau des affaires spatiales de l’ONU à Vienne, et les deux pourraient un jour
-  fusionner.
+  En 2061, les premiers établissements humains permanents hors de la Terre sont en construction, et ce
+  ne sont pas de simples projets d’ingénierie. La Coordination des établissements spatiaux, à Genève,
+  fait travailler psychologues, agriculteurs, architectes, urbanistes, enseignants, artistes et conteurs
+  aux côtés des ingénieurs. Elle étudie comment de petits groupes s’entendent pendant des années d’isolement,
+  comment cultiver de la nourriture, recycler l’eau et fabriquer des vêtements loin de la Terre, et comment
+  aménager de belles villes où chaque besoin humain universel est satisfait. Les colons sont choisis avec
+  la Coordination universelle du placement, et les leçons des villes prototypes sur Terre sont appliquées,
+  pour que les erreurs commises sur Terre ne se répètent pas sur d’autres planètes. La Coordination travaille
+  main dans la main avec le Bureau des affaires spatiales de l’ONU à Vienne, et les deux pourraient un
+  jour fusionner.
 quote_text: >-
   Donc seule une poignée de personnes a été nécessaire pour construire les ponts, mais cela a permis à
   des millions d’autres de tout bâtir, de Denver à Los Angeles.

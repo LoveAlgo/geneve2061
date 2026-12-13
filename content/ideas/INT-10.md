@@ -21,7 +21,7 @@ needs:
 - Food
 - Harmony
 vision: >-
-  In 2061, the first permanent settlements beyond Earth are being built, and they are not just engineering
+  In 2061, the first permanent human settlements beyond Earth are being built, and they are not just engineering
   projects. The Space Settlement Coordination in Geneva brings psychologists, farmers, architects, urban
   planners, teachers, artists and storytellers to work beside the engineers. It studies how small groups
   get along over years of isolation, how to grow food, recycle water and make clothes far from Earth,
