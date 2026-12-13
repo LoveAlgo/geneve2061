@@ -82,7 +82,7 @@ patterns:
     should have a place with raw materials, such as planks, ropes, boxes and water, where children can
     create their own games and structures.
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Geneva joins the international City of Children network and sets up a children’s council in the City
     of Geneva.

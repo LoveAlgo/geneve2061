@@ -83,7 +83,7 @@ patterns:
     mind in old age, and that our society undermines it by separating working life from retirement. Their
     answer is a place that can grow slowly from a weekend hobby into a complete workshop.
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     The results of the City of Geneva’s survey on older people’s social ties are used to plan a mentoring
     network across the city.

@@ -66,7 +66,7 @@ patterns:
     each with its own character and territory, so that every person can find a place where their way of
     life is supported, instead of one grey average for everyone.
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Placealgo adds a short optional survey before and after a move (life satisfaction, energy, sense of
     belonging).

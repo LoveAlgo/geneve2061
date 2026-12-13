@@ -35,10 +35,10 @@ today_headline: >-
   Most Swiss would like to die at home, but four in five people over 65 die in a hospital or a care home
 today_detail: >-
   According to the Federal Office of Public Health, a majority of people in Switzerland would like to
-  die at home. In 2016, of the people aged 65 or over who died in Switzerland, 44% died in a care home
-  and 37% in a hospital; only 19% died at home or elsewhere. Switzerland nevertheless has one of the lowest
-  shares of hospital deaths among OECD countries, about a third or less.
-today_source: Federal Office of Public Health; Obsan (2019); OECD, Health at a Glance (2023)
+  die at home. Among people aged 65 or over, only about 20% of deaths take place outside a hospital or
+  a care home, at home or elsewhere. Switzerland nevertheless has one of the lowest shares of hospital
+  deaths among OECD countries, about a third or less.
+today_source: Federal Office of Public Health; Obsan (2021); OECD, Health at a Glance (2023)
 today_facts:
 - >-
   Births outside hospitals are covered in HEA-05: midwife-led birth centres are about as safe for healthy
@@ -71,7 +71,7 @@ patterns:
     in small burial or memorial places scattered through the neighbourhoods, near paths and gardens, so
     that mourning and memory remain part of daily life.
 path:
-- year: '2027'
+- year: '2028'
   text: Geneva hosts regular Cafés mortels again, in every neighbourhood.
 - year: '2032'
   text: >-
@@ -98,16 +98,14 @@ view: |-
 
   Life is like a stay in a beautiful hotel. We would all like to check out calmly, after a good breakfast, and not be woken up early and told to leave. Dying well, at home, among the people we love, is part of a life well lived.
 
-  Geneva once had a sociologist who invited people to talk about death over a glass of wine. In 2061, that habit has become part of the city’s culture.
+  Geneva once had a sociologist who invited people to talk about death over a glass of wine. I believe it is important that we lift the general taboo around death. However, we should not delve too much on the topic of death, and celebrate life instead!
 sensitive: false
 sources:
 - title: >-
     Federal Office of Public Health: a majority of people wish to die at home (in French)
   url: https://www.bag.admin.ch/fr/sondage-soins-palliatifs-2009
-- title: >-
-    Obsan, Federal Statistical Office: hospital and care home stays in the last year of life (2019, in
-    French)
-  url: https://dam-api.bfs.admin.ch/hub/api/dam/assets/7427474/master
+- title: 'Obsan Bulletin 04/2021: hospitalisations in the last year of life (in French)'
+  url: https://www.obsan.admin.ch/sites/default/files/obsan_bulletin_2021-04_f.pdf
 - title: 'OECD: Health at a Glance 2023, end-of-life care (in French)'
   url: >-
     https://www.oecd.org/fr/publications/2023/11/health-at-a-glance-2023_e04f8239/full-report/end-of-life-care_ed4303eb.html

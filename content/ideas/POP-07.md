@@ -131,7 +131,7 @@ sources:
 - title: >-
     Grand Genève: Vision territoriale transfrontalière 2050, synthesis, July 2024 (in French)
   url: >-
-    https://grand-geneve.org/wp-content/uploads/01_SYNTHESE_Vision-territoriale-transfrontaliere.pdf
+    https://grand-geneve.org/wp-content/uploads/01_SYNTHESE_Vision-territoriale-transfrontaliere-VF-1.pdf
 - title: 'Canton of Geneva: the PAV project and its towers (presentation, in French)'
   url: https://www.ge.ch/document/40471/telecharger
 - title: >-
