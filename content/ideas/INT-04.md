@@ -45,9 +45,11 @@ today_facts:
 precedents:
 - place: Taiwan
   text: >-
-    has used Pol.is, an online platform that groups participants by their votes on short statements and
-    shows the points on which opposing groups agree, to prepare decisions on new digital regulations.
-  source_needed: true
+    has used Pol.is, an online tool in which participants propose short ideas and vote on each other’s,
+    and which brings forward the ideas that speak to several sides. It was a key part of vTaiwan, which
+    grew out of the 2014 Sunflower Student Movement; vTaiwan says that 80% of the 26 national technology
+    issues discussed on it led to government action. The government’s own platform, Join, also uses Pol.is.
+  source_needed: false
 - place: United Kingdom
   text: >-
     was the setting for the “Habermas Machine” experiments by researchers from Google DeepMind, Harvard,
@@ -105,6 +107,8 @@ sources:
     Communications of the ACM: Computation and deliberation, the ghost in the Habermas Machine
   url: >-
     https://cacm.acm.org/blogcacm/computation-and-deliberation-the-ghost-in-the-habermas-machine
+- title: 'Wikipedia: Pol.is'
+  url: https://en.wikipedia.org/wiki/Pol.is
 - title: >-
     arXiv: Habermolt, delegating deliberation to AI representatives (2026), on the Habermas Machine and
     Pol.is
@@ -112,5 +116,5 @@ sources:
 notes: >-
   Background: Book 4, Part 56 draft (consent, not consensus; hundreds of thousands of communities); Henrik’s
   message of 12 December 2026 (AI from 2027 onwards; not mentioned in the Grooters, but on the site, under
-  the Research Frontier). The Taiwan example is from general knowledge and needs a source before publishing.
+  the Research Frontier).
 ---

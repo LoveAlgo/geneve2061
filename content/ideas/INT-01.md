@@ -98,7 +98,7 @@ view: |-
 
   But we are missing out. Geneva hosts people from almost every country on Earth, and most Genevans never share a meal with them. The internationals miss out too: they live in Geneva without ever really living in it.
 
-  In Geneva 2061, both sides organise events together and truly get to know each other. That is what the Grooters do: six friends from all over the world, some born in Geneva and some not, who feel they belong to nowhere, somewhere and everywhere at the same time.
+  In Geneva 2061, both sides organise events together and truly get to know each other. That is what the Grooters do: six friends from all over the world, with only one born in Geneva, who feel they belong to nowhere, somewhere and everywhere at the same time.
 sensitive: false
 sources:
 - title: >-

@@ -34,9 +34,9 @@ today_headline: More than 3,000 international jobs in Geneva have gone since 202
 today_detail: >-
   Following budget cuts by the United States and other countries, the UN reduced its 2026 budget by 9.2%.
   Under the UN80 reform, the Secretariat is cutting 21% of its staff positions in 2026 and moving about
-  230 posts to cheaper locations; common administrative platforms are starting in Geneva and New York.
-  The WHO has moved major technical functions from Geneva to Berlin, Dubai, Lyon and Jamnagar. Employment
-  in Geneva’s international sector fell by 9.1%, but no organisation has left Switzerland.
+  230 posts to cheaper locations, and new common administrative platforms are being set up. The WHO has
+  moved major technical functions from Geneva to Berlin, Dubai, Lyon and Jamnagar. Employment in Geneva’s
+  international sector fell by 9.1%, but no organisation has left Switzerland.
 today_source: >-
   Reuters; Swissinfo; United Nations, UN80 progress report (May 2026); UNSSC; Swiss Confederation (September
   2026)
@@ -49,10 +49,10 @@ today_facts:
 precedents:
 - place: Netherlands
   text: >-
-    is home to Buurtzorg, a home-care organisation of many thousands of nurses working in small self-managing
-    teams of about a dozen, supported by a very small central office. It is often cited as proof that
-    a large organisation can work with very little bureaucracy.
-  source_needed: true
+    is home to Buurtzorg, a home-care organisation built on self-managing teams of nurses, which grew
+    quickly without the usual layers of management. It is often cited as proof that a large organisation
+    can work with very little bureaucracy.
+  source_needed: false
 patterns: []
 path:
 - year: '2027'
@@ -97,17 +97,17 @@ sources:
 - title: 'UNSSC: six months of relocation, reshaping how the UN works'
   url: >-
     https://www.unssc.org/news-and-insights/blog/six-months-relocation-reshaping-how-un-works-learns-and-shows-world
-- title: 'UNECA Staff Union: UN80 update (common administrative platforms)'
-  url: https://www.uneca.org/sites/default/files/Staff-Union/UN80%20update.pdf
 - title: >-
     Swiss Confederation: International Geneva adapts to structural change, 14 September 2026 (in French)
   url: https://www.bag.admin.ch/fr/newnsb/Bmo1TyMJWOcW
+- title: Buurtzorg
+  url: https://www.buurtzorg.com
 - title: 'Swissinfo: discontent in Geneva over the UN reform plans (in French)'
   url: >-
     https://www.swissinfo.ch/fre/geneve-internationale/le-m%C3%A9contentement-gronde-%C3%A0-gen%C3%A8ve-face-au-projet-de-r%C3%A9formes-de-lonu/89331071
 notes: >-
   Background: United Cultures (2017), Regulations (555-word rule), Resources and financing, Trust and
   insight; Book 4, Part 56 draft (“minus the bureaucracy”, Boss’s mother worked at the U.N.). Henrik asked
-  to mention that today’s lean direction is forced by budget cuts rather than vision. The Buurtzorg example
-  is from general knowledge and needs a source before publishing.
+  to mention that today’s lean direction is forced by budget cuts rather than vision. Common administrative
+  platforms: the UN80 report names them but not their location, so Geneva and New York are no longer mentioned.
 ---
