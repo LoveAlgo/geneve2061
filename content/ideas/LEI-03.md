@@ -22,10 +22,10 @@ vision: >-
   In 2061, exercising in Geneva is as easy as going for a walk. Every neighbourhood has an outdoor gym
   within a few minutes of home, in a park, along the lake or on a quiet square, with equipment for strength,
   balance, flexibility and endurance. The spaces are beautiful, well lit and partly sheltered, so they
-  can be used in winter and in the rain. Some equipment is designed for seniors and people recovering
-  from illness, some for children, and some for athletes, side by side. Free coaches come by several times
-  a week, and neighbours meet there for a morning workout before work or an evening session with friends.
-  School and university sports grounds are open to everyone when they are not in use.
+  can be used in winter and in the rain. Some equipment is designed for seniors, some for children, and
+  some for athletes, side by side. Free coaches come by several times a week, and neighbours meet there
+  for a morning workout before work or an evening session with friends. School and university sports grounds
+  are open to everyone when they are not in use.
 quote_text: >-
   Sports and physical activity, although that’s probably not a very new insight, but it can’t hurt to
   repeat it
@@ -47,6 +47,9 @@ today_facts:
 - >-
   Weight training is one of the activities that grew most in Switzerland between 2020 and 2026, practised
   by 20% of the population, according to Sport Switzerland 2026.
+- >-
+  The Plan directeur cantonal 2030 recognises that Geneva needs more space for informal outdoor leisure,
+  and plans additional recreation areas alongside its new neighbourhoods.
 precedents:
 - place: Madrid region (Spain)
   text: >-
@@ -115,6 +118,9 @@ sources:
 - title: >-
     Federal Office of Sport: Sport Switzerland 2026 study, press release of 18 August 2026 (in French)
   url: https://www.admin.ch/fr/newnsb/UlpfFamvdMpL4bSTnf_58
+- title: >-
+    Canton of Geneva: Plan directeur cantonal 2030, first update (2021), concept (in French)
+  url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_01_Concept_CH.pdf
 - title: >-
     Community of Madrid: about a hundred spaces with bio-healthy equipment (2018, in Spanish)
   url: >-

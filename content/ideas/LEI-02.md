@@ -43,12 +43,9 @@ today_detail: >-
 today_source: Federal Office of Sport, Sport Switzerland 2026
 today_facts:
 - >-
-  Geneva’s Course de l’Escalade is Switzerland’s most popular road race: for its 48th edition in December
-  2026 it recorded 61,624 registrations, and the organisers say 89% of participants come from the region.
-- >-
-  At the Escalade, the Course de la Marmite costume race drew more than 5,000 participants in 2025, and
-  3,300 children ran in three age-group races. It shows how festive a run can be, even if most races are
-  still timed.
+  Geneva’s Course de l’Escalade is a great popular celebration: more than 59,000 people took part in its
+  47th edition in December 2025, and the organisers say 89% of participants come from the region. It shows
+  how much Genevans love to run together, even if most races are still timed.
 precedents:
 - place: Norway
   text: >-
@@ -85,8 +82,8 @@ questions:
 - >-
   Can sport keep its excitement without winners and losers, or does it need a new kind of challenge?
 - >-
-  What happens to Servette FC, the Genève-Servette hockey club and the big international events, and the
-  jobs that depend on them?
+  The Olympic Games are also built on competition: what could replace them by 2061, and what happens to
+  the jobs that depend on big sports events?
 - >-
   Is it acceptable to compete against oneself, for example with a stopwatch, without starting to compare
   oneself to others?
@@ -104,8 +101,6 @@ sources:
 - title: >-
     Norwegian Olympic and Paralympic Committee and Confederation of Sports: Children’s Rights in Sport
   url: https://idrettsforbundet.no/english/childrens-rights-in-sports
-- title: 'Stack: what America can learn from Norway’s approach to youth sports'
-  url: https://www.stack.com/?p=298508
 - title: >-
     Marjaana Rakai: Norway lets children play, that’s why they win everything (Substack)
   url: https://marjaanarakai.substack.com/p/norway-lets-children-play-thats-why
@@ -113,16 +108,12 @@ sources:
   url: https://wfdf.sport/disciplines/ultimate/
 - title: 'World Flying Disc Federation: Spirit of the Game'
   url: https://wfdf.sport/organisation/spirit-of-the-game/
-- title: 'Guide-ski.fr: results of the Course de l’Escalade 2026 (in French)'
-  url: https://guide-ski.fr/resultats-course-escalade-geneve-2026/
+- title: Course de l’Escalade
+  url: https://escalade.ch
 - title: 'Radio Lac: Escalade 2026, registrations open (in French)'
   url: https://www.radiolac.ch/?p=458989
-- title: >-
-    Marathons.com: Course de l’Escalade, Jimmy Gressier blows away the field in Geneva
-  url: >-
-    https://www.marathons.com/en/corrida/course-de-l-escalade-jimmy-gressier-blows-away-the-field-in-geneva_rv55
 notes: >-
   Background: personal research notes (Rethink Sports; Rethink Competition). The 93% figure for Norway
-  comes from a Substack article; a Norwegian official source would be stronger. The 2026 Escalade registration
-  figure is from a ski website; replace it with the organisers’ own figure once published.
+  comes from a Substack article; a Norwegian official source would be stronger. The Escalade figures (2025)
+  are from Radio Lac, which quotes the organisers.
 ---

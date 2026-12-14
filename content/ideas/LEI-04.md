@@ -5,9 +5,9 @@ theme: LEI
 readiness: done
 status: ready
 summary: >-
-  Today, Switzerland has about 500 Vita fitness trails, but only a few of them are in the canton of Geneva.
-  In 2061, a network of beautiful, well-kept trails in the forests, along the rivers and the lakeshore
-  invites everyone to walk, run and exercise in nature.
+  Today, Switzerland has about 500 Vita fitness trails, about eight of them in the canton of Geneva. In
+  2061, a network of beautiful, well-kept trails in the forests, along the rivers and the lakeshore invites
+  everyone to walk, run and exercise in nature.
 also_relevant:
 - NAT
 - HEA
@@ -36,8 +36,9 @@ today_detail: >-
   The first Vita trail opened in 1968 in Zurich’s Fluntern district, after a men’s gymnastics club from
   Wollishofen began training in the forest. Today there are about 500 trails across Switzerland, each
   with 15 exercise stations for strength, endurance and mobility, open day and night and looked after
-  by local groups. About one in five people in Switzerland uses them, some 1.3 million people. In the
-  canton of Geneva, there are trails at Bellevue, Grand-Saconnex and Vernier, among others.
+  by local groups. About one in five people in Switzerland uses them, some 1.3 million people. The canton
+  of Geneva has about eight, free and open all year: in Versoix, Bellevue, Grand-Saconnex, Vernier, Onex,
+  Carouge, Thônex and Gy, with another just across the cantonal border in Trélex (Vaud).
 today_source: Zurich Insurance, Zurich vitaparcours; Torpille.ch
 today_facts:
 - >-
@@ -46,6 +47,9 @@ today_facts:
   which could host new fitness trails.
 - >-
   Two-thirds of the Swiss population practise sport in nature, according to Sport Switzerland 2026.
+- >-
+  The Plan directeur cantonal 2030 recognises that Geneva needs more space for informal outdoor leisure,
+  and plans additional recreation areas alongside its new neighbourhoods.
 precedents:
 - place: Zurich (Switzerland)
   text: >-
@@ -112,11 +116,16 @@ sources:
 - title: 'Canton of Geneva: Plan directeur cantonal 2030, brochure (in French)'
   url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_00_BrochureEnvie_CE.pdf
 - title: >-
+    Canton of Geneva: Plan directeur cantonal 2030, first update (2021), concept (in French)
+  url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_01_Concept_CH.pdf
+- title: >-
     Federal Office of Sport: Sport Switzerland 2026 study, press release of 18 August 2026 (in French)
   url: https://www.admin.ch/fr/newnsb/UlpfFamvdMpL4bSTnf_58
 notes: >-
-  Background: personal research notes (Rethink Sports). The number of Vita trails in the canton of Geneva
-  is not given by any source I found; Bellevue, Grand-Saconnex and Vernier are listed on Torpille.ch.
-  The Plan directeur figures (12% of the canton, 22 km green way) are from the brochure, p. 5 and p. 7;
-  please check the brochure URL. Please check the Pattern 60 summary against your copy of A Pattern Language.
+  Background: personal research notes (Rethink Sports). No single official source lists Geneva’s Vita
+  trails: the list of about eight comes from an online summary found by Henrik, and Torpille.ch confirms
+  Grand-Saconnex and Vernier. A list from the communes or from Zurich vitaparcours would be a stronger
+  source. The Plan directeur figures (12% of the canton, 22 km green way) are from the brochure, p. 5
+  and p. 7; please check the brochure URL. Please check the Pattern 60 summary against your copy of A
+  Pattern Language.
 ---

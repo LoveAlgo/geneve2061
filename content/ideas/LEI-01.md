@@ -26,29 +26,28 @@ vision: >-
   with friends. Parents have time for their children, grandparents for their grandchildren, and neighbours
   for each other. On a weekday afternoon, the parks, the lakeshore and the cafés are full of relaxed people
   who are not on holiday. People travel more slowly and stay longer, because they no longer need to squeeze
-  their whole year of rest into two weeks. Free time is no longer seen as the absence of work, but as
+  their whole year of rest into four weeks. Free time is no longer seen as the absence of work, but as
   one of the main purposes of a well-organised society.
 quote_text: >-
   She walked on into the Parc des Bastions, where people were still playing chess on the big chessboards
   on the ground, and others were playing cards, reading, chatting or embracing on benches or on the lawn.
 quote_cite: Grooters Book 1, Part 16 “2061”
 today_headline: >-
-  Full-time employees in Switzerland work 42 hours and 24 minutes a week, more than in any other EU or
-  EFTA country
+  Full-time employees in Switzerland work the longest weeks in Europe; part-time jobs bring the average
+  down to the EU level
 today_detail: >-
-  Measured the way European statistics do it, full-time employees in Switzerland worked 42 hours and 24
-  minutes a week in 2025, against 37 hours and 54 minutes on average in the European Union. This puts
-  Switzerland at the top of the EU and EFTA countries. By the Federal Statistical Office’s own national
-  measure, full-time employees worked 40 hours and 3 minutes a week in 2025. Part-time work is common
-  in Switzerland, so across all employed people the average is lower: 35 hours and 14 minutes.
-today_source: Federal Statistical Office (2026)
+  Using the same European method for every country, full-time employees in Switzerland worked 42 hours
+  and 24 minutes a week in 2025, against 37 hours and 54 minutes on average in the European Union. This
+  puts Switzerland at the top of all EU and EFTA countries. Because so many people in Switzerland work
+  part-time, the average for all employed people is much lower: 35 hours and 14 minutes a week, almost
+  the same as the EU average of 35 hours and 24 minutes. In other words, those who work full-time in Switzerland
+  work longer than anywhere else in Europe, and many others have reduced their hours on their own, usually
+  with a lower income.
+today_source: Federal Statistical Office, based on Eurostat data (2026)
 today_facts:
 - >-
   In the hotel and restaurant sector, the national collective agreement still allows working weeks of
   42, 43.5 or 45 hours, depending on the type of business (see LEI-07).
-- >-
-  The Plan directeur cantonal 2030 recognises that Geneva needs more space for informal outdoor leisure,
-  and plans additional recreation areas alongside its new neighbourhoods.
 precedents:
 - place: Iceland
   text: >-
@@ -85,8 +84,8 @@ levers:
 - Technology
 questions:
 - >-
-  How can a shorter week work in jobs where the work cannot be compressed, such as care, hospitality or
-  public transport?
+  In services that must run every day, such as care, hospitality or public transport, how do we finance
+  the extra staff needed so that each person works fewer hours?
 - >-
   How do we make sure that people on low incomes gain free time too, and not only those who can afford
   to work less?
@@ -114,11 +113,9 @@ sources:
 - title: 'Unia: hotel and restaurant work, hours record 2026 (in French)'
   url: >-
     https://unia.ch/fileadmin/user_upload/Beruf-Branchen/Gastgewerbe/2026_Decompte-horaire_Hotellerie-restauration.pdf
-- title: >-
-    Canton of Geneva: Plan directeur cantonal 2030, first update (2021), concept (in French)
-  url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_01_Concept_CH.pdf
 notes: >-
   Background: personal research notes (Rethink Jobs; Rethink Priorities). The United Kingdom example is
-  from general knowledge and needs a source before publishing. The Plan directeur point is from the concept
-  chapter on the rural area and landscape (fiche C02).
+  from general knowledge and needs a source before publishing. All the hours figures use the European
+  (Eurostat) method, so that Switzerland can be compared with the EU; the Federal Statistical Office’s
+  national figure for full-time employees is lower (40 hours 3 minutes) because it is measured differently.
 ---
