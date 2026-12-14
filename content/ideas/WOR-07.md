@@ -67,7 +67,7 @@ patterns:
     be organised in small, self-governing groups of about five to twenty people, who decide together how
     to do their work.
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     The canton and the City of Geneva begin every public job offer with the mission it serves, and invite
     candidates to say what they would bring to it.
@@ -107,9 +107,8 @@ sources:
     Gallup: State of the Global Workplace 2026, the shrinking perk of being a manager
   url: https://www.gallup.com/workplace/349484/state-wellbeing.aspx
 - title: >-
-    Grand Genève: Vision territoriale transfrontalière 2050, synthesis, July 2024 (in French)
-  url: >-
-    https://grand-geneve.org/wp-content/uploads/01_SYNTHESE_Vision-territoriale-transfrontaliere.pdf
+    Grand Genève: Vision territoriale transfrontalière 2050, September 2024 (in French)
+  url: https://www.ge.ch/document/37247/telecharger
 - title: >-
     Wrzesniewski and Dutton (2001): Crafting a job, revisioning employees as active crafters of their
     work

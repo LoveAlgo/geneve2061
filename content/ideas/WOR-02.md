@@ -19,13 +19,13 @@ needs:
 - Dignity
 - Freedom
 vision: >-
-  In 2061, nobody in Geneva has to “earn a living”. A basic income, described in the Economy theme, covers
-  food, housing and the other essentials, so nobody can be pushed into a job by fear. And yet almost everyone
-  works, because people have understood that a meaningful occupation is a need, just like food or friendship.
-  Some work in companies, some in their community; some care for children or elderly parents, some build,
-  grow food, teach or create. Employers can no longer abuse their power: if they treat people badly, people
-  simply leave. So workplaces have become respectful, well organised and pleasant, and the people in them
-  are there because they want to be.
+  In 2061, nobody in Geneva has to “earn a living”. A basic income covers food, housing and the other
+  essentials, so nobody can be pushed into a job by fear. And yet almost everyone works, because people
+  have understood that a meaningful occupation is a need, just like food or friendship. Some work in companies,
+  some in their community; some care for children or elderly parents, some build, grow food, teach or
+  create. Employers can no longer abuse their power: if they treat people badly, people simply leave.
+  So workplaces have become respectful, well organised and pleasant, and the people in them are there
+  because they want to be.
 quote_text: >-
   Employers stopped abusing their employees. Politicians started to work together instead of against each
   other. People stopped numbing themselves with drugs. He then saw millions of people quitting their boring
@@ -67,7 +67,7 @@ precedents:
     years.
   source_needed: true
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Geneva and a few volunteer communes prepare a basic income pilot with a scientific evaluation.
 - year: '2032'
@@ -97,7 +97,7 @@ view: |-
 
   The usual objection is that people without the pressure to earn a living would lose their meaning in life. But a job is not the same as meaning. Meaning is a whole group of universal human needs: contribution, creativity, competence, growth, purpose. When people no longer have the stress of earning a living, they have more time and energy to find their purpose.
 
-  In the Grooters, Boss watches millions of people quit their boring jobs to do what they love. That is what job satisfaction looks like when it works.
+  In Grooters, Boss watches millions of people quit their boring jobs to do what they love. That is what job satisfaction looks like when it works.
 sensitive: false
 sources:
 - title: 'Phys.org (AFP): Swiss say “no thanks” to basic income for all, 5 June 2016'

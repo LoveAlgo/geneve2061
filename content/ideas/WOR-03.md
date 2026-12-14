@@ -64,7 +64,7 @@ precedents:
     engagement is not a fate.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     The cantonal statistics office adds questions on engagement and meaning at work to its regular surveys.
 - year: '2030'
@@ -94,7 +94,7 @@ questions:
 view: |-
   We measure the air, the water, the noise and the traffic, but not whether people are happy in the activity that fills most of their waking hours. When nine out of ten employees in one of the richest countries in the world are not engaged, the problem is not lazy workers. It is a system that forces human beings into organisational boxes built for machines.
 
-  In the Grooters, the friends’ pact starts with this observation: Boss’s parents are well paid but unhappy, and the cause is job dissatisfaction. It is one of the six problems the Grooters set out to solve, together with disease, poor finances, addictions, sexual problems and lack of love.
+  In Grooters, the friends’ Pact starts with this observation: Boss’s parents are well paid but unhappy, and the cause is job dissatisfaction. It is one of the six problems the Grooters set out to solve, together with disease, poor finances, addictions, sexual problems and lack of love.
 
   In my research notes I suggest that universities should be judged by their former students’ long-term career and life satisfaction, health and divorce rates, rather than by rankings. Publishing such figures for Geneva would be a simple first step: what gets measured gets attention.
 sensitive: false

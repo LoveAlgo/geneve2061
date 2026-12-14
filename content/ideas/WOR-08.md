@@ -66,7 +66,7 @@ precedents:
     trails and buildings are still used today.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Every Geneva commune opens a neighbourhood workshop with shared tools and regular repair sessions.
 - year: '2030'
@@ -99,7 +99,7 @@ view: |-
 
   Learning to drive around the Arc de Triomphe in Paris is a good analogy. It looks like chaos, but drivers are taught to focus on the front of their own car, and if everyone does that, it works. In the same way, I invite people to focus on their immediate surroundings: is there anything in your home or your street that needs improving? What skills do you have, or want to learn, to do it?
 
-  With a few exceptions, I believe that our life goals are local. In the Grooters, a person with many polished facets is far more interesting than a narrow specialist, and far more useful to their neighbours.
+  With a few exceptions, I believe that our life goals are local. In Grooters, a person with many polished facets is far more interesting than a narrow specialist, and far more useful to their neighbours.
 sensitive: false
 sources:
 - title: >-

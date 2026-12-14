@@ -69,7 +69,7 @@ precedents:
     who work a 35-hour week. Work there is described as “love in action”.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Geneva’s Cité des métiers adds a “life guidance” service that helps people consider place, community
     and occupation together, instead of job and training alone.
@@ -108,9 +108,8 @@ sources:
     Canton of Geneva: Plan directeur cantonal 2030, first update (2021), concept (in French)
   url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_01_Concept_CH.pdf
 - title: >-
-    Grand Genève: Vision territoriale transfrontalière 2050, synthesis, July 2024 (in French)
-  url: >-
-    https://grand-geneve.org/wp-content/uploads/01_SYNTHESE_Vision-territoriale-transfrontaliere.pdf
+    Grand Genève: Vision territoriale transfrontalière 2050, September 2024 (in French)
+  url: https://www.ge.ch/document/37247/telecharger
 - title: 'Hello Zurich: a visit to the Kalkbreite cooperative'
   url: https://www.hellozurich.ch/en/news/kalkbreite.html
 - title: 'ArchDaily: Kalkbreite complex, Müller Sigrist Architekten'
@@ -120,8 +119,6 @@ sources:
 - title: 'P2P Foundation: Genossenschaft Kalkbreite housing cooperative in Zurich'
   url: >-
     https://wiki.p2pfoundation.net/Genossenschaft_Kalkbreite_Housing_Cooperative_in_Zurich
-- title: 'Building Typologies (De Gruyter): Kalkbreite'
-  url: https://bdt.degruyter.com/?p=20487
 - title: 'Foundation for Intentional Community: Findhorn Foundation and Community'
   url: https://www.ic.org/directory/community/findhorn-foundation-and-community/
 - title: 'Findhorn Foundation: Experience Week'

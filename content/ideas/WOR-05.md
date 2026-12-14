@@ -63,7 +63,7 @@ precedents:
     centres in Meyrin, Onex and neighbouring France.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     A free guide with more than 50 career-finding strategies is published in French and English and tested
     with volunteers.
@@ -91,7 +91,7 @@ view: |-
 
   I spent more than a decade finding my own calling, and I collected over fifty strategies along the way, grouped under personal background, personality, environment, relationships, tasks and others. No single test can reveal a calling; it takes many angles, like the facets of a diamond. As Po Bronson put it, choosing a career is less a job search than an identity quest.
 
-  In the Grooters, the answer is called finding your “element”: what you love, what you are good at and what the world needs. Schools could teach children how to find it.
+  In Grooters, the answer is called finding your “element”: what you love, what you are good at and what the world needs. Schools could teach children how to find it.
 sensitive: false
 sources:
 - title: 'Stanford University: “You’ve got to find what you love,” Jobs says (2005)'

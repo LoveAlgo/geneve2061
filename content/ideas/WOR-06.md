@@ -63,7 +63,7 @@ precedents:
     a single facet.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     A first version of Careeralgo goes online, with an optional survey of users’ career satisfaction before
     and after they follow a suggestion.

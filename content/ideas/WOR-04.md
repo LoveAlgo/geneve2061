@@ -64,7 +64,7 @@ precedents:
     to all.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     The OFPC and the University of Geneva test a French-language aptitude assessment with a few hundred
     volunteers, ideally in partnership with the Johnson O’Connor Research Foundation.
@@ -92,7 +92,7 @@ view: |-
 
   The Johnson O’Connor Research Foundation has done this patiently for about a hundred years, but only in the United States. Other countries need the same service. Switzerland already has an excellent apprenticeship system and free guidance centres; adding real aptitude testing would make it far easier for young people to choose well the first time.
 
-  In the Grooters, the island’s transformation includes career advisory programmes to help unhappy people find their mission in life. Geneva could start tomorrow.
+  In Grooters, Belinda’s island’s transformation includes career advisory programmes to help unhappy people find their mission in life. Geneva could start tomorrow.
 sensitive: false
 sources:
 - title: 'Johnson O’Connor Research Foundation: frequently asked questions'
