@@ -89,7 +89,7 @@ questions:
 view: |-
   Steve Jobs and many others were right: we should do what we love. The trouble is that most people do not know what they love, or they love several things and cannot choose. Career advisers too often try to fit people into the boxes the job market needs.
 
-  I spent more than a decade finding my own calling, and I collected over fifty strategies along the way, grouped under personal background, personality, environment, relationships, tasks and others. No single test can reveal a calling; it takes many angles, like the facets of a diamond. As Po Bronson put it, choosing a career is less a job search than an identity quest.
+  I spent over three decades finding my own calling, and I collected over fifty strategies along the way, grouped under personal background, personality, environment, relationships, tasks and others. No single test can reveal a calling; it takes many angles, like the facets of a diamond. As Po Bronson put it, choosing a career is less a job search than an identity quest.
 
   In Grooters, the answer is called finding your “element”: what you love, what you are good at and what the world needs. Schools could teach children how to find it.
 sensitive: false
@@ -107,9 +107,6 @@ sources:
     https://eurydice.eacea.ec.europa.eu/eurypedia/finland/guidance-and-counselling-early-childhood-and-school-education
 - title: 'Cedefop: inventory of lifelong guidance systems and practices, Finland'
   url: https://www.cedefop.europa.eu/en/node/42673
-- title: 'Eurydice: Finland, education staff responsible for guidance'
-  url: >-
-    https://eurydice.eacea.ec.europa.eu/eurypedia/finland/education-staff-responsible-guidance-early-childhood-and-school-education
 - title: 'Meyrin: the Cité des métiers in the heart of Meyrin (in French)'
   url: https://www.meyrin.ch/sites/default/files/2017-11/article_cite_des_metiers.pdf
 notes: >-

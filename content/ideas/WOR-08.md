@@ -21,7 +21,7 @@ needs:
 - Learning
 - Independence
 vision: >-
-  In 2061, many Genevans are skilled generalists. A translator might work three days a week for clients
+  In 2061, many Genevans are skilled generalists. An AI expert might work three days a week for clients
   abroad and spend the other days helping to insulate a neighbour’s roof, tending the community garden
   and teaching children to cook. Each neighbourhood has a workshop with shared tools, where people repair
   their furniture, bicycles and appliances with the help of experienced volunteers. Specialists still
@@ -36,14 +36,16 @@ quote_text: >-
   and hobbies, etc.
 quote_cite: Grooters Book 2, Part 28 “Purotu”
 today_headline: >-
-  Commuters in the Geneva agglomeration spend on average 34 minutes each way getting to work
+  Swiss commuters spend on average 30 minutes each way getting to work, and cross-border workers living
+  in France travel two and a half times as far as their neighbours
 today_detail: >-
-  According to the Federal Statistical Office’s structural survey, the average one-way trip from home
-  to work in the Geneva agglomeration took 33.6 minutes. Cross-border workers living in France travel
-  on average 34 km to work, two and a half times as far as other workers living in the same areas. Meanwhile,
-  the work closest to home, maintaining houses, gardens and streets, is mostly done by firms from elsewhere.
-  Most people have become specialists in one narrow field, and few know how to repair what they own.
-today_source: Federal Statistical Office, Atlas of Swiss cities (2022); INSEE (2024)
+  According to the Federal Statistical Office, commuters in Switzerland travelled on average 13.7 km and
+  30 minutes to get to work in 2022, and half of them went by car. Cross-border workers living in France
+  travel on average 34 km to work, two and a half times as far as other workers living in the same areas.
+  Meanwhile, the work closest to home, maintaining houses, gardens and streets, is mostly done by firms
+  from elsewhere. Most people have become specialists in one narrow field, and few know how to repair
+  what they own.
+today_source: Federal Statistical Office, commuting in 2022 (via ATS); INSEE (2024)
 today_facts:
 - >-
   Volunteers of the consumer association FRC run free Repair Cafés in Geneva, where visitors repair their
@@ -102,10 +104,9 @@ view: |-
   With a few exceptions, I believe that our life goals are local. In Grooters, a person with many polished facets is far more interesting than a narrow specialist, and far more useful to their neighbours.
 sensitive: false
 sources:
-- title: >-
-    Federal Statistical Office, Atlas of Swiss cities: duration of the trip from home to work, 2022 (in
-    French)
-  url: https://atlas.bfs.admin.ch/core/projects/162/xshared/pdf/27418_132.pdf
+- title: 'Blick (ATS): half of Swiss commuters use the car to get to work (in French)'
+  url: >-
+    https://www.blick.ch/fr/suisse/mobilite-en-suisse-la-moitie-des-suisses-utilisent-la-voiture-pour-aller-au-travail-id19370519.html
 - title: 'INSEE Première no. 2027: cross-border workers living in France (2024, in French)'
   url: https://www.insee.fr/fr/statistiques/fichier/8292201/ip2027.pdf
 - title: 'FRC: Repair Café rules (in French)'

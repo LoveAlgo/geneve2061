@@ -104,7 +104,7 @@ sources:
 - title: >-
     Simonsohn (2011): Spurious? Name similarity effects (implicit egotism) in marriage, job, and moving
     decisions
-  url: https://core.ac.uk/download/132271558.pdf
+  url: https://repository.upenn.edu/oid_papers/233
 - title: 'Wikipedia: Implicit egotism'
   url: https://en.wikipedia.org/wiki/Implicit_egotism
 - title: 'Placealgo: the science page'
