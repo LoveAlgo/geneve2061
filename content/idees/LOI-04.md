@@ -74,8 +74,8 @@ path:
     la nature.
 questions:
 - >-
-  Quels forêts, rives et pénétrantes de verdure du canton pourraient accueillir de nouveaux parcours sans
-  nuire à la faune ?
+  Quelles forêts, rives et pénétrantes de verdure du canton pourraient accueillir de nouveaux parcours
+  sans nuire à la faune ?
 - >-
   Comment adapter les postes d’exercice aux connaissances actuelles sur l’entraînement, tout en gardant
   leur charme simple ?

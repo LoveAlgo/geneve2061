@@ -3,10 +3,9 @@ id: LOI-03
 title: Des fitness en plein air pour tout le monde
 status: ready
 summary: >-
-  Aujourd’hui, la Ville de Genève compte des équipements de fitness en plein air sur une neuvaine de sites,
-  utilisés surtout par de jeunes hommes. En 2061, chaque quartier a un fitness en plein air agréable à
-  quelques minutes à pied, conçu autant pour les femmes, les aînés, les enfants et les débutants que pour
-  les sportifs.
+  Aujourd’hui, la Ville de Genève compte des équipements de fitness en plein air sur neuf sites, utilisés
+  surtout par de jeunes hommes. En 2061, chaque quartier a un fitness en plein air agréable à quelques
+  minutes à pied, conçu autant pour les femmes, les aînés, les enfants et les débutants que pour les sportifs.
 vision: >-
   En 2061, faire de l’exercice à Genève est aussi simple que d’aller se promener. Chaque quartier a un
   fitness en plein air à quelques minutes de chez soi, dans un parc, au bord du lac ou sur une place tranquille,
@@ -21,8 +20,8 @@ quote_text: >-
   ne peut pas faire de mal de le répéter
 quote_cite: Grooters, Livre 1, Partie 16 « 2061 »
 today_headline: >-
-  La Ville de Genève a des équipements de fitness en plein air sur une neuvaine de sites, et les femmes
-  et les aînés les utilisent moins
+  La Ville de Genève a des équipements de fitness en plein air sur neuf sites, et les femmes et les aînés
+  les utilisent moins
 today_detail: >-
   Le réseau Proxisport de la Ville propose des équipements de fitness en plein air gratuits dans les parcs
   des Franchises, Geisendorf, Trembley, Vermont, Bertrand et Beaulieu, sur la place De-Chateaubriand,
