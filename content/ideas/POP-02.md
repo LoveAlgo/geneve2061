@@ -55,7 +55,7 @@ precedents:
     opened the world’s first “junk playground” at Emdrup in 1943, where children build and rebuild their
     own play space with planks, tools and scrap materials. The idea spread across Europe as the adventure
     playground.
-  source_needed: true
+  source_needed: false
 - place: Fano (Italy)
   text: >-
     started the City of Children project in 1991, inspired by Francesco Tonucci. Its programme “We go
@@ -137,9 +137,10 @@ sources:
 - title: >-
     Canton of Geneva: Plan directeur cantonal 2030, brochure “Genève Envie”, p. 29 (in French)
   url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_00_BrochureEnvie_CE.pdf
+- title: 'Wikipedia: Emdrup Junk Playground'
+  url: https://en.wikipedia.org/wiki/Emdrup_Junk_Playground
 notes: >-
   Background: personal research notes (Rethink Communities: family A, B and C); Grooters Book 3, Part
-  46 “Play” (Childhood Play); A Pattern Language, Patterns 57, 68 and 73. The Emdrup example is from general
-  knowledge and needs a source before publishing. The brochure’s figures (fertility of 1.4, projections
-  2011–2040) date from the original 2013 edition and are not repeated on the page.
+  46 “Play” (Childhood Play); A Pattern Language, Patterns 57, 68 and 73. The brochure’s figures (fertility
+  of 1.4, projections 2011–2040) date from the original 2013 edition and are not repeated on the page.
 ---

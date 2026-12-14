@@ -53,7 +53,7 @@ precedents:
   text: >-
     gives every citizen aged 25 or over a SkillsFuture credit to spend on training courses, with larger
     top-ups for people in mid-career who want to change jobs.
-  source_needed: true
+  source_needed: false
 patterns: []
 path:
 - year: '2028'
@@ -98,9 +98,10 @@ sources:
 - title: 'Government of Canada: how communities sponsor refugees, Canada’s programme'
   url: >-
     https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/corporate-initiatives/global-refugee-sponsorship-initiative.html
+- title: SkillsFuture Singapore
+  url: https://www.skillsfuture.gov.sg
 notes: >-
   Background: Grooters Book 4, Part 62 “The Great Migration” (draft: Leandra explains coaching and education
-  to Leo with the John Smith example); Careeralgo (early draft, see INT-08). The Singapore example is
-  from general knowledge and needs a source before publishing. The Copenhagen Host Programme would also
-  fit, but INT-01 already uses it.
+  to Leo with the John Smith example); Careeralgo (early draft, see INT-08). The Copenhagen Host Programme
+  would also fit, but INT-01 already uses it.
 ---

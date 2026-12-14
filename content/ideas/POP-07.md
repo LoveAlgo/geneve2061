@@ -23,7 +23,7 @@ needs:
 - Air
 vision: >-
   In 2061, Geneva is a grown-up city. Just as a tree, an animal or a human being stops growing at some
-  point and then grows only in quality, the canton has a population ceiling, for example 600,000 or 650,000
+  point and then grows only in quality, the canton has a population ceiling, for example 500,000 or 600,000
   inhabitants, based on scientific research and agreed by its citizens. The number takes into account
   how many people the region’s farmland and water can feed, how much green space and quiet each person
   needs, and how many people can live in buildings of no more than four storeys. Thanks to remote work
@@ -70,7 +70,7 @@ precedents:
   text: >-
     is a small Pacific island whose people are known for having kept their population in balance with
     what the island could feed for centuries, through rules agreed by the whole community.
-  source_needed: true
+  source_needed: false
 patterns:
 - number: '4'
   name: Agricultural Valleys
@@ -113,7 +113,7 @@ questions:
 view: |-
   Nothing in nature grows endlessly. A tree, an animal, a human body: at some point, all of them stop growing. Something in our DNA tells the body when to stop. Cities need the same wisdom.
 
-  What would give Geneva’s politicians credibility is to set a number, for example 600,000 or 650,000 inhabitants, and ideally to back it with scientific research. At the moment, real estate speculators are trying to make another Hong Kong of Geneva, adding more ugly buildings that go against the research findings behind a limit of four storeys.
+  What would give Geneva’s politicians credibility is to set a number, for example 500,000 or 600,000 inhabitants, and ideally to back it with scientific research. At the moment, real estate speculators are trying to make another Hong Kong of Geneva, adding more ugly buildings that go against the research findings behind a limit of four storeys.
 
   The problem is not that Geneva is too small. Far too many people want to live in cities like Geneva because that is where the money and the jobs are. Once people can find the places where they truly thrive, the countryside will come alive again, and Geneva will finally have room to breathe.
 sensitive: false
@@ -160,10 +160,12 @@ sources:
 - title: 'HeraldNet (Bloomberg Opinion): what happens when cities say no to growth'
   url: >-
     https://www.heraldnet.com/opinion/comment-what-happens-when-cities-say-no-to-growth/
+- title: 'Wikipedia: Tikopia'
+  url: https://en.wikipedia.org/wiki/Tikopia
 notes: >-
-  Background: Henrik’s message of 13 December 2026 (tree analogy; a ceiling of 600,000 or 650,000; another
+  Background: Henrik’s message of 13 December 2026 (tree analogy; a ceiling of 500,000 or 600,000; another
   Hong Kong; four storeys); Geneva 2061 Bridge Map v4 (section 2, two scenarios; section 11, housing);
-  personal research notes (Rethink World Population: nature’s growth stop, Tikopia). The Tikopia example
-  needs a source before publishing. The 10 million vote is mentioned neutrally, as context; Geneva 2061’s
-  ceiling is about the city’s size, not about who may come.
+  personal research notes (Rethink World Population: nature’s growth stop, Tikopia). The 10 million vote
+  is mentioned neutrally, as context; Geneva 2061’s ceiling is about the city’s size, not about who may
+  come.
 ---

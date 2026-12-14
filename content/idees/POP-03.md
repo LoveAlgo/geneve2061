@@ -5,12 +5,12 @@ status: ready
 summary: >-
   Aujourd’hui, les adolescents suisses, et surtout les filles, se sentent plus stressés et moins satisfaits
   de leur vie qu’il y a quelques années. En 2061, les adolescents genevois ont leurs propres lieux et
-  de vraies responsabilités, pour vivre pleinement le jeu des premières amours et le jeu de la fête, en
+  de vraies responsabilités, pour vivre pleinement le jeu des premiers amours et le jeu de la fête, en
   sécurité et sainement.
 vision: >-
   En 2061, les adolescents genevois ne sont pas seulement des enfants plus âgés ou des adultes inachevés
   : ils ont une société à eux. Chaque quartier a une maison des ados gérée par les jeunes eux-mêmes, avec
-  des ateliers, des salles de musique, un café et une salle pour les fêtes, où ils découvrent leurs premières
+  des ateliers, des salles de musique, un café et une salle pour les fêtes, où ils découvrent leurs premiers
   amours pour un artisanat, un sport, la musique et les autres. Les fêtes sont fréquentes, joyeuses et
   sûres, et la plupart se passent d’alcool et de drogues. Beaucoup d’adolescents passent une année loin
   de chez eux dans un internat à la campagne, où ils vivent avec des amis et apprennent à s’occuper d’eux-mêmes.
@@ -82,7 +82,7 @@ questions:
   Que veulent les adolescents eux-mêmes de leur ville ? Le leur avons-nous demandé ?
 - Comment rendre les fêtes sûres sans les rendre ennuyeuses ?
 view: |-
-  Le jeu des premières amours et le jeu de la fête sont des étapes que chaque adolescent doit vivre. Si un adolescent timide n’ose jamais aller aux fêtes, quelque chose continuera de le travailler plus tard, souvent pendant des années.
+  Le jeu des premiers amours et le jeu de la fête sont des étapes que chaque adolescent doit vivre. Si un adolescent timide n’ose jamais aller aux fêtes, quelque chose continuera de le travailler plus tard, souvent pendant des années.
 
   Mais le jeu de la fête n’a pas besoin d’impliquer des drogues. L’Islande a montré que lorsqu’on offre aux adolescents des alternatives passionnantes, comme le sport, la musique, les voyages et le temps en famille, ils boivent et fument beaucoup moins, et ils sont plus heureux.
 

@@ -10,7 +10,7 @@ summary: >-
 vision: >-
   En 2061, Genève est une ville adulte. Comme un arbre, un animal ou un être humain cesse de grandir à
   un moment donné et ne grandit plus qu’en qualité, le canton a un plafond de population, par exemple
-  600 000 ou 650 000 habitants, fondé sur la recherche scientifique et approuvé par les citoyens. Ce nombre
+  500 000 ou 600 000 habitants, fondé sur la recherche scientifique et approuvé par les citoyens. Ce nombre
   tient compte du nombre de personnes que les terres agricoles et l’eau de la région peuvent nourrir,
   de l’espace vert et du calme dont chacun a besoin, et du nombre de personnes qui peuvent vivre dans
   des bâtiments de quatre étages au plus. Grâce au télétravail et à la Grande Migration, beaucoup de gens
@@ -62,7 +62,7 @@ precedents:
     est une petite île du Pacifique dont les habitants sont connus pour avoir maintenu pendant des siècles
     leur population en équilibre avec ce que l’île pouvait nourrir, grâce à des règles acceptées par toute
     la communauté.
-  source_needed: true
+  source_needed: false
 patterns:
 - number: '4'
   name: Agricultural Valleys
@@ -103,7 +103,7 @@ questions:
 view: |-
   Rien dans la nature ne grandit sans fin. Un arbre, un animal, un corps humain : à un moment donné, tous cessent de grandir. Quelque chose dans notre ADN dit au corps quand s’arrêter. Les villes ont besoin de la même sagesse.
 
-  Ce qui donnerait de la crédibilité aux responsables politiques genevois, c’est de fixer un nombre, par exemple 600 000 ou 650 000 habitants, et idéalement de l’appuyer sur la recherche scientifique. Aujourd’hui, des spéculateurs immobiliers essaient de faire de Genève un nouveau Hong Kong, en ajoutant toujours plus de bâtiments laids qui vont à l’encontre des recherches à l’origine d’une limite de quatre étages.
+  Ce qui donnerait de la crédibilité aux responsables politiques genevois, c’est de fixer un nombre, par exemple 500 000 ou 600 000 habitants, et idéalement de l’appuyer sur la recherche scientifique. Aujourd’hui, des spéculateurs immobiliers essaient de faire de Genève un nouveau Hong Kong, en ajoutant toujours plus de bâtiments laids qui vont à l’encontre des recherches à l’origine d’une limite de quatre étages.
 
   Le problème n’est pas que Genève soit trop petite. Beaucoup trop de gens veulent vivre dans des villes comme Genève parce que c’est là que se trouvent l’argent et les emplois. Une fois que les gens pourront trouver les lieux où ils s’épanouissent vraiment, la campagne reprendra vie, et Genève aura enfin de la place pour respirer.
 sources:
@@ -150,8 +150,9 @@ sources:
     HeraldNet (Bloomberg Opinion) : ce qui arrive quand les villes disent non à la croissance (en anglais)
   url: >-
     https://www.heraldnet.com/opinion/comment-what-happens-when-cities-say-no-to-growth/
+- title: 'Wikipédia : Tikopia (en anglais)'
+  url: https://en.wikipedia.org/wiki/Tikopia
 notes: >-
-  L’exemple de Tikopia doit être sourcé avant publication. La votation sur les 10 millions est mentionnée
-  de façon neutre, comme contexte ; le plafond de la Genève de 2061 concerne la taille de la ville, et
-  non qui peut y venir.
+  La votation sur les 10 millions est mentionnée de façon neutre, comme contexte ; le plafond de la Genève
+  de 2061 concerne la taille de la ville, et non qui peut y venir.
 ---

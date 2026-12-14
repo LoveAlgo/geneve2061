@@ -10,12 +10,12 @@ summary: >-
 vision: >-
   En 2061, les urbanistes genevois partent des personnes, et non des mètres carrés. Chaque quartier offre
   ce dont chaque étape de la vie a besoin : des coins sûrs où les bébés découvrent le monde, des rues
-  où les enfants jouent ensemble, des clubs et des ateliers où les adolescents découvrent leurs premières
+  où les enfants jouent ensemble, des clubs et des ateliers où les adolescents découvrent leurs premiers
   amours pour un artisanat, un sport ou la musique, des lieux sûrs pour faire la fête, des lieux pour
   apprendre un métier, des logements pour les jeunes familles, des ateliers pour l’œuvre de vie de chacun,
   et une place centrale pour les aînés qui transmettent et conseillent. Les Genevois connaissent les dix
   étapes de jeu, inspirées du cycle de vie d’Erikson et réparties en trois groupes : les étapes de la
-  découverte (jeu de la découverte, jeu de l’enfance, jeu des premières amours), les étapes de la fête
+  découverte (jeu de la découverte, jeu de l’enfance, jeu des premiers amours), les étapes de la fête
   (jeu de la fête, apprendre à jouer, jeu des fantasmes) et les étapes de l’héritage (jeu des parents,
   jeu de l’œuvre de vie, jeu du relais et étape de la sagesse). Quand quelque chose « travaille » une
   personne sans relâche, ses amis et ses coachs l’aident à voir quelle étape elle n’a pas encore pleinement
@@ -48,13 +48,13 @@ precedents:
     est le siège de l’Organisation mondiale de la santé, dont le Réseau mondial des villes et communautés
     amies des aînés aide les villes membres à adapter leurs rues, leurs logements et leurs services aux
     personnes âgées. Comme la plupart de ces programmes, il ne couvre qu’une seule étape de la vie.
-  source_needed: true
+  source_needed: false
 - place: New York (États-Unis)
   text: >-
     est le siège de l’UNICEF, dont l’initiative Villes amies des enfants aide des villes du monde entier
     à intégrer les droits et les besoins des enfants dans leurs politiques et leur aménagement. Là aussi,
     une seule étape de la vie est couverte.
-  source_needed: true
+  source_needed: false
 patterns:
 - number: '26'
   name: Life Cycle
@@ -66,8 +66,8 @@ patterns:
 path:
 - year: '2028'
   text: >-
-    Les universités genevoises et Placealgo lancent des recherches sur les dix étapes de jeu et sur ce
-    que chaque étape attend de la ville.
+    Les universités genevoises lancent des recherches sur les dix étapes de jeu et sur ce que chaque étape
+    attend de la ville.
 - year: '2032'
   text: >-
     Le plan directeur cantonal ajoute un contrôle « étapes de la vie » : chaque nouveau quartier doit
@@ -115,8 +115,13 @@ sources:
 - title: >-
     Office fédéral de la statistique : baisse de la natalité en Suisse, 10 novembre 2025
   url: https://www.bafu.admin.ch/en/newnsb/K_PoLd6Zo6Wdniq-PciBu
+- title: >-
+    OMS : le Réseau mondial des villes et communautés amies des aînés, bilan de la dernière décennie (2018,
+    en anglais)
+  url: https://www.who.int/publications/i/item/WHO-FWC-ALC-18.4
+- title: 'UNICEF : initiative Villes amies des enfants (en anglais)'
+  url: https://www.childfriendlycities.org
 notes: >-
   Citation traduite par Claude depuis le brouillon anglais du Livre 3, Partie 46 « Play » (pas encore
-  de version française). Les noms français des étapes de jeu sont des propositions à valider. Les exemples
-  de l’OMS et de l’UNICEF viennent de connaissances générales et doivent être sourcés avant publication.
+  de version française). Les noms français des étapes de jeu sont des propositions à valider.
 ---

@@ -57,7 +57,7 @@ precedents:
     is a textbook case of what economists call “voting with your feet” (Tiebout, 1956): with 26 cantons
     and many communes setting their own taxes and rules, people can move to the place whose rules suit
     them best. But most choose for taxes, jobs or the climate, not for a deeper fit.
-  source_needed: true
+  source_needed: false
 patterns:
 - number: '8'
   name: Mosaic of Subcultures
@@ -122,6 +122,7 @@ notes: >-
   Background: Geneva 2061 Bridge Map v4 (sections 1 and 8); Grooters Book 3, Part 43 “Algo” (draft) and
   Book 4, Part 62 “The Great Migration” (draft); personal research notes (Rethink Immigration; Rethink
   Card Games). The quote is from Book 2, Part 30, where Modella learns why the Nullarbor Plain was renamed.
-  The Swiss federalism example is from the Bridge Map and needs a source before publishing. Returning
-  artefacts are mentioned in one sentence only; they belong mainly to the Heritage theme.
+  The Swiss federalism example is from the Bridge Map; Henrik knows several people who moved between cantons
+  for tax reasons. Returning artefacts are mentioned in one sentence only; they belong mainly to the Heritage
+  theme.
 ---

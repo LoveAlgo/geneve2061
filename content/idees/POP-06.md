@@ -46,7 +46,7 @@ precedents:
   text: >-
     donne à chaque citoyen de 25 ans ou plus un crédit SkillsFuture à dépenser en formations, avec des
     compléments plus importants pour les personnes en milieu de carrière qui veulent changer d’emploi.
-  source_needed: true
+  source_needed: false
 path:
 - year: '2028'
   text: >-
@@ -69,7 +69,7 @@ questions:
 - Comment trouver assez de bons coachs et d’hôtes, et les former ?
 - Comment accompagner les gens sans leur dire quoi faire ?
 view: |-
-  L’algorithme de lieux n’est qu’une pièce du puzzle. Comme Leandra le dit à Léo dans le Livre 4 des Grooters, un John Smith à moitié motivé de Baltimore ne deviendra pas une personne parfaite simplement parce qu’il s’installe en Jamaïque. Il devra quand même se lever du canapé.
+  L’algorithme de lieux n’est qu’une pièce du puzzle. Comme Léandra le dit à Léo dans le Livre 4 des Grooters, un John Smith à moitié motivé de Baltimore ne deviendra pas une personne parfaite simplement parce qu’il s’installe en Jamaïque. Il devra quand même se lever du canapé.
 
   Toute personne a besoin d’une occupation qui lui donne du sens et utilise ses talents naturels, d’un partenaire de vie et d’une vie sociale de qualité. Les algorithmes de lieux, de carrière et de rencontres aident, mais ils ne suffisent pas. Ce qui fait la différence, c’est l’accompagnement et l’éducation.
 
@@ -91,6 +91,7 @@ sources:
     anglais)
   url: >-
     https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/corporate-initiatives/global-refugee-sponsorship-initiative.html
-notes: >-
-  L’exemple de Singapour vient de connaissances générales et doit être sourcé avant publication.
+- title: SkillsFuture Singapour (en anglais)
+  url: https://www.skillsfuture.gov.sg
+notes: ''
 ---

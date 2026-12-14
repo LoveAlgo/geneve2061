@@ -8,14 +8,14 @@ summary: >-
   des rues sans voitures et retrouvent leurs amis sans qu’un adulte les conduise.
 vision: >-
   En 2061, les enfants genevois vivent comme les enfants ont vécu pendant la plus grande partie de l’histoire
-  humaine : dehors, ensemble, et sans adulte derrière eux. Dès six ou sept ans, ils vont à l’école à pied
-  ou à vélo avec leurs amis, par des rues calmes et des chemins sans circulation à traverser. Les impasses,
-  les cours et les petites places sont leurs terrains de jeu, et chaque quartier a un coin sauvage ou
-  un terrain d’aventure où ils peuvent construire des cabanes, faire du feu et se salir. Les parents ne
-  jouent plus les chauffeurs de taxi, et tout le quartier garde un œil bienveillant sur ses enfants. Les
-  enfants ont leur propre conseil, que la ville consulte avant de réaménager une rue ou un parc. Les jeunes
-  familles n’ont plus besoin de quitter Genève pour Nyon ou la France afin de donner de l’espace à leurs
-  enfants pour jouer.
+  humaine : dehors, ensemble, et sans adultes derrière eux. Dès six ou sept ans, ils vont à l’école à
+  pied ou à vélo avec leurs amis, par des rues calmes et des chemins sans circulation à traverser. Les
+  impasses, les cours et les petites places sont leurs terrains de jeu, et chaque quartier a un coin sauvage
+  ou un terrain d’aventure où ils peuvent construire des cabanes, faire du feu et se salir. Les parents
+  ne jouent plus les chauffeurs de taxi, et tout le quartier garde un œil bienveillant sur ses enfants.
+  Les enfants ont leur propre conseil, que la ville consulte avant de réaménager une rue ou un parc. Les
+  jeunes familles n’ont plus besoin de quitter Genève pour Nyon ou la France afin de donner de l’espace
+  à leurs enfants pour jouer.
 quote_text: >-
   Il y avait des fleurs sur les balcons, beaucoup d’arbres et d’espaces verts dans toute la ville, des
   endroits où les enfants pouvaient jouer, et de magnifiques œuvres d’art qui rendaient la ville unique.
@@ -42,7 +42,7 @@ precedents:
     a ouvert en 1943 à Emdrup le premier « terrain de jeu de bric-à-brac » au monde, où les enfants construisent
     et reconstruisent leur propre espace de jeu avec des planches, des outils et des matériaux de récupération.
     L’idée s’est répandue en Europe sous le nom de terrain d’aventure.
-  source_needed: true
+  source_needed: false
 - place: Fano (Italie)
   text: >-
     a lancé en 1991 le projet de la Ville des enfants, inspiré par Francesco Tonucci. Son programme «
@@ -118,7 +118,8 @@ sources:
 - title: >-
     Canton de Genève : plan directeur cantonal 2030, brochure « Genève Envie », p. 29
   url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_00_BrochureEnvie_CE.pdf
+- title: 'Wikipédia : terrain de jeu d’Emdrup (en anglais)'
+  url: https://en.wikipedia.org/wiki/Emdrup_Junk_Playground
 notes: >-
-  Le premier paragraphe de l’avis de l’auteur est la traduction du texte de Henrik. L’exemple d’Emdrup
-  vient de connaissances générales et doit être sourcé avant publication.
+  Le premier paragraphe de l’avis de l’auteur est la traduction du texte de Henrik.
 ---

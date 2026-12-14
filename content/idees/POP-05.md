@@ -49,7 +49,7 @@ precedents:
     avec 26 cantons et de nombreuses communes qui fixent leurs propres impôts et règles, chacun peut s’installer
     là où les règles lui conviennent le mieux. Mais la plupart choisissent pour les impôts, l’emploi ou
     le climat, et non pour une affinité plus profonde.
-  source_needed: true
+  source_needed: false
 patterns:
 - number: '8'
   name: Mosaic of Subcultures
@@ -88,7 +88,7 @@ view: |-
 
   Le jour où des algorithmes pourront vraiment aider les gens à trouver où ils sont chez eux, des milliards de personnes commenceront à déménager, certaines seulement de l’autre côté du fleuve, d’autres à l’autre bout du monde. J’ai créé une première version d’un tel algorithme sur placealgo.com, mais beaucoup plus de recherche sera nécessaire dans les années à venir.
 
-  Dans le Livre 4 des Grooters, Leandra montre le résultat à Léo : des villes et des villages du monde entier où les gens sont pleins d’énergie, en meilleure santé et plus vivants, parce qu’ils vivent enfin là où ils ont leur place.
+  Dans le Livre 4 des Grooters, Léandra montre le résultat à Léo : des villes et des villages du monde entier où les gens sont pleins d’énergie, en meilleure santé et plus vivants, parce qu’ils vivent enfin là où ils ont leur place.
 sources:
 - title: 'OCSTAT : la population du canton de Genève en 2024'
   url: >-
@@ -110,6 +110,5 @@ sources:
   url: https://www.placealgo.com
 notes: >-
   Citation traduite par Claude depuis le Livre 2, Partie 30 (pas encore de version française), où Modella
-  apprend pourquoi la plaine de Nullarbor a été rebaptisée. L’exemple du fédéralisme suisse doit être
-  sourcé avant publication.
+  apprend pourquoi la plaine de Nullarbor a été rebaptisée.
 ---

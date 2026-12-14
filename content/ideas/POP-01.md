@@ -57,12 +57,12 @@ precedents:
     is the seat of the World Health Organization, whose Global Network for Age-friendly Cities and Communities
     helps member cities adapt their streets, housing and services to older people. Like most such programmes,
     it covers one stage of life only.
-  source_needed: true
+  source_needed: false
 - place: New York (United States)
   text: >-
     is the seat of UNICEF, whose Child Friendly Cities Initiative helps cities around the world put children’s
     rights and needs into their policies and planning. Here too, only one stage of life is covered.
-  source_needed: true
+  source_needed: false
 patterns:
 - number: '26'
   name: Life Cycle
@@ -74,8 +74,8 @@ patterns:
 path:
 - year: '2028'
   text: >-
-    Geneva’s universities and Placealgo start research on the ten Play Stages and on what each stage needs
-    from the city.
+    Geneva’s universities start research on the ten Play Stages and on what each stage needs from the
+    city.
 - year: '2032'
   text: >-
     The Plan directeur adds a “life stages” check: every new neighbourhood must show where babies, children,
@@ -126,11 +126,16 @@ sources:
 - title: >-
     Federal Statistical Office: decline in the birth rate in Switzerland, 10 November 2025
   url: https://www.bafu.admin.ch/en/newnsb/K_PoLd6Zo6Wdniq-PciBu
+- title: >-
+    WHO: the Global Network for Age-friendly Cities and Communities, looking back over the last decade
+    (2018)
+  url: https://www.who.int/publications/i/item/WHO-FWC-ALC-18.4
+- title: 'UNICEF: Child Friendly Cities Initiative'
+  url: https://www.childfriendlycities.org
 notes: >-
   Background: Grooters Book 3, Part 46 “Play” (draft; Sarika explains the ten Play Stages to Webbo); Erikson’s
   Identity and Life Cycle; A Pattern Language, Pattern 26. The quote is from the unpublished Book 3 draft;
   replace it with a Book 1 or Book 2 quote if you prefer to quote only published books. The Plan directeur
   point is from the Plan directeur cantonal 2030, first update, concept, p. 11. The WHO and UNICEF examples
-  are from general knowledge and need sources before publishing; each covers one life stage only, which
-  is the point of the page.
+  each cover one life stage only, which is the point of the page.
 ---
