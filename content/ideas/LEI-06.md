@@ -44,8 +44,10 @@ today_detail: >-
 today_source: Wikipedia, hospitality exchange services; Trustroots; Servas
 today_facts:
 - >-
-  Placealgo, an early version of an algorithm that helps people find the place where they belong, already
-  exists (see POP-05). A guest–host matcher could build on the same research.
+  Two early algorithms already exist: Placealgo, for people–place compatibility, helps people find the
+  place where they belong (see POP-05), and Compalgo, for people–people compatibility, tests how well
+  two people match. Compalgo focuses on romantic compatibility, but to a large extent the same factors
+  matter for other relationships: friends, neighbours, business partners, and hosts and guests.
 - >-
   Non-profit hosting networks such as BeWelcome and Warm Showers have made their anonymised data available
   to researchers studying trust and cooperation.
@@ -92,7 +94,7 @@ questions:
 view: |-
   Speaking a common language is not always enough to have a good stay with someone. Common interests and values are also needed. Thanks to the Internet, we can now get in touch with like-minded people from all over the world.
 
-  In the Grooters, Splendour University runs in-depth compatibility tests before it assigns roommates, and almost all of them get along very well. I believe the same can be done for hosts and guests, and I have started with an algorithm for places, Placealgo. Much more research is needed.
+  In the Grooters, Splendour University runs in-depth compatibility tests before it assigns roommates, and almost all of them get along very well. I believe the same can be done for hosts and guests. I have started with two algorithms: Placealgo, for people and places, and Compalgo, for people and people. Much more research is needed.
 
   Let us build new networks of positive relationships, instead of forcing ourselves to be friends with people with whom we have little in common.
 sensitive: false
@@ -115,6 +117,8 @@ sources:
   url: https://en.wikipedia.org/wiki/Servas_International
 - title: 'Placealgo: the science page'
   url: https://www.placealgo.com/science
+- title: 'Compalgo: compatibility algorithms'
+  url: https://www.compalgo.com
 notes: >-
   Background: personal research notes (Rethink Travel); Grooters Book 2, Part 25 “Splendour” (the compatibility
   tests for roommates). The Trustroots tribes and Warm Showers details come from the Wikipedia list of

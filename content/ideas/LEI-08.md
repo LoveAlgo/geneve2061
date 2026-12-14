@@ -23,9 +23,8 @@ vision: >-
   meet in the evening. Most of the games on the shelves are cooperative: players build a city, put out
   fires, cure diseases or launch a fireworks display together, and either everyone wins or everyone loses.
   Other games teach useful skills: languages, mental arithmetic, geography, or how to share and exchange
-  resources fairly. Video games help people learn to fly, build or design, rather than shoot. Grandparents
-  teach their grandchildren the Swiss game of Jass, where the jacks and the nines beat the kings and the
-  queens. Playing together has become one of the simplest ways to make friends in Geneva.
+  resources fairly. Video games help people learn to fly, build or design, rather than shoot. Playing
+  together has become one of the simplest ways to make friends in Geneva.
 quote_text: >-
   That’s the mental hurdle many of you in your dimension may struggle with: you win by collaborating,
   not competing. The game of life has been conceived in a way that either everyone wins, or everyone loses.
@@ -43,9 +42,6 @@ today_facts:
 - >-
   Big chessboards on the ground in the Parc des Bastions are one of Geneva’s best-known leisure spots,
   but chess is a game in which one player must lose.
-- >-
-  In 2013, both main German Game of the Year awards went to cooperative games: Hanabi, a card game in
-  which the players build a fireworks display together, and The Legends of Andor.
 precedents:
 - place: Germany
   text: >-
@@ -100,6 +96,6 @@ sources:
 - title: 'Spiel des Jahres: 2013 awards'
   url: https://www.spiel-des-jahres.de/en/erjahr/2013-en/page/3/
 notes: >-
-  Background: personal research notes (Rethink Competition, on video and board games; Rethink Card Games,
-  on Jass). The Bastions chessboards appear in Grooters Book 1, Part 16 “2061” (see LEI-01).
+  Background: personal research notes (Rethink Competition, on video and board games; Rethink Card Games).
+  The Bastions chessboards appear in Grooters Book 1, Part 16 “2061” (see LEI-01).
 ---

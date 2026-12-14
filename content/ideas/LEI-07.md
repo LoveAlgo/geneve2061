@@ -29,9 +29,11 @@ vision: >-
   invited to a friend’s home. In community restaurants, residents take turns helping in the kitchen. Because
   the work is calmer, the hosts are relaxed, and the warmth that guests feel is genuine.
 quote_text: >-
-  Yes, here we teach our students how to eat properly, but also how to move with grace and cater for guests.
-  Posture and smile are two important ingredients we teach here.
-quote_cite: Grooters Book 2, Part 28 “Purotu”
+  I think more restaurants all over the world should have such a menuless system. It forces people to
+  be more open-minded, to try out new foods. It saves them a lot of decision-making brainpower, so they
+  can relax more. And the cooks can cook the way they enjoy it, allow room for creativity, use seasonal
+  products, and don’t need to bother with special requests from spoilt customers.
+quote_cite: Grooters Book 2, Part 22 “Osteria”
 today_headline: >-
   Hotel staff cite high turnover, high stress, unpredictable hours and lots of overtime, and about 11%
   leave the sector every year
@@ -110,10 +112,10 @@ view: |-
 sensitive: false
 sources:
 - title: >-
-    Ecoplan for HotellerieSuisse: the race for skilled workers in the hotel industry, a realistic assessment
-    (about 2018, in French)
+    Ecoplan for HotellerieSuisse: the competition for skilled workers in accommodation, what is the situation?
+    (about 2018, in German)
   url: >-
-    https://hotelleriesuisse.ch/fr/association-et-siege-admin/portrait/engagement-pour-la-formation/analyse-de-qualifications/download-1EE43AB2-59A4-4F23-9809-464F9D8BDE69.secure
+    https://www.hotelleriesuisse.ch/de/download-28AFCA65-CDDC-4096-ACBB-B6C88C623A5A.secure
 - title: >-
     Blick: higher prices, fewer services, the staff shortage will cost Swiss hotel guests dear, 19 May
     2024 (in French)
@@ -137,6 +139,5 @@ sources:
 notes: >-
   Background: personal research notes (Rethink Restaurants). The Ecoplan analysis has no date; its most
   recent sources were consulted in April 2018. Please check the Pattern 80 summary against your copy of
-  A Pattern Language. The quote is about the etiquette classes at Purotu University; replace it if you
-  prefer a quote closer to working conditions.
+  A Pattern Language. The quote is Rocco explaining the osteria model to Modella.
 ---
