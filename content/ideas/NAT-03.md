@@ -66,6 +66,14 @@ precedents:
     buried streams wherever possible. Today, about 40 km of streams flow in the open in the city’s built-up
     area, and about half of them have been uncovered and restored since 1988.
   source_needed: false
+patterns:
+- number: '74'
+  name: Animals
+  text: >-
+    Alexander and his colleagues argue that animals are as much a part of nature as trees and grass, and
+    that contact with them matters to people, especially to children. They propose common land where animals
+    can graze and roam freely, linked in a continuous strip through the community: an animal corridor,
+    for farm animals as well as wild ones.
 path:
 - year: '2028'
   text: >-

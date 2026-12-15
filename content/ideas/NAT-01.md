@@ -67,6 +67,21 @@ precedents:
     was among the first cities to include the 3-30-300 rule in its urban forestry strategy, soon after
     the rule was published in 2021.
   source_needed: false
+patterns:
+- number: '51'
+  name: Green Streets
+  text: >-
+    Alexander and his colleagues argue that local streets which carry no through traffic do not need to
+    be covered in asphalt from edge to edge. They propose making them green: grass, with paving stones
+    set in only where cars and people need them, and trees along the sides, so that the street becomes
+    a pleasant green place where a car can still pass slowly.
+- number: '60'
+  name: Accessible Green
+  text: >-
+    Alexander and his colleagues argue that people need green open spaces close enough to use every day,
+    and that a park more than about three minutes’ walk away is hardly used. They propose an open public
+    green within three minutes’ walk of every home and workplace, about 230 metres, and large enough to
+    feel like a real green, at least about 45 metres across.
 path:
 - year: '2028'
   text: >-

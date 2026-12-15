@@ -46,8 +46,8 @@ today_detail: >-
 today_source: Canton of Geneva, Cohabiter avec la faune sauvage; Grand Council of Geneva
 today_facts:
 - >-
-  Geneva had about 4,000 breeding pairs of swifts at the end of the 20th century, and more than 1,000
-  nest boxes have been installed in the canton since 2000.
+  Geneva has 3,635 nest boxes for swifts, which makes it the most important canton in Switzerland for
+  the conservation of this bird. About 2,100 breeding pairs were counted between 2020 and 2024.
 - >-
   During the 2020 lockdown, an ornithologist at Geneva’s Natural History Museum explained that birds were
   easier to hear because the city was less noisy, not because there were more of them.
@@ -56,15 +56,16 @@ today_facts:
 precedents:
 - place: Bunbury (Australia)
   text: >-
-    has kangaroos grazing on the lawns of the Edith Cowan University South West campus, where students
-    share the grounds with them.
-  source_needed: true
+    has kangaroos grazing on the lawns of the Edith Cowan University South West campus, right next to
+    its teaching buildings, where students share the grounds with them.
+  source_needed: false
 - place: Sippy Downs (Australia)
   text: >-
     has a mob of eastern grey kangaroos living on the campus of the University of the Sunshine Coast,
     whose master plan treats the campus lawns as their grazing areas. The mob shrank from about 90 animals
-    in 2010 to about 10, mostly because kangaroos were hit by cars. The university and the council responded
-    with speed bumps, warning signs, an acoustic fence and a “Look after our mob” campaign.
+    in 2010 to about 10, mostly because kangaroos were hit by cars. The university responded with speed
+    bumps, road signs and an awareness campaign on campus, and the council installed an acoustic fence
+    along Sippy Downs Drive that warns kangaroos of oncoming cars.
   source_needed: false
 path:
 - year: '2028'
@@ -109,16 +110,15 @@ sources:
   url: https://www.ge.ch/cohabiter-faune-sauvage/canton-chasse
 - title: 'Canton of Geneva: the wild animals around us (in French)'
   url: https://www.ge.ch/cohabiter-faune-sauvage/nos-voisins-animaux-sauvages
-- title: 'Canton of Geneva: living with wildlife, the essentials (in French)'
-  url: https://www.ge.ch/taxonomy/term/4613/
 - title: 'Canton of Geneva: Safari dans ma ville (in French)'
   url: https://www.ge.ch/transmettre-observation-nature/safari-ma-ville
 - title: 'Faune Genève: the beaver in Geneva (2016, in French)'
   url: >-
     https://cdnfiles2.biolovision.net/www.faunegeneve.ch/pdffiles/news/Feuillet_d-info_castor_(Achille)_final_A4-2016.pdf
 - title: >-
-    Grand Council of Geneva: M 2198-A, Council of State’s answer on swifts (in French)
-  url: https://ge.ch/grandconseil/grandconseil/data/texte/M02198A.pdf
+    Centre ornithologique de réadaptation (COR): the common swift in Geneva, results 2020–2024 (in French)
+  url: >-
+    https://cdnfiles1.biolovision.net/www.faunegeneve.ch/userfiles/Rencontres/8Martinetnoir-FlorianBertolini.pdf
 - title: 'Grand Council of Geneva: P 2194-A, petition against shooting deer (in French)'
   url: https://ge.ch/grandconseil/data/texte/P02194A.pdf
 - title: 'Le Temps: humans are not here, the birds sing (2020, in French)'
@@ -129,17 +129,19 @@ sources:
 - title: 'Sunshine Coast Council: kangaroos on the Sunshine Coast'
   url: >-
     https://www.sunshinecoast.qld.gov.au/Environment/Education-Resources-and-Events/Environment-Resources-and-Publications/Native-Animals/Kangaroos-on-the-Sunshine-Coast
-- title: 'Sunshine Coast Council: USC and council join forces to protect roos (2018)'
+- title: >-
+    Sunshine Coast Council: new technology trial to help wildlife cross roads safely (August 2018)
   url: >-
-    https://www.sunshinecoast.qld.gov.au/news/usc-and-council-join-forces-to-protect-roos
+    https://sunshinecoast.qld.gov.au/news/new-technology-trial-to-help-wildlife-cross-roads-safely-280818
+- title: 'Wikimedia Commons: kangaroos at Building 3, ECU Bunbury campus (photo)'
+  url: https://commons.wikimedia.org/wiki/File:ECU_Bunbury_Building_3_kangaroos.jpg
 - title: 'University of the Sunshine Coast: campus master plan 2012, flora and fauna'
   url: >-
     https://edit.unisc.edu.au/about/strategy-quality-and-planning/sunshine-coast-campus-master-plan-2012/4-landscape/45-flora-and-fauna
 notes: >-
   Background: personal research notes (Rethink Animals; Rethink Noise; Rethink Town Planning). The Bunbury
-  precedent is the author’s own observation: no published source was found, so it is marked as needing
-  a source. The kangaroo figures for Sippy Downs (about 90 in 2010, then about 10) come from the Sunshine
-  Coast Council; a 2018 university news item gives “no more than 15”. The last source link uses an “edit.”
-  address: please test it before publishing. “Anthropause” is the term proposed by Rutz et al. (2020),
-  cited in Géo-Regards.
+  precedent is the author’s own observation, illustrated by a photo on Wikimedia Commons. The kangaroo
+  figures for Sippy Downs (about 90 in 2010, then about 10) come from the Sunshine Coast Council; a 2018
+  news item gives “no more than 15”. The last source link uses an “edit.” address: please test it before
+  publishing. “Anthropause” is the term proposed by Rutz et al. (2020), cited in Géo-Regards.
 ---

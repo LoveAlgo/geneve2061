@@ -49,11 +49,27 @@ today_facts:
   Grand Genève’s fourth-generation agglomeration project studies how light pollution affects the behaviour
   of animals.
 precedents:
+- place: Coldrerio (Switzerland)
+  text: >-
+    was the first Swiss commune to adopt a specific ordinance limiting light emissions, which encouraged
+    other communes to follow and helped Ticino adopt cantonal guidelines. In April 2008, Dark-Sky Switzerland
+    made the commune an honorary member.
+  source_needed: false
 - place: Fulda (Germany)
   text: >-
-    became Germany’s first International Dark Sky Community in 2019. The city rewrote its lighting rules
-    for all its buildings and streets, and some of its lights now give only 20% of their power by default,
-    just enough to find one’s way.
+    became Germany’s first International Dark Sky Community in February 2019, with provisional status.
+    Its lighting policy reduces overall light use, and the city is converting its 8,500 street lights
+    so that all municipal lighting meets the dark-sky rules by 2027.
+  source_needed: false
+- place: Lumino (Switzerland)
+  text: >-
+    switches off 200 of its 260 street lights every night from 00:15 to 05:15 since April 2021. The Ticino
+    commune received very few complaints.
+  source_needed: false
+- place: Sark (Channel Islands)
+  text: >-
+    became Europe’s first International Dark Sky Community in 2011. The island has no public street lights
+    at all, and the Milky Way can be seen clearly from it.
   source_needed: false
 path:
 - year: '2028'
@@ -77,8 +93,7 @@ questions:
   How can darker streets still feel safe, especially for women walking home alone at night?
 - Which lights are truly needed at night, and who decides?
 - >-
-  Should the city’s landmarks, such as the Jet d’Eau and the Cathedral, still be lit at night, and if
-  so, how?
+  Should the city’s landmarks, such as the Cathedral, still be lit at night, and if so, how?
 view: |-
   “La nuit est belle!” is one of my favourite Geneva initiatives. It is cheap, it is festive, and it shows in a single night what the city has lost: the stars. It also shows that a good idea from a few enthusiasts can spread across a whole region in a few years.
 
@@ -115,14 +130,23 @@ sources:
   url: >-
     https://www.bafu.admin.ch/dam/fr/sd-web/bRp4EYIqpkJU/tk-2024-genf-broschuerensammlung-biodiversitaet-landschaftsqualitaet-agglomerationen.pdf
 - title: >-
-    DarkSky International: Fulda, Germany earns International Dark Sky Community status
+    DarkSky International: Fulda, Germany earns International Dark Sky Community status (7 February 2019)
   url: >-
     https://www.darksky.org/fulda-germany-earns-international-dark-sky-community-status-first-in-the-country/
-- title: 'Innovation in Politics: Fulda’s adaptable street lighting'
-  url: https://innovationinpolitics.eu/?p=33770
+- title: 'DarkSky International: Sark, Channel Islands'
+  url: https://darksky.org/places/sark/
+- title: >-
+    tio.ch: a Ticino commune pioneering the fight against light pollution (15 April 2008, in Italian)
+  url: >-
+    https://www.tio.ch/ticino/389761/un-comune-ticinese-pioniere-nella-lotta-all-inquinamento-luminoso
+- title: >-
+    laRegione: at night, Lumino switches off three quarters of its street lights (14 April 2021, in Italian)
+  url: https://www.laregione.ch/cantone/bellinzonese/1505326/servizi
 notes: >-
   Background: personal research notes (Rethink Noise; Rethink Nature). No quote: none of the published
   books describes the night sky in 2061. If a passage in Book 3 or 4 fits, it can be added. The date of
   the law on shop signs and offices is not given in the Le Temps article excerpt and should be checked,
-  as should whether the law is in force.
+  as should whether the law is in force. The year of Coldrerio’s ordinance is not given in the source;
+  it was in force by April 2008. Lumino’s switch-off has since been debated again: in 2021, 230 residents
+  signed a petition to keep it, and safety concerns were raised later.
 ---
