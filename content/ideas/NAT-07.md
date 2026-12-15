@@ -78,7 +78,7 @@ view: |-
 
   What fascinates me is that science and intuition are now moving towards each other. Artificial intelligence is starting to decode the language of whales, while people like Goldilocks have always known that animals have a great deal to say. I am very curious to learn what they think of us.
 
-  Once humans truly respect animals, I believe this communication will come naturally. In Grooters, Arrendee even has a department for it, and Verity thinks Wendy would fit there perfectly.
+  Once humans truly respect animals, I believe this communication will come naturally. In Grooters, Arrendee even has a department for it, and Verity thinks Goldilocks would fit there perfectly.
 sensitive: false
 sources:
 - title: 'MIT News: exploring the mysterious alphabet of sperm whales (7 May 2024)'

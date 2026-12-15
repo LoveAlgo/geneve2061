@@ -70,7 +70,7 @@ view: |-
 
   Ce qui me fascine, c’est que la science et l’intuition se rapprochent aujourd’hui. L’intelligence artificielle commence à décoder le langage des baleines, tandis que des personnes comme Goldilocks ont toujours su que les animaux ont beaucoup de choses à dire. Je suis très curieux d’apprendre ce qu’ils pensent de nous.
 
-  Quand les humains respecteront vraiment les animaux, je crois que cette communication viendra naturellement. Dans Grooters, Arrendee a même un département qui s’y consacre, et Verity pense que Wendy y aurait parfaitement sa place.
+  Quand les humains respecteront vraiment les animaux, je crois que cette communication viendra naturellement. Dans Grooters, Arrendee a même un département qui s’y consacre, et Verity pense que Goldilocks y aurait parfaitement sa place.
 sources:
 - title: >-
     MIT News : à la découverte du mystérieux alphabet des cachalots (7 mai 2024, en anglais)

@@ -1,6 +1,6 @@
 ---
 id: NAT-01
-title: Trois arbres devant chaque fenêtre
+title: Trois arbres visibles de chaque fenêtre
 status: ready
 summary: >-
   Aujourd’hui, le canton veut faire passer la canopée de son aire urbaine de 23 % à 30 % d’ici 2070. En
