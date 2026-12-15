@@ -54,7 +54,7 @@ precedents:
     supply.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: The Satigny wells deliver their first heat to the local network.
 - year: '2032'
   text: >-

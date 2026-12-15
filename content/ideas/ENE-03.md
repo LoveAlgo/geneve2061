@@ -18,13 +18,13 @@ needs:
 - Contribution
 - Independence
 vision: >-
-  In 2061, solar energy is everywhere in Geneva, but you have to look closely to notice it. On new buildings,
-  architects use solar tiles that look like ordinary tiles, and coloured solar glass that turns façades
-  into works of art. Apartment buildings, which used to be forgotten, produce their own electricity, and
-  residents use most of it on site. Panels are made in fair conditions, last for decades, and are repaired
-  or recycled at the end of their life. Roofs in the Old Town keep their historic look, while the large
-  flat roofs of schools, warehouses and car parks carry most of the panels. Solar energy is no longer
-  seen as a technical add-on, but as part of the craft of building.
+  In 2061, solar energy is everywhere in Geneva, but you have to look closely to notice it. On new and
+  old buildings alike, craftspeople lay solar tiles that look like slate or terracotta, and some window
+  panes quietly produce electricity too. Apartment buildings, which used to be forgotten, produce their
+  own electricity, and residents use most of it on site. Panels are made in fair conditions, last for
+  decades, and are repaired or recycled at the end of their life. Roofs in the Old Town keep their historic
+  look, while the large flat roofs of schools, warehouses and car parks carry most of the panels. Solar
+  energy is no longer seen as a technical add-on, but as part of the craft of building.
 quote_text: >-
   New knowledge and technology: everything from permaculture and sustainable development techniques, to
   water desalination and solar energy.
@@ -51,21 +51,33 @@ today_facts:
 - >-
   Rooftop solar panels in Switzerland produce only about 8% of their yearly electricity in December, January
   and February.
+- >-
+  Geneva’s solar guide of 2022 does not allow panels on the pitched roofs of the Old Town; elsewhere on
+  protected buildings, they must be built into the roof, flush, matte and in the colour of the existing
+  roof.
 precedents:
 - place: Basel (Switzerland)
   text: >-
     made solar panels compulsory on roofs: its cantonal parliament adopted an obligation to equip all
     roofs with solar panels, which Geneva members cited when asking their own canton to speed up.
   source_needed: false
-- place: Copenhagen (Denmark)
+- place: Neuchâtel (Switzerland)
   text: >-
-    is home to the Copenhagen International School, completed in 2017, whose façade is covered with 12,000
-    sea-green solar panels on 6,048 m². Each panel is slightly angled, which gives the building a shimmering
-    look, and the façade supplies about 300 MWh a year, more than half of the school’s electricity. The
-    coloured solar glass is based on a technology developed at EPFL in Lausanne.
+    has renovated the roofs of three protected historic buildings, including the Collège des Parcs and
+    the École des Beaux-Arts, with 33,300 solar tiles made by the Swiss company Freesuns. The tiles follow
+    the irregular curves of the historic roofs without damaging them; the roof of the École des Beaux-Arts
+    alone provides 130 kWp.
+  source_needed: false
+- place: United States
+  text: >-
+    is where Tesla launched its Solar Roof in 2016: glass tiles in four styles, including slate and Tuscan
+    terracotta, that look like an ordinary roof from the street. A louvred film makes the glass look opaque
+    at low angles while letting the sunlight from above reach the solar cells, and Tesla says the tiles
+    collect about 98% of what a conventional panel does. They cost more than ordinary panels, so they
+    remain a premium choice.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Geneva’s heritage service and solar installers publish a guide showing which kinds of solar tiles
     and façades suit which kinds of buildings.
@@ -92,7 +104,7 @@ questions:
 view: |-
   Solar panels are one of the cleaner energy solutions we have, but I am not a fan of how they look today. Most are not pretty, the extraction of their components is dubious, and so is their recycling after use. We should not cover a beautiful city with ugly technology.
 
-  The good news is that this is mostly a design problem, and design problems can be solved. The Copenhagen school shows that a solar façade can be a work of art, and solar tiles show that a roof can produce energy and still look like a roof.
+  The good news is that this is mostly a design problem, and design problems can be solved. Neuchâtel shows that solar tiles can even go on protected historic roofs, and Tesla’s glass tiles look like slate or terracotta from the street. A roof can produce energy and still look like a roof.
 
   Solar energy also has a limit that no design can fix: it is weak in winter, exactly when we need the most energy. That is why the sun must be combined with the lake, the Earth and storage.
 sensitive: false
@@ -116,14 +128,33 @@ sources:
 - title: 'Axpo: how Switzerland is securing its electricity supply (2026)'
   url: >-
     https://www.axpo.com/es/en/newsroom/magazine/renewable-energy/how-switzerland-is-securing-its-electricity-supply-.html
-- title: 'EPFL: the school with the largest solar façade in the world'
-  url: https://actu.epfl.ch/news/the-school-with-the-largest-solar-facade-in-the-wo
 - title: >-
-    Architizer: how to create truly solar-powered architecture (Copenhagen International School)
-  url: https://architizer.com/blog/inspiration/stories/cf-moller-solar-tiles/amp/
+    Canton of Geneva: guide to solar installations in Geneva, heritage extract, November 2022 (in French)
+  url: https://www.ge.ch/document/42240/telecharger
+- title: >-
+    Neozone: Freesuns, when solar tiles become compatible with historic buildings (in French)
+  url: >-
+    https://www.neozone.org/innovation/freesuns-quand-les-tuiles-solaires-deviennent-compatibles-avec-les-batiments-historiques
+- title: >-
+    Enerzine: 3 buildings, 33,300 tiles, the Collège des Parcs in Neuchâtel (in French)
+  url: >-
+    https://www.enerzine.com/3-batiments-33-300-tuiles-le-college-des-parcs-devoile-son-super-pouvoir/140393-2024-06
+- title: >-
+    Canton of Vaud: a subsidy for solar collectors suited to protected buildings (in French)
+  url: >-
+    https://www.vd.ch/actualites/actualite/news/0i-une-subvention-pour-favoriser-linstallation-de-capteurs-solaires-adaptes-aux-batiments-proteges
+- title: 'Fortune: how Tesla’s solar roof tiles work (2018)'
+  url: https://fortune.com/2018/05/08/how-tesla-solar-roof-tiles-work/
+- title: 'Electrek: a look at all of Tesla’s solar roof products (2016)'
+  url: https://electrek.co/2016/10/28/tesla-solar-roof-options-gallery/
+- title: >-
+    Scientific American: will Tesla’s tiles finally give solar shingles their day in the sun?
+  url: >-
+    https://www.scientificamerican.com/article/will-tesla-rsquo-s-tiles-finally-give-solar-shingles-their-day-in-the-sun/
 notes: >-
   Background: personal research notes (Rethink Energy). The 1,400 GWh and 60 GWh figures come from the
   canton’s solar page and motion M 2835; the motion’s report later mentions about 85 GWh a year being
   installed, so please check for a more recent figure before publishing. The year of the Basel obligation
-  is not given in the motion.
+  is not given in the motion. No working example of solar windows in a classic building was found with
+  a reliable source, so solar windows appear only in the 2061 vision.
 ---

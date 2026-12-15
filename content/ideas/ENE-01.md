@@ -20,7 +20,7 @@ needs:
 - Safety
 vision: >-
   In 2061, Lake Geneva is not only the city’s pride and playground; it is also its largest store of energy.
-  Deep below the surface, the water stays cold all year round. In summer, it cools offices, homes, hospitals
+  Deep below the surface, the water stays cold all year round. In summer, it cools offices, homes, schools
   and data centres without a single noisy air conditioner. In winter, heat pumps take the mild warmth
   of the same water and raise it to heat buildings. Most of the city centre, the airport and the international
   quarter are connected, and the network was laid at the same time as other pipes, so the streets were
@@ -43,10 +43,11 @@ today_detail: >-
 today_source: SIG (2023 and 2025); Le Temps
 today_facts:
 - >-
-  Genève Aéroport is connected to GeniLac and stops using fossil fuels to heat and cool its buildings
-  from 2026.
+  In 2022, work began on a thermal power station at Genève Aéroport, connected to GeniLac. The airport
+  aims to stop using fossil fuels for heating and cooling by 2026 and to cut its CO₂ emissions by 60%.
 - >-
-  A federal report on the project estimates that GeniLac will warm the lake by at most 0.16 °C.
+  The lake itself is warming: since 2012, the water at the bottom of Lake Geneva has warmed by 1 °C, and
+  the surface reached an average of 13.6 °C in 2022, 1.2 °C more than 30 years earlier.
 - >-
   The Plan directeur cantonal 2030 plans new thermal power stations that draw energy partly from the lake,
   the subsoil and industrial waste heat.
@@ -66,7 +67,7 @@ precedents:
     city’s drinking water supply.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Every new public building and every major renovation in the city centre is connected to GeniLac.
 - year: '2035'
@@ -110,12 +111,12 @@ sources:
 - title: 'SIG: GeniLac in the city centre, 7 May 2025 (in French)'
   url: >-
     https://rapport-annuel.sig-ge.ch/sites/default/files/2025-05/CP_Chantier_P.%20Fatio_12.05.2025_0.pdf
-- title: 'Genève Aéroport: connected to GeniLac, work begins'
-  url: https://newsroom.gva.ch/en/geneve-aeroport-connected-to-genilac-work-begins/
 - title: >-
-    Swiss Confederation, Exemplary in Energy and Climate: GeniLac, the largest network (in French)
+    Radio Lac: work begins on connecting Genève Aéroport to GeniLac, 29 November 2022 (in French)
+  url: https://www.radiolac.ch/?p=225754
+- title: 'Swissinfo: Lake Geneva has never been so warm (CIPEL report)'
   url: >-
-    https://www.vorbild-energie-klima.admin.ch/dam/vbe/en/dokumente/vbe-20200221-domotech.pdf.download.pdf/vbe-20200221-domotech.pdf
+    https://www.swissinfo.ch/eng/swiss-abroad/water-lake-geneva-in-switzerland-too-warm/72772989
 - title: >-
     Canton of Geneva: Plan directeur cantonal 2030, first update (2021), concept (in French)
   url: https://ge.ch/geodata/SIAMEN/PDCn_maj1/PDCn_01_Concept_CH.pdf

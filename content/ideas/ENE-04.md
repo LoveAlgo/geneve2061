@@ -67,7 +67,7 @@ precedents:
     nothing for electricity and heating as long as they stay within agreed limits.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Geneva supports a first self-sufficient apartment building or cooperative in the canton, with its
     results published every year.
@@ -122,11 +122,6 @@ sources:
     Swissinfo: world premiere in Switzerland, welcome to the house of the future (in German)
   url: >-
     https://www.swissinfo.ch/ger/wirtschaft/weltpremiere-in-der-schweiz_willkommen-im-haus-der-zukunft/43350722
-- title: >-
-    Solar Agency Switzerland: energy self-sufficient apartment building in Brütten, Swiss Solar Prize
-    2016 (in German)
-  url: >-
-    https://21.solaragentur.ch/files/solarpreis-gewinner/g-16-09-21_energieautarkes_mfh_bruetten_def.pdf
 - title: 'ABB: self-supplying housing in Männedorf wins the Watt d’Or (in German)'
   url: >-
     https://new.abb.com/news/de/detail/70433/klimaneutral-komfortabel-wohnen-ohne-nebenkosten-im-energieeautarken-haus-in-mannedorf
