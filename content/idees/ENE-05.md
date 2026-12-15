@@ -7,7 +7,7 @@ summary: >-
   et l’envoyer sur Terre. En 2061, des satellites qui voient le soleil presque en permanence aident à
   combler le manque d’énergie de l’hiver genevois, en l’envoyant vers de petits récepteurs dans la région.
 vision: >-
-  En 2061, une partie de l’énergie d’hiver de Genève vient de l’espace. Des satellites, bien au-dessus
+  En 2061, une partie de l’énergie d’hiver de Genève vient de l’espace. Des satellites en orbite haute, bien au-dessus
   des nuages, captent la lumière du soleil presque en permanence, jour et nuit, été comme hiver, et envoient
   l’énergie vers des récepteurs au sol. Les récepteurs sont petits et placés avec soin, souvent sur les
   toits de bâtiments agricoles ou de sites industriels, et ils ne gâchent jamais un paysage. Les faisceaux
