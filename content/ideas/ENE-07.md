@@ -62,7 +62,7 @@ precedents:
     and places give or take, but it shows that such a device can be built and worn every day.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     A Geneva study gives volunteers wearables and a simple diary to find out which places, activities
     and people give them energy and which drain it.

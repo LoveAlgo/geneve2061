@@ -59,7 +59,7 @@ precedents:
     the laboratory, the redevelopment continues, and a visitor centre was due to open in 2026.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     A Geneva research group gathers Tesla’s patents and notes on wireless energy and lists the claims
     that can be tested.

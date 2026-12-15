@@ -59,7 +59,7 @@ precedents:
     they know that people accept a wider range of temperatures when they can adapt.
   source_needed: false
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     A citizen study puts temperature loggers and simple comfort diaries in homes whose residents say they
     “always feel warm” or “always feel cold”.
