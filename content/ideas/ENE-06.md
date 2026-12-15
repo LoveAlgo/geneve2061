@@ -55,8 +55,8 @@ precedents:
 - place: Shoreham (United States)
   text: >-
     is where a non-profit group bought Tesla’s former laboratory in 2013, after a crowdfunding campaign,
-    to create a science centre in his memory. Despite a fire in November 2023 that damaged the roof of
-    the laboratory, the redevelopment continues, and a visitor centre was due to open in 2026.
+    to create a science centre in his memory. The redevelopment continues, and a visitor centre was due
+    to open in summer 2026.
   source_needed: false
 path:
 - year: '2028'
@@ -107,8 +107,6 @@ sources:
     https://www.governor.ny.gov/news/governor-hochul-announces-groundbreaking-tesla-science-centers-20-million-redevelopment
 - title: 'Tesla Science Center at Wardenclyffe: the visitor center breaks ground'
   url: https://teslasciencecenter.org/announcements/visitor-center-breaks-ground/
-- title: 'Riverhead News-Review: Wardenclyffe after the November 2023 fire (July 2026)'
-  url: https://riverheadnewsreview.timesreview.com/2026/07/135352/
 - title: 'Wikipedia: Tesla Science Center at Wardenclyffe'
   url: https://en.wikipedia.org/wiki/Tesla_Science_Center_at_Wardenclyffe
 notes: >-

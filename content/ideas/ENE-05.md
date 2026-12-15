@@ -38,13 +38,20 @@ today_detail: >-
   and sent a very small amount to a ground station. Early designs imagined huge arrays far from Earth
   sending microwaves to large receivers on the ground. Newer projects, like the start-up Aetherflux, plan
   many small satellites close to Earth that send power with infrared lasers to small ground stations;
-  its first test in orbit, aiming at about one kilowatt, was planned for 2026. On the ground, a laser
-  sent 800 watts over 8.6 km for 30 seconds in a test by the US defence research agency DARPA in 2025.
+  its first test in orbit, aiming at about one kilowatt, was planned for 2026. In May 2026, Aetherflux
+  renamed itself Cowboy Space Corporation and raised $275 million, in a round led by Index Ventures; space
+  solar power remains part of its plans, but most of the business now goes into rockets and computing
+  in orbit. On the ground, a laser sent 800 watts over 8.6 km for 30 seconds in a test by the US defence
+  research agency DARPA in 2025.
 today_source: Caltech; IEEE Spectrum; SpaceNews; Aviation Week
 today_facts:
 - >-
   Satellites above the atmosphere are not affected by night, clouds or winter in the way that panels on
   the ground are, which is the main argument for space-based solar power.
+- >-
+  The first big customer of solar power in space may be computers rather than homes: Cowboy Space Corporation
+  now presents itself as building a space-based power grid for orbital data centres, powered by solar
+  wings.
 - >-
   In November 2025, the start-up Overview Energy beamed power from a moving aircraft to a receiver on
   the ground, using components it plans to send into space.
@@ -112,9 +119,15 @@ sources:
 - title: 'Aviation Week: Aetherflux eyes 2026 laser power-beaming demo'
   url: >-
     https://aviationweek.com/space/satellites/aetherflux-raises-50m-eyes-2026-laser-power-beaming-demo
+- title: 'Payload: Aetherflux rebrands, pivots business and raises $275M (11 May 2026)'
+  url: https://payloadspace.com/aetherflux-rebrands-pivots-business-and-raises-275m/
+- title: Cowboy Space Corporation (formerly Aetherflux)
+  url: https://www.cowboyspace.com/
 notes: >-
   Background: personal research notes (Rethink the Space Industry). Henrik’s idea of energy sent from
-  satellites. Please check whether Aetherflux’s 2026 test in orbit took place, and its result, before
-  publishing. The launch month of Caltech’s demonstrator (January 2023) is from general knowledge. The
-  role of Geneva in setting international rules is the author’s proposal.
+  satellites. In May 2026, Payload reported that the company still planned to launch its first power-beaming
+  satellite in 2026, without a confirmed date; Cowboy Space’s own website no longer mentions beaming power
+  to Earth. Index Ventures, which led the round, was founded in Geneva (general knowledge). Please check
+  the status of the test in orbit before publishing. The launch month of Caltech’s demonstrator (January
+  2023) is from general knowledge. The role of Geneva in setting international rules is the author’s proposal.
 ---

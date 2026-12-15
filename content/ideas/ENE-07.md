@@ -104,6 +104,8 @@ sources:
     https://www.srf.ch/news/schweiz/gesundheitsbefragung-des-bfs-arbeitnehmende-in-der-schweiz-immer-mehr-gestresst
 - title: 'University of Bern: Job Stress Index (2025)'
   url: https://www.uniaktuell.unibe.ch/2025/job_stress_index/index_eng.html
+- title: 'Garmin: Body Battery'
+  url: https://www.garmin.com/en-US/garmin-technology/health-science/body-battery/
 - title: 'Garmin: Body Battery (owner’s manual)'
   url: >-
     https://www8.garmin.com/manuals-apac/webhelp/fenix7series/EN-SG/GUID-B81E5BBF-788F-408C-8740-F3D8AC984CDA-4288.html
