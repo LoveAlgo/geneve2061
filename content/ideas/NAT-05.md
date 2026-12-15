@@ -141,9 +141,6 @@ sources:
     https://www.swissinfo.ch/fre/la-suisse-insolite/f%C3%A9lins-criminels-comment-r%C3%A9soudre-le-probl%C3%A8me-de-la-surpopulation-de-chats-en-suisse/87497295
 - title: 'National Geographic: Switzerland’s cat ladders'
   url: https://www.nationalgeographic.com/animals/article/switzerland-cat-ladders
-- title: 'Christoph Merian Verlag: Brigitte Schuster, Arcatecture – Swiss Cat Ladders'
-  url: >-
-    https://merianverlag.ch/en/produkt/architektur/architektur-fuer-die-katz/be12a9bb-4783-440c-830f-b7f6e49473d7.html
 - title: 'The Echo: “No dogs or cats allowed” by-law supported by NCAT (February 2026)'
   url: >-
     https://www.echo.net.au/2026/02/no-dogs-or-cats-allowed-by-law-supported-by-ncat/

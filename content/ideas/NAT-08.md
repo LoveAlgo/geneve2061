@@ -82,7 +82,7 @@ questions:
   Can the calming effect of a place be measured reliably, for example with heart-rate variability, and
   used to design buildings?
 view: |-
-  I would like everyone to think of nature not as something separate from their lives, but as something we are all part of. This is the worldview of many Indigenous peoples, and Goldilocks carries it in the Grooters.
+  I would like everyone to think of nature not as something separate from their lives, but as something we are all part of. This is the worldview of many Indigenous peoples, and Goldilocks carries it in the Grooters book series.
 
   A simple test helps me: something is natural when we can look at it without feeling stress, whether it is a tree, an animal, a person or a building. If we build with the proportions of nature, then everything around us becomes nature, even in the city.
 

@@ -47,8 +47,9 @@ today_facts:
   According to Identitas, the number of cats registered in Switzerland rose by almost 150% between 2016
   and 2024.
 - >-
-  In the canton of Vaud, 15% of young people said in 2022 that they often or very often feel lonely, compared
-  with 5% in 2012.
+  Loneliness is especially high in Geneva: in 2022, 51.7% of the canton’s residents aged 15 and over felt
+  lonely sometimes to very often, against 42.3% in Switzerland. Among 15- to 34-year-olds, the figure
+  is 67.6%.
 precedents:
 - place: United Kingdom
   text: >-
@@ -100,9 +101,11 @@ sources:
     https://www.helvetia.com/ch/web/fr/notre-profil/actualites/communiques-presse/2025/20250806.html
 - title: 'Swissquote: the splendid pet market (in French)'
   url: https://www.swissquote.com/fr-ch/splendid-pet-market
-- title: 'Statistique Vaud: Numerus no. 6, health (July 2024, in French)'
+- title: >-
+    Swiss Health Observatory (Obsan): La santé dans le canton de Genève, based on the Swiss Health Survey
+    2022 (2025, in French)
   url: >-
-    https://www.vd.ch/fileadmin/user_upload/organisation/dfin/statvd/Publications/Numerus/Numerus-06-2024_Sante.pdf
+    https://www.obsan.admin.ch/sites/default/files/2025-06/obsan_03_2025_rapport_ge.pdf
 notes: >-
   Background: personal research notes (Rethink Animals; Rethink Human Needs; Rethink Love). The PLOS ONE
   paper itself has not been read: please add its title and link once found. The UK precedent is from the
