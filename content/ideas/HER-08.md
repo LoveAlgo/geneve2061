@@ -94,6 +94,8 @@ view: |-
   Giving street names to celebrities also forgets the non-celebrities who made their fame possible: the baker who baked bread for Einstein or Winston Churchill, for example. The Old Town got it right with names like the Pélisserie, the furriers’ street, or the rue des Chaudronniers, the coppersmiths’ street.
 
   Words in public space also shape a place. Someone once told me about a street in a suburb of Perth called Battle Street, which had so much crime and so many social problems that the authorities changed its name; the situation then improved. In Grooters, even Geneva’s most famous inscription has been changed to say something new.
+
+  My favourite street name in Geneva, which also exists in many French-speaking cities, is “rue de l’Avenir” in Eaux-Vives, and there is even a “chemin de l’Avenir” in Petit-Lancy! What avenir (future) can Genevans look forward to?
 sensitive: false
 sources:
 - title: 'City of Geneva: the 100Elles* project takes over Geneva’s streets (in French)'
@@ -109,8 +111,6 @@ sources:
   url: https://ge.ch/grandconseil/data/texte/P02124C.pdf
 - title: 'Grand Council of Geneva: debate of 25 February 2022 on petition 2124 (in French)'
   url: https://ge.ch/grandconseil/m/memorial/seances/020408/46/27
-- title: 'Canton of Geneva: rules for naming streets (in French)'
-  url: https://www.ge.ch/document/21274/telecharger
 - title: 'Canton of Geneva: the history of street names (in French)'
   url: https://www.ge.ch/noms-rues/histoire-noms-rues
 - title: 'Vivre à Carouge: how a street gets its name (2012, in French)'

@@ -38,14 +38,11 @@ today_detail: >-
   After the fire of April 2019, Notre-Dame reopened on 7 December 2024. Its roof and spire were rebuilt
   with oak beams hewn by hand, using the techniques of the original builders. The restoration showed that
   the old skills still exist, but they are rare: French career guidance describes a shortage of qualified
-  stonemasons, most of whose work is restoration. In Switzerland, young people can train as stonemasons
-  with a federal certificate, and the Ballenberg course centre teaches traditional building crafts, but
-  Geneva has no school dedicated to heritage crafts.
+  stonemasons, and notes that restoring historic monuments also creates jobs. In Switzerland, young people
+  can train as stonemasons with a federal certificate, and the Ballenberg course centre teaches traditional
+  building crafts, but Geneva has no school dedicated to heritage crafts.
 today_source: ArchDaily (2024); Onisep; Ballenberg
 today_facts:
-- >-
-  About 80% of a stonemason’s work in France is the restoration of heritage buildings, according to Centre
-  Inffo.
 - >-
   The Ballenberg course centre, next to the Swiss open-air museum, offers more than 300 craft courses
   a year, from blacksmithing to roof tiling.
@@ -105,9 +102,6 @@ sources:
 - title: 'Onisep: stonemason (in French)'
   url: >-
     https://www.onisep.fr/ressources/Univers-Metier/Metiers/tailleur-tailleuse-de-pierre
-- title: 'Centre Inffo: stonemason, a trade in full evolution (2022, in French)'
-  url: >-
-    https://www.centre-inffo.fr/site-centre-inffo/actualites-centre-inffo/le-quotidien-de-la-formation-actualite-formation-professionnelle-apprentissage/articles-2022/tailleur-de-pierre-un-metier-en-pleine-evolution-worldskills-2022
 - title: 'Orientation.ch: stonemason with a federal certificate (in French)'
   url: https://www.orientation.ch/dyn/show/1900?id=256&lang=fr
 - title: 'Ballenberg: crafts'

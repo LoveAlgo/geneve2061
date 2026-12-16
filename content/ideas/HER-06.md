@@ -116,8 +116,6 @@ sources:
     https://www.lagazettefrance.fr/article/chateaux-manoirs-ou-gentilhommieres-les-ventes-decollent
 - title: 'Galivel: study on the château market (2025, in French)'
   url: https://www.galivel.com/media/files/etude_pc_2025_1609.pdf
-- title: 'Global Ecovillage Network: Schloss Tempelhof (2015)'
-  url: https://ecovillage.org/schloss-tempelhof/
 - title: 'Schloss Tempelhof cooperative: common good report (in German)'
   url: >-
     https://www.schloss-tempelhof.de/wp-content/uploads/2023/11/GWOe-Bericht-TH-180125.pdf
