@@ -84,7 +84,8 @@ questions:
   Tastes change over time, as the Eiffel Tower shows. How can a heritage list follow public affection
   without destroying something that later generations would have loved?
 - >-
-  Whose opinion should count most: residents, the people who live in the building, or visitors?
+  How can the architectural profession regain its credibility when what it says goes straight against
+  common sense, popular opinion and biometric tests?
 - >-
   Can biometric measurements of beauty become reliable enough to support legal decisions?
 view: |-

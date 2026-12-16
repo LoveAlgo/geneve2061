@@ -1,6 +1,6 @@
 ---
 id: PAT-03
-title: Construit pour durer cent ans
+title: Construit pour durer des siècles
 status: draft
 summary: >-
   Aujourd’hui, un permis de construire tient compte de ce que coûte un bâtiment à construire, pas de ce

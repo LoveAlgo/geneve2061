@@ -40,8 +40,8 @@ today_detail: >-
   in September. It probably goes back to a first known day of fasting in October 1567; plum tarts were
   prepared the day before so that they could be the only meal of the day. When a federal day of fasting
   was introduced for all of Switzerland in 1832, Geneva kept its own. Geneva also celebrates the Restoration
-  of the Republic on 31 December, and its living traditions include the Escalade, the Promotions at the
-  end of the school year and, since 2023, winter swimming, lateen sails and the regattas on the lake.
+  of the Republic on 31 December, and its living traditions include the Escalade, the Caves ouvertes,
+  winter swimming and the regattas on the lake.
 today_source: City of Geneva; Historical Dictionary of Switzerland; Canton of Geneva (2023)
 today_facts:
 - The federal list of living traditions in Switzerland had 228 entries in 2023.

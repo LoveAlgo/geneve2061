@@ -33,20 +33,20 @@ quote_text: >-
   here in Geneva.”
 quote_cite: Grooters Book 1, Part 16 “2061”
 today_headline: >-
-  The Compagnie 1602 has more than 2,200 members, and its Escalade procession is the largest historical
-  parade in Europe
+  The Compagnie 1602 has more than 2,200 members, the largest historical society in Switzerland, and about
+  800 of them walk in its procession
 today_detail: >-
   The Escalade commemorates the night of 11 to 12 December 1602, when the Duke of Savoy’s troops tried
-  to take Geneva by climbing its walls, and were driven back. Since 1926, the Compagnie 1602, the largest
-  historical society in Switzerland, has recreated scenes of daily life from that time on the weekend
-  closest to the date. Its procession brings together more than 800 people in period costume, and the
-  Escalade run, held since 1978, is also very popular. The Escalade is on the federal list of living traditions
-  in Switzerland, but it is not on UNESCO’s list.
-today_source: City of Geneva; Swissinfo; Historical Dictionary of Switzerland
+  to take Geneva by climbing its walls, and were driven back. Since 1926, the Compagnie 1602 has recreated
+  scenes of daily life from that time on the weekend closest to the date. Its procession brings together
+  about 800 volunteers in period costume, on foot or on horseback; the Compagnie describes it as the largest
+  historical procession in Europe. The Escalade run, held since 1978, is also very popular. The Escalade
+  is on the federal list of living traditions in Switzerland, but it is not on UNESCO’s list.
+today_source: City of Geneva; Compagnie de 1602; Historical Dictionary of Switzerland
 today_facts:
 - >-
-  Geneva’s artisan chocolate makers give 50 centimes to the Compagnie 1602 for every chocolate cauldron
-  they sell.
+  Geneva’s chocolate makers give part of the proceeds from their chocolate cauldrons to the Compagnie
+  1602.
 - >-
   Vevey’s Fête des Vignerons became the first Swiss tradition on UNESCO’s list of the intangible heritage
   of humanity in 2016. The Escalade could follow the same path.
@@ -91,9 +91,10 @@ sources:
 - title: 'City of Geneva: the Fête de l’Escalade (in French)'
   url: >-
     https://www.geneve.ch/faire-geneve/decouvrir-geneve-quartiers/traditions-genevoises/fete-escalade
-- title: 'City of Geneva: the history of the Escalade'
-  url: >-
-    https://www.geneve.ch/en/what-geneva/discover-geneva-districts/histoire-geneve/history-escalade
+- title: 'Compagnie de 1602: press kit, Escalade 2025 (in French)'
+  url: https://www.1602.ch/dossier_presse_1602-2025
+- title: 'Compagnie de 1602: press kit, Escalade 2023 (in French)'
+  url: https://www.1602.ch/wp-content/uploads/2023/12/Dossier_Presse_1602-2023.pdf
 - title: 'Swissinfo: Geneva celebrates decisive Escalade battle'
   url: >-
     https://www.swissinfo.ch/eng/history/geneva-celebrates-decisive-escalade-battle/88596189

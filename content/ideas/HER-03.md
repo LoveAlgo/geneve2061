@@ -1,13 +1,13 @@
 ---
 id: HER-03
-title: Built to last a hundred years
+title: Built to last for centuries
 theme: HER
 readiness: will
 status: ready
 summary: >-
   Today, a building permit looks at what a building costs to build, not at what it will cost to keep for
-  a century. In 2061, every permit in Geneva compares the cost of a building over 100 years, and buildings
-  designed to deserve heritage listing turn out to be the cheapest.
+  a century. In 2061, every permit in Geneva compares what a building will cost over at least a century,
+  and buildings designed to deserve heritage listing turn out to be the cheapest.
 also_relevant:
 - BEA
 - CON
@@ -22,9 +22,9 @@ vision: >-
   In 2061, nobody in Geneva asks only what a building costs to build. Every permit application includes
   a 100-year plan: construction, maintenance, energy, repairs and, one day, the cost of taking the building
   apart. Designs that use natural stone, solid wood and lime, that age gracefully and can be repaired
-  by hand, win easily on that comparison. Buildings are expected to stand for two centuries, as the Old
-  Town’s houses have, and their owners are proud to pass them on. The beauty standard described on BEA-09
-  and the 100-year cost rule reinforce each other: buildings people love are the ones they look after.
+  by hand, win easily on that comparison. Buildings are expected to stand for centuries, as the Old Town’s
+  houses have, and their owners are proud to pass them on. The beauty standard described on BEA-09 and
+  the 100-year cost rule reinforce each other: buildings people love are the ones they look after.
 quote_text: >-
   Then came the Middle Ages, with the construction of castles, churches, and cathedrals. This time, the
   bad forces lost a battle as the architects of that time managed to build such beautiful and powerful
@@ -39,16 +39,19 @@ today_detail: >-
   years stones were falling from its façade, in 1996 the culture minister had 5,000 m² of nylon nets installed
   to protect passers-by, and its 28,000 m² of stone cladding had to be replaced from 2007 to 2009. In
   2025, the French culture minister said that it needed €400 million of work because the stage could collapse.
-  The Centre Pompidou, opened in 1977, closed in 2025 until 2030; its technical renovation, including
-  asbestos removal and structural work, is budgeted at about €262 million. The comparison is not perfect,
-  since stage machinery wears out in every opera house and the Garnier also needs work on its stage, but
-  the façades tell a clear story.
+  The Centre Pompidou, opened in 1977, already closed for 27 months for a first renovation from 1997 to
+  2000; it closed again in 2025 until 2030, and its technical renovation, including asbestos removal and
+  structural work, is budgeted at about €262 million. The comparison is not perfect, since stage machinery
+  wears out in every opera house and the Garnier also needs work on its stage, but the façades tell a
+  clear story.
 today_source: >-
-  Opéra national de Paris (2023); French National Assembly (1996); Batiweb (2019 and 2025); Domus (2024)
+  Opéra national de Paris (2023); French National Assembly (1996); Batiweb (2019 and 2025); Centre Pompidou;
+  Domus (2024)
 today_facts:
 - >-
-  Heritage is not free either. The Eiffel Tower, an iron structure, must be repainted again and again:
-  its repainting was budgeted at €50 million in 2018 and finally cost about €142 million.
+  Heritage is not free either. The Eiffel Tower, an iron structure, is repainted about every seven years:
+  its 20th repainting, which started in 2019, was first estimated at €50 million, and more than €80 million
+  has now been invested in it.
 - >-
   Geneva’s Musée d’art et d’histoire, opened in 1910, has been maintained but never fully renovated. Its
   restoration and extension are now estimated at 200 to 250 million francs, with work planned from 2028.
@@ -75,8 +78,7 @@ path:
     to last.
 - year: '2061'
   text: >-
-    New buildings in Geneva are designed to stand for two centuries, and quality has become the cheapest
-    option.
+    New buildings in Geneva are designed to stand for centuries, and quality has become the cheapest option.
 levers:
 - Law
 - Research
@@ -120,8 +122,17 @@ sources:
     https://domusweb.it/en/news/2024/03/07/the-centre-pompidou-closes-for-renovation.html
 - title: 'Centre Pompidou: temporary closure for works'
   url: https://www.centrepompidou.fr/en/temporary-closure-for-works
-- title: 'Asia Business Daily: the Eiffel Tower’s financial difficulties (2025)'
-  url: https://cm.asiae.co.kr/en/article/2025101616465431714
+- title: >-
+    Centre Pompidou: activity report 1997, on the renovation and the reopening planned for 1 January 2000
+    (in French)
+  url: >-
+    https://prod.centrepompidou.fr/fileadmin/user_upload/Bilans_d_activite/bilan-activite-1997.pdf
+- title: >-
+    L’Actualité chimique: how does the Eiffel Tower resist the passing of time? (2022, in French)
+  url: https://new.societechimiquedefrance.fr/wp-content/uploads/2022/03/Valeur-HD.pdf
+- title: 'Batiweb: Eiffel Tower, an exceptional renovation nearly finished (in French)'
+  url: >-
+    https://www.batiweb.com/actualites/patrimoine/tour-eiffel-un-chantier-de-renovation-hors-norme-bientot-acheve-46467
 - title: >-
     Le Temps: credit for studies for the Musée d’art et d’histoire accepted (in French)
   url: >-
@@ -137,7 +148,7 @@ sources:
 notes: >-
   Background: personal research notes (Rethink Construction; Rethink Architecture/Design). BEA-09 covers
   the beauty standard in building law; this page deliberately focuses on cost over time, so the two pages
-  complement each other. The Centre Pompidou’s first major renovation took place from 1997 to 2000; that
-  date is from general knowledge and needs a source if you want to give it. The Eiffel Tower figures come
-  from a Korean news site quoting a French audit report; a French source would be better.
+  complement each other. The current Pompidou renovation is often described as the first since 1977, because
+  it is the first that tackles the structure, asbestos and the façades; the 1997–2000 works mainly reorganised
+  the interior and the spaces around the building.
 ---
