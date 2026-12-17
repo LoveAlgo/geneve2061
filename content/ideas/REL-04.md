@@ -131,13 +131,17 @@ sources:
 - title: 'Youth Today: in host homes, volunteers provide safe homes for LGBTQ youth (2023)'
   url: >-
     https://youthtoday.org/2023/11/in-host-homes-volunteers-provide-safe-homes-for-lgbtq-youth-at-risk-of-homelessness/
-- title: 'Cohousing-L archive: the 1967 article “Children should have a hundred parents”'
-  url: https://lists.cohousing.org/archives/cohousing-l/msg04661.html
+- title: >-
+    Canadian Cohousing Network: the history of cohousing, from Denmark (Bodil Graae’s 1967 article)
+  url: https://cohousing.ca/about-cohousing/history-of-cohousing/
+- title: 'Compalgo: compatibility algorithms'
+  url: https://compalgo.com
 notes: >-
   Background: personal research notes (Rethink Family); Grooters Book 1, Part 2 (the six Grooters, aged
   ten and eleven, escaping their homes to the hut); Book 3 (draft) on parents abusing their power over
   children. This page merges the earlier ideas “Children who can choose a better-fitting home” and “Family
   by choice, at any age”. The age of about twelve follows the Swiss Federal Supreme Court’s threshold
   for capacity of discernment (eleven to thirteen) rather than a fixed age of ten. The Graae article is
-  often cited by its Danish title, “Børn skal have hundrede forældre”.
+  often cited by its Danish title, “Børn skal have hundrede forældre”. Compalgo is the author’s compatibility
+  tool for people (compalgo.com).
 ---

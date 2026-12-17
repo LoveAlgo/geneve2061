@@ -24,9 +24,10 @@ vision: >-
   In 2061, violence at home has become very rare in Geneva. Couples and families no longer live isolated:
   they are part of communities where everyone knows everyone, so tensions are noticed early and someone
   is always there to step in, listen or offer a room for the night. People’s universal human needs are
-  met, from a home and meaningful work to affection and intimacy, so far less frustration builds up. People
-  learn at school to handle anger and jealousy without hurting anyone. And when partners turn out to be
-  deeply incompatible, they are helped to part early and peacefully, long before conflicts turn into violence.
+  met, from a home and meaningful work to affection and intimacy, so far less frustration builds up. From
+  school onwards, people learn to handle anger and jealousy without hurting anyone, as described on REL-09.
+  And when partners turn out to be deeply incompatible, they are helped to part early and peacefully,
+  long before conflicts turn into violence.
 quote_text: >-
   “Indeed,” said Richie, “in order for Geneva to look like it does in Verity’s dream, we need to get rid
   of all current corruption and other non-ethical and destructive behaviour, in regular businesses, as
@@ -46,7 +47,7 @@ precedents:
     A large study of Chicago neighbourhoods published in 1997 found that violence was much lower where
     neighbours trusted each other and were willing to step in, which the researchers called collective
     efficacy, even in poor neighbourhoods.
-  source_needed: true
+  source_needed: false
 patterns: []
 path:
 - year: '2028'
@@ -100,10 +101,15 @@ sources:
 - title: 'La Télé: better detection of domestic violence in Geneva in 2025 (in French)'
   url: >-
     https://latele.ch/articles/meilleure-detection-des-violences-domestiques-a-geneve
+- title: >-
+    Sampson, Raudenbush and Earls (1997): neighborhoods and violent crime, a multilevel study of collective
+    efficacy (PubMed)
+  url: https://pubmed.ncbi.nlm.nih.gov/9252316/
+- title: 'Compalgo: compatibility algorithms'
+  url: https://compalgo.com
 notes: >-
   Background: personal research notes (A Community of Independent Human Beings: domestic violence in isolated
   households; Rethink Human Needs); Book 3 (draft), where Modella says good community design makes domestic
-  violence extremely rare. The Chicago precedent (Sampson, Raudenbush and Earls, Science, 1997) is from
-  general knowledge and needs a source. As this page is marked sensitive, a domestic-violence contact
-  (police 117, or Geneva’s LAVI centre) might be more fitting than the general helpline.
+  violence extremely rare. As this page is marked sensitive, a domestic-violence contact (police 117,
+  or Geneva’s LAVI centre) might be more fitting than the general helpline.
 ---

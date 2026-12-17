@@ -68,7 +68,7 @@ patterns:
   text: >-
     Regular shared meals are one of the strongest ways of binding a group of people together.
 path:
-- year: '2027'
+- year: '2028'
   text: Geneva starts measuring loneliness every year, neighbourhood by neighbourhood.
 - year: '2030'
   text: >-

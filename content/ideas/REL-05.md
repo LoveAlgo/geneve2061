@@ -103,8 +103,8 @@ sources:
     Carnegie Mellon University: hugs help protect against stress and infection (December 2014)
   url: >-
     https://www.cmu.edu/news/stories/archives/2014/december/december17_hugsprotect.html
-- title: 'Wikipedia: Free Hugs Campaign'
-  url: https://en.wikipedia.org/wiki/Free_Hugs_Campaign
+- title: 'Mail & Guardian: free hugs bring “Juan Mann” global fame (2007)'
+  url: https://mg.co.za/?p=377685
 notes: >-
   Background: personal research notes (Rethink Communication: touch and oxytocin; Rethink Love: the five
   love languages; A Community of Independent Human Beings). Book 2, Part 25 (Splendour) also describes

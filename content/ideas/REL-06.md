@@ -42,7 +42,8 @@ precedents:
   text: >-
     In September 2024, the Tokyo metropolitan government launched TOKYO Enmusubi, an AI matchmaking app
     with identity checks and interviews, after a survey showed that about 70% of people who wanted to
-    marry were not actively looking. By 2026, 265 couples who met through it had married.
+    marry were not actively looking. By 30 June 2026, about 16,000 of some 36,000 applicants had been
+    accepted, 760 couples were in serious relationships and 265 had married.
   source_needed: false
 patterns: []
 path:
@@ -85,8 +86,14 @@ sources:
 - title: 'CTV News: AI helps hundreds of Japanese couples wed (2026)'
   url: >-
     https://www.ctvnews.ca/sci-tech/article/appy-marriages-ai-helps-hundreds-of-japanese-wed/
-- title: 'Japan Times: Tokyo to launch its own dating app (2024)'
-  url: https://japantimes.co.jp/news/2024/06/05/japan/society/tokyo-dating-app
+- title: >-
+    Tokyo Metropolitan Government: Governor attends the first Tokyo Marriage Support Meeting of 2025
+  url: https://www.english.metro.tokyo.lg.jp/w/000-101-008834
+- title: 'Global Dating Insights: Tokyo government dating app reaches 265 marriages (2026)'
+  url: >-
+    https://www.globaldatinginsights.com/featured/tokyo-government-dating-app-reaches-265-marriages-formed/
+- title: 'Compalgo: compatibility algorithms'
+  url: https://compalgo.com
 - title: 'Placealgo: the science page'
   url: https://www.placealgo.com/science
 - title: 'Pelham, Mirenberg and Jones (2002): Why Susie sells seashells by the seashore'
@@ -94,7 +101,6 @@ sources:
 notes: >-
   Background: personal research notes (Rethink Romantic Relationships: the three brains; Rethink Conflicts:
   chemistry incompatibility, names and birth order); Bridge Map (Placealgo user survey and a university
-  partner); Book 3 (draft), where the Grooters build Algo. Compalgo has no public page yet; please add
-  a link if it has one. The claim about dating-app business models is general knowledge and has no source
-  on the page.
+  partner); Book 3 (draft), where the Grooters build Algo. Compalgo is at compalgo.com. The claim about
+  dating-app business models is general knowledge and has no source on the page.
 ---

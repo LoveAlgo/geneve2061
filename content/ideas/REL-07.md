@@ -31,13 +31,21 @@ quote_text: >-
   at least three cards working together: Love, Relationships, and Life Goal.
 quote_cite: Grooters Book 1, Part 15 “Steamaru”
 today_headline: >-
-  About two marriages in five end in divorce in Switzerland, on average after more than fifteen years
+  About two marriages in five end in divorce in Switzerland, on average after about fifteen years
 today_detail: >-
   Switzerland’s short-term divorce rate indicator is about 40%, which means that about two marriages in
-  five would end in divorce if today’s rates continued. Couples in Geneva divorce on average after 15.5
-  years of marriage. Couples rarely state their expectations clearly beforehand, and the law offers no
-  simple way to end a marriage without a divorce procedure.
+  five would end in divorce if today’s rates continued. Divorcing couples in Switzerland had been married
+  for 15.1 years on average in 2017, and in Geneva for 14.2 years in 2018. Couples rarely state their
+  expectations clearly beforehand, and the law offers no simple way to end a marriage without a divorce
+  procedure.
 precedents:
+- place: Germany
+  text: >-
+    In 2007, Gabriele Pauli, then running for the leadership of Bavaria’s conservative CSU party, proposed
+    that marriages should lapse after seven years unless the spouses actively renewed them at the registry
+    office. She argued that with 38% of German marriages ending in divorce, couples should commit for
+    a fixed period. Her proposal caused a storm, and she lost the leadership vote.
+  source_needed: false
 - place: Mexico City
   text: >-
     In 2011, city legislators proposed renewable marriage contracts with a minimum term of two years,
@@ -84,8 +92,15 @@ sources:
   url: >-
     https://www.bfs.admin.ch/bfs/en/home/statistics/population/marriages-partnerships-divorces.html
 - title: >-
-    Federal Statistical Office: average duration of marriage at divorce, by canton, 2022 (in French)
-  url: https://www.atlas.bfs.admin.ch/core/projects/13/xshared/pdf/27184_132.pdf
+    Federal Statistical Office: average duration of marriage at divorce, by canton, 2017 (in French)
+  url: https://www.atlas.bfs.admin.ch/core/projects/13/xshared/pdf/22044_132.pdf
+- title: >-
+    Federal Statistical Office: average duration of marriage at divorce, by canton, 2018 (in French)
+  url: https://www.atlas.bfs.admin.ch/core/projects/13/xshared/pdf/23323_132.pdf
+- title: 'Salon: congratulations, your marriage has expired (2007)'
+  url: https://www.salon.com/2007/09/21/marriage_2
+- title: 'Wikipedia: Gabriele Pauli'
+  url: https://en.wikipedia.org/wiki/Gabriele_Pauli
 - title: 'Salon: why should marriage last forever? (2011)'
   url: https://www.salon.com/2011/09/30/why_marry_forever
 - title: 'Al Jazeera: Mexico City debates two-year marriage licence (2011)'
@@ -98,5 +113,6 @@ notes: >-
   Background: personal research notes (Rethink Conflicts: different directions and incompatible values,
   renewable vows every seven years; Rethink Courting; Rethink Communication; Rethink Love: the five love
   languages). That the Mexico City proposal was never adopted is general knowledge; the sources only report
-  the debate.
+  the debate. Recent Geneva-specific figures on the duration of marriage at divorce were not available
+  online; the 2018 map is the latest found.
 ---

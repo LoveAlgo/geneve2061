@@ -62,7 +62,7 @@ patterns:
   name: House for One Person
   text: Single people need homes designed for them, not scaled-down family flats.
 path:
-- year: '2027'
+- year: '2028'
   text: >-
     Geneva’s anti-discrimination rules explicitly protect people whatever their relationship style.
 - year: '2032'

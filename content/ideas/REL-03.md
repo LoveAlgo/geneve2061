@@ -52,10 +52,8 @@ precedents:
   source_needed: false
 patterns: []
 path:
-- year: '2027'
-  text: >-
-    Geneva responds to the federal consultation by asking for a PACS open to more than two adults, romantic
-    or not.
+- year: '2028'
+  text: Geneva asks for a PACS open to more than two adults, romantic or not.
 - year: '2030'
   text: >-
     The Swiss PACS comes into force; Geneva uses its cantonal room to extend it to groups of adults.
