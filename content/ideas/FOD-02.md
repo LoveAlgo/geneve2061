@@ -19,7 +19,7 @@ needs:
 - Harmony
 - Compassion
 vision: >-
-  In 2061, meat in Geneva is a festive food again, eaten a few times a week rather than at every meal.
+  In 2061, meat in Geneva is a special food again: on average, people eat it no more than once a week.
   It comes from animals that lived outdoors on farms of the region, in herds and flocks small enough for
   their farmers to know each one. When an animal’s time comes, it dies on its own farm, calmly and instantly,
   without a long journey to an abattoir. Every part of the animal is used: meat, bones, skin and fat.
@@ -75,8 +75,8 @@ path:
     Factory farming has ended in the Grand Genève, and land once used for animal feed grows food for people.
 - year: '2061'
   text: >-
-    Genevans eat about a third of the meat they ate in 2026, all from animals that lived and died well
-    in the region.
+    Genevans eat meat about once a week on average, around a sixth of what they ate in 2026, all from
+    animals that lived and died well in the region.
 levers:
 - Culture
 - Law
@@ -133,6 +133,7 @@ notes: >-
   Background: personal research notes (Rethink Your Diet; Rethink Check Out; Rethink Animals). The Book
   1 quote shows Goldilocks’s ability to feel what animals feel, which links to Sepp Holzer’s approach;
   please check that you are happy with this connection, since the book scene is not about food. The 2061
-  target of a third of today’s meat is a suggestion based on the federal recommendation. Sepp Holzer’s
-  views are given from your notes; no source is linked for them.
+  target of meat about once a week is the author’s own; one portion of about 120 g a week is around a
+  sixth of today’s 111 g a day. Sepp Holzer’s views are given from your notes; no source is linked for
+  them.
 ---

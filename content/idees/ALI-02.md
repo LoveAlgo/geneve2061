@@ -8,10 +8,10 @@ summary: >-
   moins de viande, issue d’animaux qui ont vécu dehors dans des fermes de la région et sont morts calmement
   là où ils ont vécu.
 vision: >-
-  En 2061, la viande est redevenue à Genève un plat de fête, que l’on mange quelques fois par semaine
-  plutôt qu’à chaque repas. Elle vient d’animaux qui ont vécu dehors dans des fermes de la région, en
-  troupeaux assez petits pour que leurs éleveurs connaissent chaque bête. Quand son heure est venue, l’animal
-  meurt dans sa propre ferme, calmement et instantanément, sans long voyage vers un abattoir. Chaque partie
+  En 2061, la viande est redevenue à Genève un aliment d’exception : en moyenne, on n’en mange pas plus
+  d’une fois par semaine. Elle vient d’animaux qui ont vécu dehors dans des fermes de la région, en troupeaux
+  assez petits pour que leurs éleveurs connaissent chaque bête. Quand son heure est venue, l’animal meurt
+  dans sa propre ferme, calmement et instantanément, sans long voyage vers un abattoir. Chaque partie
   de l’animal est utilisée : la viande, les os, la peau et la graisse. Comme il faut moins d’animaux,
   une grande partie des terres qui produisaient autrefois du fourrage nourrit désormais directement les
   gens, ce qui rend le bassin bien plus autonome, comme le décrit ALI-01. Végétariens et mangeurs de viande
@@ -71,8 +71,8 @@ path:
     directement les gens.
 - year: '2061'
   text: >-
-    Les Genevois mangent environ un tiers de la viande qu’ils mangeaient en 2026, issue uniquement d’animaux
-    qui ont bien vécu et sont bien morts dans la région.
+    Les Genevois mangent de la viande en moyenne une fois par semaine, soit environ un sixième de ce qu’ils
+    mangeaient en 2026, issue uniquement d’animaux qui ont bien vécu et sont bien morts dans la région.
 questions:
 - >-
   Comment les éleveurs qui vivent de la viande peuvent-ils bien gagner leur vie si les gens en mangent
@@ -129,8 +129,8 @@ sources:
 notes: >-
   Contexte : notes de recherche personnelles (Rethink Your Diet ; Rethink Check Out ; Rethink Animals).
   La citation du Livre 1 montre la capacité de Goldilocks à ressentir ce que ressentent les animaux, ce
-  qui rejoint l’approche de Sepp Holzer. L’objectif d’un tiers de la viande actuelle en 2061 est une suggestion
-  fondée sur la recommandation fédérale. Les idées de Sepp Holzer sont reprises des notes de recherche,
-  sans source en lien. Dans la version française, « Suisse » précède « Union européenne » selon l’ordre
-  alphabétique.
+  qui rejoint l’approche de Sepp Holzer. L’objectif d’une fois par semaine en 2061 est celui de l’auteur
+  ; une portion d’environ 120 g par semaine représente environ un sixième des 111 g par jour actuels.
+  Les idées de Sepp Holzer sont reprises des notes de recherche, sans source en lien. Dans la version
+  française, « Suisse » précède « Union européenne » selon l’ordre alphabétique.
 ---

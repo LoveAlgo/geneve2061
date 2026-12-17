@@ -8,8 +8,8 @@ summary: >-
   du Grand Genève, et les produits frais d’un rayon de 20 kilomètres.
 vision: >-
   En 2061, les Genevois mangent les produits de leur propre région. Les fermes du canton, du Pays de Gex,
-  du Genevois, du Chablais et du district de Nyon nourrissent tout le bassin, et la frontière ne compte
-  plus pour une salade ou une meule de fromage. Les légumes frais, les fruits, les œufs et le lait viennent
+  de la Haute-Savoie et du district de Nyon nourrissent tout le bassin, et la frontière ne compte plus
+  pour une salade ou une meule de fromage. Les légumes frais, les fruits, les œufs et le lait viennent
   d’un rayon de 20 kilomètres ; les céréales, la viande et le fromage d’un rayon d’environ 60. Le café,
   le cacao, les épices et quelques autres produits qui ne poussent pas ici sont toujours importés, mais
   on les traite comme des délices plutôt que comme des produits de base. Parce que les Genevois mangent

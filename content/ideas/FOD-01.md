@@ -20,14 +20,14 @@ needs:
 - Independence
 - Belonging
 vision: >-
-  In 2061, Genevans eat food from their own region. The farms of the canton, the Pays de Gex, the Genevois,
-  the Chablais and the district of Nyon feed the whole basin, and the border no longer matters for a lettuce
-  or a wheel of cheese. Fresh vegetables, fruit, eggs and milk come from within 20 kilometres; cereals,
-  meat and cheese from within about 60. Coffee, cocoa, spices and a few other products that cannot grow
-  here are still imported, but they are treated as delicacies rather than everyday basics. Because Genevans
-  eat less meat, as described on FOD-02, and farms produce far more per square metre, as described on
-  FOD-09, the region’s farmland is enough to feed most of its people. The basin has become a single food
-  territory, planned and protected as such.
+  In 2061, Genevans eat food from their own region. The farms of the canton, the Pays de Gex, Haute-Savoie
+  and the district of Nyon feed the whole basin, and the border no longer matters for a lettuce or a wheel
+  of cheese. Fresh vegetables, fruit, eggs and milk come from within 20 kilometres; cereals, meat and
+  cheese from within about 60. Coffee, cocoa, spices and a few other products that cannot grow here are
+  still imported, but they are treated as delicacies rather than everyday basics. Because Genevans eat
+  less meat, as described on FOD-02, and farms produce far more per square metre, as described on FOD-09,
+  the region’s farmland is enough to feed most of its people. The basin has become a single food territory,
+  planned and protected as such.
 quote_text: >-
   “We have most of what you need and like here. Except deep-sea fish. Most food comes from the agricultural
   biodomes just outside the city. The growers have managed to create environments that bees like, and
