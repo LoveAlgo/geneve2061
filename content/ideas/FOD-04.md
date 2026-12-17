@@ -93,8 +93,6 @@ sources:
 - title: 'City of Geneva: good addresses for eating local (in French)'
   url: >-
     https://www.geneve.ch/themes/durabilite/programme-nourrir-ville/alimenter-maniere-durable-locale/bonnes-adresses-consommer-local
-- title: 'Urgenci: community-supported agriculture in Switzerland'
-  url: https://urgenci.net/french/?p=4445
 - title: 'Frontiers: fifty years of teikei (2024)'
   url: >-
     https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1368253/full

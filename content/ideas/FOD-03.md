@@ -77,6 +77,13 @@ path:
   text: >-
     Half of the Plaine de Plainpalais is farmland, and every resident has a community garden within a
     few minutes’ walk.
+patterns:
+- number: '177'
+  name: Vegetable garden
+  text: >-
+    Alexander and his colleagues argue that every neighbourhood needs vegetable gardens close to where
+    people live, so that growing food becomes part of everyday life. They estimate that about a tenth
+    of an acre, roughly 400 m², is enough to grow vegetables for a family of four.
 levers:
 - Culture
 - Investment
@@ -128,5 +135,6 @@ notes: >-
   2026 field in front of the Musée d’art et d’histoire comes from the Bridge Map; I could not find a source
   for it, so it appears only in the author’s view. Please add a link if you have one. The Book 2 quote
   is about the White House garden. The idea that half of the Plaine de Plainpalais becomes farmland is
-  the author’s own proposal.
+  the author’s own proposal. Please check the Pattern 177 summary, and its tenth of an acre, against your
+  copy of A Pattern Language.
 ---

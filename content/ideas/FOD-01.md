@@ -25,8 +25,9 @@ vision: >-
   or a wheel of cheese. Fresh vegetables, fruit, eggs and milk come from within 20 kilometres; cereals,
   meat and cheese from within about 60. Coffee, cocoa, spices and a few other products that cannot grow
   here are still imported, but they are treated as delicacies rather than everyday basics. Because Genevans
-  eat less meat, as described on FOD-02, the region’s farmland is enough to feed most of its people. The
-  basin has become a single food territory, planned and protected as such.
+  eat less meat, as described on FOD-02, and farms produce far more per square metre, as described on
+  FOD-09, the region’s farmland is enough to feed most of its people. The basin has become a single food
+  territory, planned and protected as such.
 quote_text: >-
   “We have most of what you need and like here. Except deep-sea fish. Most food comes from the agricultural
   biodomes just outside the city. The growers have managed to create environments that bees like, and

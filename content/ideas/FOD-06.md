@@ -122,9 +122,6 @@ sources:
 - title: 'Canton of Geneva: diet and physical activity (in French)'
   url: >-
     https://www.ge.ch/dossier/prendre-soin-sa-sante-geneve/quelques-themes-sante-publique/alimentation-activite-physique
-- title: 'City of Geneva: a sustainable, locally sourced diet, with seasonal charts'
-  url: >-
-    https://www.geneve.ch/en/themes/sustainable-development/what/sustainable-locally-sourced-diet
 notes: >-
   Background: personal research notes (Thank-Z, on the chocolate studies; Rethink Your Diet; Rethink Food);
   Bridge Map, section 5 (open question on additives). This page combines the common-sense rules with local

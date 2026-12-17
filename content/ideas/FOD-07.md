@@ -35,12 +35,13 @@ quote_cite: Grooters Book 1, Part 16 “2061”
 today_headline: >-
   Close to 40% of the food in the City of Geneva’s school restaurants carries the GRTA local label
 today_detail: >-
-  The City of Geneva promotes the GRTA label (Genève Région – Terre Avenir) among restaurants and the
-  general public, and its own canteens for schoolchildren and crèches follow a charter for sustainable
-  food. In June 2026, the City received the “local+équitable” prize for linking regional food production
-  with climate protection, urban agriculture and sustainable public procurement. Private restaurants,
-  however, are free to choose their suppliers, and international chains occupy prominent sites in the
-  city, such as the rond-point de Plainpalais described in Grooters.
+  The City of Geneva’s eight school kitchens serve about 8,100 meals a day; in 2025, 39% of their food
+  carried the GRTA local label and 19% was organic, and its charter for sustainable food limits meat to
+  10% of dishes. Through its “Nourrir la ville” programme, the City also promotes short supply chains
+  and publishes a list of addresses for eating local. In June 2026, the City received the “local+équitable”
+  prize for linking regional food production with climate protection, urban agriculture and sustainable
+  public procurement. Private restaurants, however, are free to choose their suppliers, and international
+  chains occupy prominent sites in the city, such as the rond-point de Plainpalais described in Grooters.
 today_source: City of Geneva (2026)
 today_facts:
 - >-
@@ -102,8 +103,11 @@ sensitive: false
 sources:
 - title: 'City of Geneva: nearly 40% GRTA food in school restaurants (in French)'
   url: https://www.geneve.ch/actualites/pres-40-aliments-grta-restaurants-scolaires
-- title: 'City of Geneva: promoting short agricultural and food circuits'
-  url: https://www.geneve.ch/en/node/303647
+- title: >-
+    City of Geneva: school and crèche restaurants, press release of 1 September 2026 (in French)
+  url: https://www.geneve.ch/document/restauration-ecoles-creches-2026-communique
+- title: 'City of Geneva: the “Nourrir la ville” programme (in French)'
+  url: https://www.geneve.ch/themes/durabilite/programme-nourrir-ville
 - title: 'City of Geneva: Geneva receives the “local+équitable” prize, 2026 (in French)'
   url: https://www.geneve.ch/actualites/geneve-recoit-prix-localequitable
 - title: 'The World: McDonald’s failure in Bolivia (2016)'
