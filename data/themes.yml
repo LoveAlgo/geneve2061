@@ -153,6 +153,14 @@ themes:
     covers: Research institutions, the research frontier, AI
     name_fr: Recherche
     code_fr: REC
+    intro: >-
+      In Grooters, Arrendee is an island where about 800 researchers live, play
+      and work together, with the aim of removing anything that stands in the
+      way of human beings' full blossoming. Geneva 2061 needs research like
+      that: free, curious, fair, readable, and open to the questions that
+      today's institutions avoid. The ideas below are about changing how
+      research works, so that it can answer the questions on Geneva's research
+      frontier.
   - code: WAS
     name: Waste
     covers: Recycling, repair, reuse, circular economy
