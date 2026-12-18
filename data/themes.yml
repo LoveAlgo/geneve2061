@@ -9,6 +9,15 @@ themes:
     covers: News and media, internet and digital networks
     name_fr: Communication
     code_fr: COM
+    intro: >-
+      Communication is more than technology. In Grooters, Verity notices that
+      the people of her Dream World look each other in the eye, while the people
+      back home stare at their phones. Geneva is home to the ITU, which sets the
+      world's rules for telecommunications. Geneva 2061 also needs a
+      communication culture: people who listen to each other, information that
+      nourishes instead of overwhelming, news with ethics, and the freedom to
+      switch off. The ideas below range from what is already done elsewhere to
+      the frontier: talking with animals, and mind to mind.
   - code: CON
     name: Construction
     covers: "How we build: materials, cool buildings, pipes and networks, roadworks"
