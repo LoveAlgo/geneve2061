@@ -17,7 +17,7 @@ vision: >-
 quote_text: On est convaincus qu’on obtient de meilleurs résultats si on s’amuse.
 quote_cite: Grooters, Livre 1, Partie 14 « Arrendee »
 today_headline: >-
-  En Australie, une seule campagne de demandes de financement a coûté 550 années de travail de chercheurs
+  En Australie, une seule campagne de demandes de financement a coûté 550 années de travail aux chercheurs
 today_detail: >-
   En 2012, les chercheurs australiens ont consacré environ 550 années de travail à préparer 3727 demandes
   pour le plus grand programme de recherche en santé du pays. Seule une sur cinq environ a été financée,

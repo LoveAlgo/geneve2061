@@ -67,7 +67,7 @@ questions:
 view: |-
   Si vous ne comprenez même pas le titre d’un article académique, quelle est la probabilité que vous le lisiez ? Dans les années 1940 déjà, Charles Bliss mettait ses lecteurs en garde contre le « langage savant ». Grâce au De-Jargonizer, on peut désormais le chiffrer. Cherchez-le en ligne et testez n’importe quel article académique. Et si vous avez écrit un article truffé de jargon, rendez-vous service, et rendez service au monde : réécrivez-le pour qu’on puisse le comprendre. Ou changez de métier.
 
-  J’ai de la peine pour tous les universitaires qui produisent des articles ennuyeux que personne ne lit, sauf quelques-uns de leurs pairs (on remarquera que « pairs » se prononce comme « pire »). Et je suis très reconnaissant aux écrivains, journalistes et vidéastes qui traduisent ce langage académique en quelque chose que nous pouvons tous comprendre. En 2061, les chercheurs le feront eux-mêmes.
+  J’ai de la peine pour tous les universitaires qui produisent des articles ennuyeux que personne ne lit, sauf quelques-uns de leurs pairs (on remarquera que « peers » (« pairs » en anglais) se prononce comme « pire »). Et je suis très reconnaissant aux écrivains, journalistes et vidéastes qui traduisent ce langage académique en quelque chose que nous pouvons tous comprendre. En 2061, les chercheurs le feront eux-mêmes.
 sources:
 - title: 'Science and Public : le De-Jargonizer (en anglais)'
   url: https://scienceandpublic.com
