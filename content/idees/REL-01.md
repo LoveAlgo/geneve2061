@@ -93,7 +93,7 @@ questions:
 view: |-
   La solitude n’est pas un échec personnel. Elle résulte de la manière dont nous avons organisé nos villes : de petits ménages, de longs trajets, et des voisins choisis par hasard plutôt que par affinité. Avez-vous déjà entendu parler de quelqu’un qui s’entendait parfaitement avec tous ses voisins ?
 
-  La réponse, selon moi, ce sont les communautés intentionnelles, ce qui revient tout simplement à choisir nos voisins. Si vous êtes entrepreneur, vous n’engagez pas les premières personnes qui passent dans la rue. Et si vous êtes cinéaste, vous ne prenez pas des inconnus au hasard pour votre distribution. C’est du film de notre vie qu’il s’agit, alors choisissons une belle distribution pour le jouer.
+  La réponse, selon moi, ce sont les communautés intentionnelles, ce qui revient tout simplement à choisir nos voisins. Si vous êtes entrepreneur, vous n’engagez pas les premières personnes qui passent dans la rue. Et si vous êtes cinéaste, vous ne faites pas votre casting avec des inconnus pris au hasard. C’est du film de notre vie qu’il s’agit, alors choisissons de bons acteurs pour le jouer.
 
   Le contraire de la solitude, c’est la communauté. Quand nous vivons avec des personnes qui nous ressemblent et nous soutiennent, nous n’avons plus besoin de porter un masque social, et nous nous sentons portés, presque au sens propre. Les liens sociaux sont souvent meilleurs dans les bidonvilles du monde que dans bien des quartiers de villas à plusieurs millions. Une ville riche comme Genève peut faire mieux.
 sources:

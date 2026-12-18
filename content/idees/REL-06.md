@@ -72,7 +72,7 @@ view: |-
 
   Idéalement, notre choix est un équilibre entre nos trois cerveaux : suis-je physiquement attiré par cette personne, suis-je émotionnellement attiré, et avons-nous des buts de vie compatibles ? Et les réponses doivent être oui des deux côtés. Bien trop souvent, une personne a le béguin pour quelqu’un que cela n’intéresse pas.
 
-  Mes recherches pointent vers des facteurs de compatibilité que nous comprenons encore mal, comme les lettres communes dans nos prénoms, le rang dans la fratrie ou les dates de naissance. J’ai construit de premières versions d’outils qui testent ces idées : Placealgo pour les lieux et Compalgo pour les personnes. Il faudra encore beaucoup de recherche pour prouver ce qui fonctionne et ce qui ne fonctionne pas. Mais si ne serait-ce qu’une partie se confirme, imaginez combien de chagrins d’amour, de divorces et de conflits de voisinage pourraient être évités.
+  Mes recherches pointent vers des facteurs de compatibilité que nous comprenons encore mal, comme les lettres communes dans nos prénoms, le rang dans la fratrie ou les dates de naissance. J’ai construit des premières versions d’outils qui testent ces idées : Placealgo pour les lieux et Compalgo pour les personnes. Il faudra encore beaucoup de recherche pour prouver ce qui fonctionne et ce qui ne fonctionne pas. Mais si ne serait-ce qu’une partie se confirme, imaginez combien de chagrins d’amour, de divorces et de conflits de voisinage pourraient être évités.
 sources:
 - title: 'CTV News : l’IA aide des centaines de Japonais à se marier (2026, en anglais)'
   url: >-
