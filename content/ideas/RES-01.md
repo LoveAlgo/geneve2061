@@ -80,6 +80,8 @@ view: |-
   I feel sorry for all the academics who produce boring papers that no one reads, except some of their peers (note that “pire”, pronounced like “peer”, means “worst” in French). And I am very thankful to the writers, journalists and video bloggers who translate this academic language into something we can all understand. In 2061, researchers will do it themselves.
 sensitive: false
 sources:
+- title: 'Science and Public: the De-Jargonizer'
+  url: https://scienceandpublic.com
 - title: 'Technion: Speaking science without jargon, the De-Jargonizer (2017)'
   url: https://www.technion.ac.il/en/?p=84271
 - title: >-
