@@ -104,9 +104,6 @@ sources:
     UC Today: Google Beam adds 3D group meeting support for Zoom and Google Meet (May 2026)
   url: >-
     https://uctoday.com/google-beam-adds-3d-group-meeting-support-for-zoom-and-google-meet
-- title: >-
-    CNET via AOL: Google Beam brings more natural video conversations within reach (2025)
-  url: https://www.aol.com/google-beam-brings-more-natural-120004690.html
 - title: 'Entrepreneur: Proto hologram boxes project 3D images'
   url: >-
     https://entrepreneur.com/business-news/proto-hologram-boxes-project-3d-images-like-the-jetsons/480494

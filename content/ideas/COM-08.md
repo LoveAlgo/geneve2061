@@ -94,12 +94,12 @@ sources:
   url: >-
     https://wysscenter.ch/update/completely-locked-in-man-uses-brain-computer-interface-to-communicate/
 - title: >-
-    Wyss Center: a person with complete paralysis communicates via an implanted brain-computer interface
-  url: https://wysscenter.ch/?p=900
+    Chaudhary et al.: spelling interface using intracortical signals in a completely locked-in patient,
+    Nature Communications (2022)
+  url: https://www.nature.com/articles/s41467-022-28859-8
 - title: >-
-    Medical News Today: brain-computer interface lets people with late-stage ALS communicate (Wyss Center,
-    2017)
-  url: https://www.medicalnewstoday.com/articles/315593
+    Physics World: brain implant allows person with complete paralysis to communicate (9 April 2022)
+  url: https://physicsworld.com/?p=100326
 - title: >-
     Mezha: Neuralink sums up two years of Telepathy brain implant trials (January 2026)
   url: https://mezha.ua/en/news/neuralink-telepathy-2-years-of-tests-308110/
@@ -110,7 +110,7 @@ notes: >-
   Background: personal research notes (Rethink Communication: mind reading, telepathy needs people to
   stop hiding things); the Thought Wave Amplifier and the IDT department (Book 1, Part 14); Modella and
   Fuconcius (Book 1, Part 3). Linked to RES-06 (Researching taboo topics). The Seattle precedent (BrainNet,
-  2019) is from general knowledge and needs a source. The publication year of the Wyss study (2022) and
-  Neuralink’s location in Fremont are from general knowledge and should be checked. The 40 words per minute
-  figure comes from Neuralink’s own two-year summary.
+  2019) is from general knowledge and needs a source. Neuralink’s location in Fremont are from general
+  knowledge and should be checked. The 40 words per minute figure comes from Neuralink’s own two-year
+  summary.
 ---
