@@ -27,7 +27,7 @@ vision: >-
   for someone you love when they are happy with someone else, can be learned too. Before leaving school,
   every young person shows that they can handle their emotions and resolve a conflict, alongside their
   academic exams. Adults can refresh these skills at any time in their neighbourhood, and nobody thinks
-  it strange to see a coach about jealousy or anger, any more than seeing a dentist.
+  it strange to see a coach about jealousy or anger, any more than seeing a hairdresser.
 quote_text: >-
   Thanks for sharing all this. Yes, jealousy is very much linked to unmet or perceived unmet needs.
 quote_cite: Grooters Book 3, Part 44 “Compersion”
@@ -103,8 +103,9 @@ sources:
     Grand Council of Geneva: motion M 3123, better managing emotions at school, voted on 5 June 2026 (in
     French)
   url: https://ge.ch/grandconseil/data/loisvotee/MV03123.pdf
-- title: 'Canton of Geneva: matu2023.ge, the reform of the Maturité (in French)'
-  url: https://www.ge.ch/dossier/matu2023ge-reforme-maturite-gymnasiale
+- title: >-
+    Swiss Federal Council: the revision of the Maturité is adopted, 28 June 2023 (in French)
+  url: https://www.admin.ch/fr/nsb?id=96122
 - title: >-
     EDK: Maturité 2030, the revised legal bases in force since 1 August 2024 (in French)
   url: https://www.edk.ch/fr/themes/maturite-gymnasiale/maturite-2030
