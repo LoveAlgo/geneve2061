@@ -28,7 +28,7 @@ quote_text: >-
   Based on solid scientific research proving their negative health effects, irrelevant negative news was
   now forbidden in newspapers and magazines.
 quote_cite: Grooters Book 1, Part 16 “2061”
-today_headline: Trust in news has fallen to its lowest level since 2015
+today_headline: Trust in news has fallen to its lowest level since measurements began in 2015
 today_detail: >-
   Worldwide, trust in news fell from 40% to 37% between 2025 and 2026, a new low since the Reuters Institute
   began measuring it in 2015; trust is down in 29 of the 48 markets studied. In Switzerland, 46% of people

@@ -36,7 +36,8 @@ quote_text: >-
   Sur la base de recherches scientifiques solides prouvant leurs effets négatifs sur la santé, les informations
   négatives sans intérêt étaient désormais interdites dans les journaux et magazines.
 quote_cite: Grooters, Livre 1, Partie 16 « 2061 »
-today_headline: La confiance dans l’information est tombée à son plus bas niveau depuis 2015
+today_headline: >-
+  La confiance dans l’information est tombée à son plus bas niveau depuis le début des mesures en 2015
 today_detail: >-
   Dans le monde, la confiance dans l’information est passée de 40 % à 37 % entre 2025 et 2026, un nouveau
   plus bas depuis que le Reuters Institute a commencé à la mesurer en 2015 ; elle recule dans 29 des 48
