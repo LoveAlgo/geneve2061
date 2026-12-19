@@ -36,13 +36,13 @@ quote_cite: Grooters Book 2, Part 27 “Bliss”
 today_headline: In the City of Geneva, each Mobility car-sharing car replaces 21 private cars
 today_detail: >-
   Car sharing shows how much sharing can save. According to an independent survey for the Mobility cooperative,
-  each shared car replaces 18 private cars on average in Switzerland, and 21 in the City of Geneva, where
-  Mobility passed 20,000 members in 2025. Together, its cars in the city avoid about 2,800 private cars.
-  Sharing everyday objects is still much smaller. La Manivelle, Geneva’s first library of things, is a
-  cooperative whose members borrow tools, kitchen, sports and camping equipment rather than buy them,
-  and the City of Geneva points residents to it and to the ge-reutilise.ch directory. Yet most households
-  still own a full set of tools they rarely use, and every flat has its own Internet subscription and
-  router.
+  each shared car replaces 18 private cars on average in Switzerland, and 21 in the City of Geneva. In
+  2025, Mobility passed 20,000 members in the canton. Together, its cars in the city avoid about 2,800
+  private cars. Sharing everyday objects is still much smaller. La Manivelle, Geneva’s first library of
+  things, is a cooperative whose members borrow tools, kitchen, sports and camping equipment rather than
+  buy them, and the City of Geneva points residents to it and to the ge-reutilise.ch directory. Yet most
+  households still own a full set of tools they rarely use, and every flat has its own Internet subscription
+  and router.
 today_source: Mobility Cooperative (2025); City of Geneva
 today_facts:
 - >-
@@ -96,13 +96,12 @@ view: |-
   Sharing is easiest where people know each other, which is why I see this idea growing together with intentional communities. A well-organised community is far more economical than a regular suburb, because it shares its resources instead of duplicating them.
 sensitive: false
 sources:
-- title: >-
-    Mobility: one Mobility car replaces 18 private cars, 11 February 2025 (in French)
+- title: 'Mobility: thanks to Mobility, there are almost 3,000 fewer cars in Geneva (2025)'
   url: >-
-    https://mobility.ch/fileadmin/files/about/media_releases/2025-02-11-Communique-presse-Mobility-car-sharing-etude-de-surface-suisse.pdf
-- title: 'Mobility: in Geneva, Mobility passes 20,000 members, 4 March 2025 (in French)'
+    https://mobility.ch/en/mobility-news/news/thanks-to-mobility-there-are-almost-3000-fewer-cars-in-geneva
+- title: 'Mobility: in Geneva, Mobility passes the 20,000-member mark (2025)'
   url: >-
-    https://www.mobility.ch/fileadmin/files/about/media_releases/2025-03-04-Communique-presse-Mobility-Carsharing-20000membres-Geneve.pdf
+    https://mobility.ch/en/magazine/mobility/in-geneva-mobility-passes-the-20000-member-mark
 - title: 'City of Geneva: share, borrow and repair objects (in French)'
   url: https://www.geneve.ch/themes/durabilite/climat/agir/objets
 - title: >-

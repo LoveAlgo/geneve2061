@@ -48,8 +48,9 @@ today_facts:
   Commodity trading firms paid another 38% of the canton’s tax revenue in 2024, so two sectors together
   brought in more than 60%.
 - >-
-  Lombard Odier, a Geneva private bank, already builds investment strategies around what it calls the
-  CLIC® economy: circular, lean, inclusive and clean.
+  Most banks now offer some kind of “sustainable” investment. But the word sustainability is much misused,
+  and it is very hard for clients to know which of these investments are truly sustainable and which are
+  greenwashing.
 precedents:
 - place: Norway
   text: >-
@@ -93,6 +94,10 @@ questions:
   financial returns?
 - >-
   Should banks be required to publish where their loans go, as the Alternative Bank Switzerland does?
+- >-
+  How can bank clients and the public really know which of a bank’s “sustainable” investments are truly
+  sustainable? And how do we judge things whose true sustainability only shows after decades, or even
+  centuries?
 view: |-
   Geneva is the city of banks, and bankers will want to know what to invest in. My answer has two parts.
 
@@ -112,8 +117,6 @@ sources:
     https://www.letemps.ch/economie/finance/l-annulation-des-at1-de-credit-suisse-prouve-que-la-justice-est-independante
 - title: 'Canton of Geneva: Geneva’s financial centre in figures (in French)'
   url: https://www.ge.ch/document/38014/telecharger
-- title: 'Lombard Odier: rethink sustainability and the CLIC® economy'
-  url: https://am.lombardodier.com/professional/rethink-sustainability.html
 - title: 'Government of Norway: ethical guidelines for the Government Pension Fund Global'
   url: >-
     https://regjeringen.no/en/topics/the-economy/the-government-pension-fund/responsible-management/ethical-guidelines/id447009/
@@ -128,9 +131,9 @@ sources:
   url: >-
     https://www.abs.ch/sites/default/files/2026-04/ABS-Kreditliste-2025-Kurzversion.pdf
 notes: >-
-  Background: personal research notes (Rethink Money; Rethink Research); Bridge Map, sections 9 and 12.
-  The 23% and 38% tax shares are from the Fondation Genève Place Financière as reported by Le Temps. The
-  figure of “more than 200 sustainable-finance and microfinance players” is from a canton brochure; please
-  check the exact wording. The Swisscom case study that calls the Alternative Bank Switzerland the only
-  Swiss bank publishing all its loans is several years old, so the page says it is “known for” doing so.
+  Background: personal research notes (Rethink Money; Rethink Research). The 23% and 38% tax shares are
+  from the Fondation Genève Place Financière as reported by Le Temps. The figure of “more than 200 sustainable-finance
+  and microfinance players” is from a canton brochure; please check the exact wording. The Swisscom case
+  study that calls the Alternative Bank Switzerland the only Swiss bank publishing all its loans is several
+  years old, so the page says it is “known for” doing so.
 ---

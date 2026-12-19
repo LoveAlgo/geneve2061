@@ -95,7 +95,7 @@ view: |-
 
   A basic income also changes business ethics. As long as a seller’s livelihood depends on their sales, you cannot fully trust them. When people only start businesses that they absolutely love, they no longer need to push you to buy their stuff. And employers will have to respect their employees, because people who are not forced to work will simply leave.
 
-  Critics say that without the pressure of a job, people would lose their meaning in life. But a job is not the same as meaning. Without the stress of earning a living, people have more time and energy to find their purpose. In United Cultures (2017), I suggested that a coordination centre for basic income initiatives could one day replace parts of the International Monetary Fund.
+  Critics say that without the pressure of a job, people would lose their meaning in life. But a job is not the same as meaning. Without the stress of earning a living, people have more time and energy to find their purpose. I also believe that, one day, a world coordination centre for basic income initiatives could take over parts of the work of the International Monetary Fund.
 sensitive: false
 sources:
 - title: >-
@@ -127,7 +127,7 @@ sources:
     https://www.wirtschaftsdienst.eu/inhalt/jahr/2025/heft/5/beitrag/bedingungsloses-grundeinkommen-sind-experimente-sinnvoll.html
 notes: >-
   Background: personal research notes (the basic income section of Rethink Money; Rethink Business Ethics,
-  on charging before delivery); United Cultures (Universal Basic Income Coordination). WOR-02 covers the
-  2016 national vote and Finland’s trial, so this page uses other examples. The Alaska example asked for
-  in WOR-02’s notes now has sources here; the same sources can be added to WOR-02.
+  on charging before delivery; a world coordination centre for basic income). WOR-02 covers the 2016 national
+  vote and Finland’s trial, so this page uses other examples. The Alaska example asked for in WOR-02’s
+  notes now has sources here; the same sources can be added to WOR-02.
 ---

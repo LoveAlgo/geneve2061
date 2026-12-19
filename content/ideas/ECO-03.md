@@ -54,7 +54,8 @@ precedents:
     introduced a national repair bonus in April 2022, covering part of the cost of repairing electrical
     and electronic devices, up to €200 per device. By mid-2025, about 1.7 million vouchers had been used,
     funded with €130 million from the EU recovery fund and national money. Demand was so high that the
-    money ran out in May 2025, and a follow-up scheme was planned.
+    money ran out in May 2025. A follow-up scheme, the Geräte-Retter-Prämie, started in January 2026,
+    with a lower ceiling of €130 per device.
   source_needed: false
 - place: European Union
   text: >-
@@ -112,9 +113,15 @@ sources:
 - title: 'ORF: funds exhausted, the repair bonus is suspended (2025, in German)'
   url: https://orf.at/stories/3394954/
 - title: >-
-    The Local Austria: the changes to know about Austria’s repair bonus scheme (2023)
+    Austrian Federal Chancellery: repair bonus, support for repairing electrical and electronic devices
+    (in German)
   url: >-
-    https://www.thelocal.at/20230925/the-changes-to-know-about-austrias-repair-bonus-scheme
+    https://www.bundeskanzleramt.gv.at/eu-aufbauplan/projekte/reparaturbonus-foerderung-der-reparatur-von-elektrischen-und-elektronischen-geraeten-alt.html
+- title: >-
+    Austrian Ministry of Agriculture and Environment: Totschnig launches the Geräte-Retter-Prämie (2025,
+    in German)
+  url: >-
+    https://www.bmluk.gv.at/service/presse/abfall-und-kreislaufwirtschaft/2025/totschnig-startet-geraete-retter-praemie.html
 notes: >-
   Background: personal research notes (Rethink Do-It-Yourself; the planned obsolescence section of Rethink
   Business Ethics). The Swiss figure of 23.4 kg per person comes from the Global E-waste Monitor country

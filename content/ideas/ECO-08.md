@@ -6,8 +6,8 @@ readiness: eng
 status: ready
 summary: >-
   Today, quiet machines are rare and often expensive, because few customers ask for them. In 2061, Geneva
-  is a leading centre for silent technologies, from vacuum cleaners and drills to delivery vans and construction
-  machinery, and quiet has become a mark of quality that the whole world buys.
+  is a leading centre for the research, high-tech components and testing behind silent technologies, and
+  quiet has become a mark of quality that the whole world buys.
 also_relevant:
 - CAL
 - IND
@@ -21,14 +21,16 @@ needs:
 - Safety
 - Effectiveness
 vision: >-
-  In 2061, Geneva is known not only for its watches but also for its silent machines. Engineers, designers
-  and manufacturers in the region specialise in making everyday technology quiet: vacuum cleaners, coffee
-  machines, fans, heat pumps, power tools, garden tools, delivery vehicles and construction machinery.
-  A Geneva quiet label, measured independently, has become a sign of quality recognised around the world.
-  Public buyers created the first market by requiring quiet machines in their tenders, and investors followed
-  when they saw how much people were willing to pay for calm. Geneva’s own streets and building sites
-  have become remarkably quiet, and the health savings have repaid the investment many times over. The
-  quiet appliances, tools and building methods themselves are described in CAL-03.
+  In 2061, Geneva is known not only for its watches but also for the know-how behind the world’s quietest
+  machines. The vacuum cleaners, heat pumps, power tools, delivery vans and construction machines themselves
+  are built elsewhere, but many of their quietest parts come from the region: precise motors and bearings,
+  vibration dampers, acoustic materials, sensors and control software. Geneva’s universities and engineering
+  schools lead research on silent technologies, and a Geneva quiet label, measured independently in local
+  test laboratories, has become a sign of quality recognised around the world. Public buyers created the
+  first market by requiring quiet machines in their tenders, and investors followed when they saw how
+  much people were willing to pay for calm. Geneva’s own streets and building sites have become remarkably
+  quiet, and the health savings have repaid the investment many times over. The quiet appliances, tools
+  and building methods themselves are described in CAL-03.
 quote_text: >-
   One can also create a positive demand by offering new products or services. That’s called innovation
   and is necessary because the average customer will not demand a revolutionary smartphone, or a silent
@@ -36,19 +38,19 @@ quote_text: >-
   to make people’s lives better.
 quote_cite: Grooters Book 1, Part 16 “2061”
 today_headline: >-
-  One person in ten in Switzerland is exposed at home to harmful or disturbing traffic noise, and transport
-  noise costs about CHF 3 billion a year
+  About 750,000 people in Switzerland are exposed at home to harmful or disturbing traffic noise, and
+  transport noise costs about CHF 3 billion a year
 today_detail: >-
-  According to the Federal Office for the Environment, 740,000 people in Switzerland are exposed at home
-  to harmful or disturbing road traffic noise, most of them in cities and agglomerations. The external
-  costs of transport noise reached about CHF 3 billion in 2023, 81% of them from road traffic, and some
-  500 deaths a year are statistically attributable to transport noise. Despite technical improvements
-  to cars, trains and aircraft, noise emissions in Switzerland have not fallen overall.
-today_source: Federal Office for the Environment (2025)
+  According to the federal government, about 750,000 people in Switzerland are exposed to harmful or disturbing
+  traffic noise, mainly from road traffic and mostly in cities and agglomerations. The external costs
+  of transport noise reached about CHF 3 billion in 2023, through health damage and the loss of property
+  value, and some 500 deaths a year are statistically attributable to transport noise. Despite technical
+  improvements to cars, trains and aircraft, noise emissions in Switzerland have not fallen overall.
+today_source: Federal Office for the Environment; Federal Council (2026)
 today_facts:
 - >-
-  Since 1985, the Confederation and the cantons have invested almost CHF 6 billion in reducing road noise,
-  which has benefited about one million people.
+  Since 1985, more than CHF 5 billion has been invested in road noise abatement, protecting more than
+  380,000 people from road noise above the legal limits.
 - >-
   Quiet appliances, tools and construction methods for homes and streets are described in CAL-03, “Silent
   machines”.
@@ -83,8 +85,7 @@ path:
     Quiet construction sites and quiet night deliveries are the norm throughout the canton.
 - year: '2061'
   text: >-
-    Geneva’s quiet label is recognised worldwide, and silent technologies are one of the region’s main
-    industries.
+    Geneva’s research, components and quiet label for silent technologies are recognised worldwide.
 levers:
 - Investment
 - Technology
@@ -101,14 +102,16 @@ view: |-
 
   Most companies don’t manufacture silent products because most customers don’t ask for them. In the Grooters, Smaranda explains to Verity that the average customer will not demand a silent vacuum cleaner, and that this is exactly why inventors and entrepreneurs are needed. As a hypersensitive person, I can tell you that the demand is there; most people just don’t know yet that quiet is possible.
 
-  Noise costs Switzerland billions every year in health and lost quality of life. Investing in silence is therefore not a luxury, but one of the best investments Geneva could make, both for the region itself and as an export industry for a world whose cities keep growing.
+  Noise costs Switzerland billions every year in health and lost quality of life. Investing in silence is therefore not a luxury, but one of the best investments Geneva could make: for the region itself, and for the know-how and high-tech components it can sell to a world whose cities keep growing.
 sensitive: false
 sources:
 - title: >-
     Federal Office for the Environment: state of noise exposure in Switzerland (in French)
   url: https://www.bafu.admin.ch/fr/pollution-sonore
-- title: 'Federal Office for the Environment: noise and vibrations in brief (in French)'
-  url: https://www.bafu.admin.ch/fr/etat-bruit
+- title: 'Federal Council: press release on road noise, 29 June 2026 (in French)'
+  url: https://www.admin.ch/fr/newnsb/avcSWo885-ASu2eXzOJv4
+- title: 'Federal Office for the Environment: road noise (in French)'
+  url: https://www.bafu.admin.ch/fr/bruit-routes
 - title: >-
     Federal Office for the Environment: noise, a nuisance for health, the economy and society (in French)
   url: https://www.bafu.admin.ch/fr/bruit-effets

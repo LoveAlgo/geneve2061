@@ -35,9 +35,9 @@ today_detail: >-
   on income and wealth, brought in CHF 5,171 million, or 56%, and taxes paid by companies CHF 2,108 million,
   or 23%. The burden is very concentrated: 35% of taxpayers pay no income tax at all. VAT, on the other
   hand, is a federal tax. Switzerland introduced it in 1995 at 6.5%. Since 2024 the standard rate has
-  been 8.1%, one of the lowest in Europe, and VAT brings about CHF 28 billion into a federal budget of
-  around CHF 90 billion.
-today_source: State of Geneva, accounts 2024; Federal Tax Administration; Swissinfo
+  been 8.1%, one of the lowest in Europe, and VAT brings the Confederation about CHF 30 billion a year,
+  roughly 31% of its revenue.
+today_source: State of Geneva, accounts 2024; Swiss Parliament (2026)
 today_facts:
 - >-
   The Federal Council wants to raise VAT from 8.1% to 8.9% to pay for defence, which shows how much the
@@ -49,9 +49,10 @@ precedents:
 - place: Monaco
   text: >-
     has had no personal income tax since 1869, except for French nationals under a treaty with France.
-    VAT, levied at the same rates as in France, is the state’s main source of revenue: in 2024 it brought
-    in about €1.2 billion of €2.3 billion, or just over half. Monaco is a special case, with many wealthy
-    residents and luxury shops, but it shows that a state can run without income tax.
+    VAT, levied at the same rates as in France, is the state’s main source of revenue: it brings in more
+    than half of the state’s income, which reached a record €2.3 billion in 2024. Monaco is a special
+    case, with many wealthy residents and luxury shops, but it shows that a state can run without income
+    tax.
   source_needed: false
 path:
 - year: '2028'
@@ -88,24 +89,26 @@ sources:
   url: https://www.ge.ch/document/39080/telecharger
 - title: 'Federal Tax Administration: current Swiss VAT rates'
   url: https://www.estv.admin.ch/estv/en/home/mehrwertsteuer/mwst-steuersaetze.html
-- title: 'Federal Tax Administration: development of the Swiss VAT rates'
+- title: >-
+    Swiss Parliament: VAT, how it works and how its rates have changed (2026, in French)
   url: >-
-    https://www.estv.admin.ch/estv/en/home/value-added-tax/vat-rates-switzerland/mwst-steuersaetze-entwicklung.html
+    https://www.parlament.ch/fr/services/news/Pages/2026/20260617120845348194158159026_bsf073.aspx
 - title: 'Swissinfo: value added tax, the Swiss government’s all-purpose tool'
   url: >-
     https://www.swissinfo.ch/eng/swiss-politics/value-added-tax-the-swiss-governments-all-purpose-tool/90851111
 - title: 'Principality of Monaco: tax in Monaco'
   url: >-
     https://monservicepublic.gouv.mc/en/themes/tax/information/general-information/tax-in-monaco
-- title: 'Monaco Statistics: Focus on public finances 2024'
+- title: >-
+    Monaco Life: Monaco’s 2024 finances soar with €193 million surplus and record revenues
   url: >-
-    https://en.gouv.mc/content/download/527594/6056911/file/Focus%20Finances%20publiques%202024%20EN.pdf
+    https://monacolife.net/monacos-2024-finances-soar-with-e193-million-surplus-and-record-revenues
 - title: >-
     Monaco Life: finance sector now dominates Monaco’s tax base, annual audit report reveals
   url: >-
     https://monacolife.net/finance-sector-now-dominates-monacos-tax-base-annual-audit-report-reveals
 notes: >-
   Background: Grooters Book 1, Part 16 (the Tasmanian Angel’s island); personal research notes (Rethink
-  Neighbourhoods, on community work instead of taxes); Bridge Map, section 9. The Dream World banknotes
-  are from Grooters Book 2, Part 19 “Drugstorie”. The Monaco figures are for 2024.
+  Neighbourhoods, on community work instead of taxes). The Dream World banknotes are from Grooters Book
+  2, Part 19 “Drugstorie”. The Monaco figures are for 2024.
 ---

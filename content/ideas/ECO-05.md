@@ -48,9 +48,6 @@ today_facts:
 - >-
   The Bristol Pound, once the United Kingdom’s largest local currency, ran from 2012 to 2021. Its former
   managers have since published what worked and what did not, a useful lesson for the Léman.
-- >-
-  In the Bridge Map of Geneva 2061, a fully non-money economy is one of the few items on the research
-  frontier.
 precedents:
 - place: Bavaria (Germany)
   text: >-
@@ -145,11 +142,10 @@ sources:
   url: >-
     https://www.wir.ch/fileadmin/downloads/Publikationen/PLUS/PLUS_Archiv/25-fruehling-plus-fr.pdf
 notes: >-
-  Background: personal research notes (Rethink Money; Rethink the Economy); Bridge Map, section 9 and
-  the research frontier. The readiness is set to Research frontier because of the page’s main question,
-  an economy beyond money; local currencies themselves already exist. The Tribune de Genève article is
-  undated: the CHF 55,000 grant was made “in April”, probably in 2023 (the two departments named were
-  led by Fabienne Fischer and Antonio Hodgers), so please check the year before adding it to the page.
-  The Léman figures of 450 businesses and 5,000 to 6,000 users date from 2017; Monnaie Léman may have
-  more recent ones.
+  Background: personal research notes (Rethink Money; Rethink the Economy). The readiness is set to Research
+  frontier because of the page’s main question, an economy beyond money; local currencies themselves already
+  exist. The Tribune de Genève article is undated: the CHF 55,000 grant was made “in April”, probably
+  in 2023 (the two departments named were led by Fabienne Fischer and Antonio Hodgers), so please check
+  the year before adding it to the page. The Léman figures of 450 businesses and 5,000 to 6,000 users
+  date from 2017; Monnaie Léman may have more recent ones.
 ---

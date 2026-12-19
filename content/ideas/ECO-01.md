@@ -38,13 +38,13 @@ today_headline: >-
   In a European Commission study, 53% of environmental claims on products were vague or misleading, and
   40% had no evidence behind them
 today_detail: >-
-  The Federal Office for the Environment quotes this 2020 study in its 2025 guide that helps Swiss SMEs
-  avoid greenwashing. Switzerland has started to react: since 1 January 2025, the Federal Act against
-  Unfair Competition requires claims about the climate impact of a product or a company to be provable
-  on objective grounds. The federal office adds that “climate neutral” cannot currently be proven at all
-  and should not be used. For most of the other tricks described on this page, from false urgency to hidden
-  costs, customers still have to protect themselves.
-today_source: Federal Office for the Environment (2025); European Commission (2020)
+  The study looked at claims on products sold in the European Union, many of which are also sold in Switzerland.
+  Switzerland has started to react: since 1 January 2025, the Federal Act against Unfair Competition requires
+  claims about the climate impact of a product or a company to be provable on objective grounds. The federal
+  office adds that “climate neutral” cannot currently be proven at all and should not be used. For most
+  of the other tricks described on this page, from false urgency to hidden costs, customers still have
+  to protect themselves.
+today_source: European Commission (2020); Federal Office for the Environment
 today_facts:
 - >-
   In 2022, a survey of 3,500 people by the Swiss consumer organisations showed how easily consumers are
@@ -101,11 +101,8 @@ view: |-
   I do not believe that human beings are inherently unethical. The problem is the system: as long as a seller’s livelihood depends on your money, you cannot fully trust them. That is why this idea goes hand in hand with a basic income (ECO-04).
 sensitive: false
 sources:
-- title: >-
-    Federal Office for the Environment: environmental communication without greenwashing, a tool for Swiss
-    SMEs (2025, in French)
-  url: >-
-    https://www.bafu.admin.ch/dam/bafu/fr/dokumente/wirtschaft-konsum/externe-studien-berichte/umweltkommunikation-vorsicht-greenwashing.pdf.download.pdf/FR_Version_final_Umweltkommunikation%20ohne%20Greenwashing_%20Arbeitsinstrument%20f%C3%BCr%20Schweizer%20KMU%202025.pdf
+- title: 'European Commission: green claims'
+  url: https://environment.ec.europa.eu/topics/circular-economy/green-claims_en
 - title: >-
     Federal Office for the Environment: guidance on climate-related claims under the Unfair Competition
     Act (in French)
