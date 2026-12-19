@@ -64,9 +64,10 @@ precedents:
   text: >-
     became the first country to make planned obsolescence a criminal offence, in 2015: deliberately shortening
     a product’s life can be punished with two years in prison and a fine of €300,000, or up to 5% of turnover.
-    Ten years later, nobody had been convicted under that law. Apple paid €25 million in 2020 for slowing
-    down older iPhones, but for a misleading omission. The French experience shows that laws help, but
-    that informed customers are what really changes behaviour.
+    Ten years later, nobody had been convicted under that law. In 2020, Apple paid a €25 million fine
+    for slowing down older iPhones, but it was fined for not telling its customers, which is a misleading
+    commercial practice, and not under the planned obsolescence law. The French experience shows that
+    laws help, but that informed customers are what really changes behaviour.
   source_needed: false
 path:
 - year: '2028'

@@ -122,6 +122,10 @@ sources:
     (2025, en allemand)
   url: >-
     https://www.bmluk.gv.at/service/presse/abfall-und-kreislaufwirtschaft/2025/totschnig-startet-geraete-retter-praemie.html
+- title: 'Buy Me Once : des produits faits pour durer (en anglais)'
+  url: https://buymeonce.com
+- title: HOP, Halte à l’obsolescence programmée
+  url: https://www.halteobsolescence.org
 notes: >-
   Contexte : notes de recherche personnelles (Rethink Do-It-Yourself ; la partie sur l’obsolescence programmée
   de Rethink Business Ethics). Le chiffre suisse de 23,4 kg par personne provient des données par pays

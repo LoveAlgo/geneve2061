@@ -17,7 +17,7 @@ vision: >-
   n’utilisent plus d’argent entre eux, et ne paient en argent que ce qu’ils achètent à l’extérieur. En
   2061, la question de savoir si l’argent disparaîtra complètement reste ouverte, et Genève sait qu’elle
   ne peut pas y répondre seule. Tant que le monde entier commerce avec lui-même, une économie sans argent
-  ne peut être construite que par le monde entier ensemble, et Genève, siège des Nations unies renouvelées,
+  ne peut être construite que par le monde entier ensemble, et Genève, siège des Nations Unies renouvelées,
   est l’un des lieux où ce travail est coordonné.
 quote_text: >-
   Donc, si on veut changer Genève, il faut changer le monde entier. Tout est interconnecté de nos jours.

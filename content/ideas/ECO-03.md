@@ -122,6 +122,10 @@ sources:
     in German)
   url: >-
     https://www.bmluk.gv.at/service/presse/abfall-und-kreislaufwirtschaft/2025/totschnig-startet-geraete-retter-praemie.html
+- title: 'Buy Me Once: products built to last'
+  url: https://buymeonce.com
+- title: HOP, Halte à l’obsolescence programmée (in French)
+  url: https://www.halteobsolescence.org
 notes: >-
   Background: personal research notes (Rethink Do-It-Yourself; the planned obsolescence section of Rethink
   Business Ethics). The Swiss figure of 23.4 kg per person comes from the Global E-waste Monitor country

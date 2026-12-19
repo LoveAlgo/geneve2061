@@ -48,9 +48,10 @@ precedents:
     est devenue en 2015 le premier pays à faire de l’obsolescence programmée un délit pénal : réduire
     délibérément la durée de vie d’un produit peut être puni de deux ans de prison et de 300 000 € d’amende,
     ou jusqu’à 5 % du chiffre d’affaires. Dix ans plus tard, personne n’avait été condamné sur la base
-    de cette loi. Apple a payé 25 millions d’euros en 2020 pour avoir ralenti d’anciens iPhone, mais pour
-    pratique commerciale trompeuse par omission. L’expérience française montre que les lois aident, mais
-    que ce sont des clients informés qui changent vraiment les comportements.
+    de cette loi. En 2020, Apple a payé une amende de 25 millions d’euros pour avoir ralenti d’anciens
+    iPhone, mais elle a été sanctionnée pour ne pas en avoir informé ses clients, une pratique commerciale
+    trompeuse, et non au titre de la loi sur l’obsolescence programmée. L’expérience française montre
+    que les lois aident, mais que ce sont des clients informés qui changent vraiment les comportements.
   source_needed: false
 - place: Union européenne
   text: >-
