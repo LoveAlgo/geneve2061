@@ -127,7 +127,7 @@ sources:
 - title: 'Alternative Bank Switzerland: criteria for investments (in French)'
   url: >-
     https://www.abs.ch/sites/default/files/2022-02/Extraits_des_criteres_BAS_pour_les_affaires_de_placement.pdf
-- title: 'Alternative Bank Switzerland: list of loans 2025 (in French)'
+- title: 'Alternative Bank Switzerland: list of loans 2025 (in German and French)'
   url: >-
     https://www.abs.ch/sites/default/files/2026-04/ABS-Kreditliste-2025-Kurzversion.pdf
 notes: >-
