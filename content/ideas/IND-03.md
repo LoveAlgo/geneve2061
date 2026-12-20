@@ -116,8 +116,8 @@ sources:
     economiesuisse: AI destroys jobs? The myth is losing ground, 16 July 2026 (in French)
   url: >-
     https://backend-api.economiesuisse.ch/sites/default/files/archive/2026-07/LIA-dtruit-des-emplois-Le-mythe-a-du-plomb-dans-laile-fr.pdf
-- title: 'SkillsFuture Singapore: SkillsFuture Credit'
-  url: https://www.skillsfuture.gov.sg/credit
+- title: 'SkillsFuture Singapore: SkillsFuture Credit, 25 February 2015'
+  url: https://www.ssg.gov.sg/newsroom/skillsfuture-credit/
 - title: >-
     Ministry of Education, Singapore: new SkillsFuture Level-Up Programme for mid-career workers (2024)
   url: >-

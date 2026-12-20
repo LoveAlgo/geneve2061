@@ -93,7 +93,7 @@ questions:
 - How can rare skills be kept alive in years when demand falls?
 - Which tasks can be left to AI and machines, and which must stay in human hands?
 view: |-
-  I grew up and lived for many years in Geneva, one of the most luxury-impregnated cities in the world, mostly because of its banks, but also because of its watchmaking and jewellery industries. There is nothing wrong with luxury in itself. Many luxury products are works of art, and they tend to last much longer than cheap ones, which is good for the environment. My Swiss watch has been with me for more than twenty years.
+  I grew up and lived for many years in Geneva, one of the most luxury-impregnated cities in the world, mostly because of its banks, but also because of its watchmaking and jewellery industries. There is nothing wrong with luxury in itself. Many luxury products are works of art, and they tend to last much longer than cheap ones, which is good for the environment. My Swiss watch has been with me for more than twenty-five years.
 
   Swiss people tend to invest more in a beautiful watch than other cultures, and I believe Geneva should keep and cherish this tradition. When AI takes over more and more office work, the human hand will become more precious, not less.
 
@@ -108,10 +108,9 @@ sources:
   url: >-
     https://www.swissinfo.ch/fre/les-montres-suisses-tr%c3%a8s-demand%c3%a9es-aux-etats-unis-en-d%c3%a9cembre/90854773
 - title: >-
-    French Treasury, economic service in Bern: economic and financial watch, Switzerland and Liechtenstein,
-    week of 20 July 2026 (in French)
+    swissinfo.ch: the United States impose new tariffs of 12.5% on Switzerland, 24 July 2026 (in French)
   url: >-
-    https://www.tresor.economie.gouv.fr/Articles/1ca5154c-0bd8-4299-bb68-c5938782ed3e/files/ce3a97a7-cc52-4f68-a51a-c2ad30c4132c
+    https://www.swissinfo.ch/fre/affaires-etrangeres/les-%C3%A9tats-unis-imposent-de-nouveaux-droits-de-douane-de-125-%C3%A0-la-suisse/91793210
 - title: >-
     Geneva Cantonal Statistics Office: Reflets conjoncturels, September 2026 (in French)
   url: >-
@@ -140,7 +139,7 @@ sources:
 notes: >-
   Background: personal research notes (Rethink Luxury; Rethink Fashion, on Swiss watches); Grooters Book
   2, Part 25. The Grand-Rue workshops are Henrik’s own observation; the two addresses on the page come
-  from the sources listed. The 12.5% tariff is from the French Treasury’s economic service in Bern (July
-  2026); the 39% rate from August 2025 is widely reported. Vault gold is covered in IND-04, and the new
-  artisans of furniture, clothes and decoration in IND-02.
+  from the sources listed. The 12.5% tariff is from swissinfo.ch (24 July 2026); the 39% rate from August
+  2025 is widely reported. Vault gold is covered in IND-04, and the new artisans of furniture, clothes
+  and decoration in IND-02.
 ---

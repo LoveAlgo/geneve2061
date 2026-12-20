@@ -50,10 +50,11 @@ today_facts:
 precedents:
 - place: Aube (France)
   text: >-
-    is home to La Chanvrière, a farmers’ cooperative founded in 1973 near Troyes. In 2023, about 700 growers
-    supplied it, it processed about half of France’s hemp, and its products went into textiles, building,
-    paper and other markets. France grows more than 60% of the European Union’s hemp, on more than 20,000
-    hectares.
+    is home to La Chanvrière, a farmers’ cooperative founded in 1973 near Troyes, with about 750 member
+    farmers and 70 employees in 2026. More than 60% of France’s industrial hemp is grown in the Aube,
+    and the cooperative turns it into fibre, shives and seeds for many uses. France is Europe’s largest
+    hemp producer, with about 23,600 hectares, and the sector expects to almost double this area as demand
+    from textiles and construction grows.
   source_needed: false
 - place: North-West Europe
   text: >-
@@ -103,15 +104,17 @@ sources:
 - title: 'FiBL: organic hemp, technical guide, Swiss edition (2024, in French)'
   url: https://fibl.org/fileadmin/documents/shop/1267-chanvre.pdf
 - title: >-
-    Chamber of Agriculture of Bourgogne-Franche-Comté: La Chanvrière (2023, in French)
+    L’Info Durable: hemp, ecological and zero-waste manufacturing at Géochanvre (in French)
   url: >-
-    https://bourgognefranchecomte.chambres-agriculture.fr/fileadmin/user_upload/Bourgogne-Franche-Comte/061_Inst-Bourgogne-Franche-Comte/CA89/Innovation/Forum_des_opportunites_2023/La_CHANVRIERE.pdf
-- title: 'European Commission: hemp (in French)'
+    https://www.linfodurable.fr/environnement/le-chanvre-fabrication-ecologique-et-zero-dechet-chez-geochanvre-582
+- title: >-
+    Le Journal des entreprises: Guillaume Maman is the new president of La Chanvrière, 4 February 2026
+    (in French)
   url: >-
-    https://agriculture.ec.europa.eu/farming/crop-productions-and-plant-based-products/hemp_fr
-- title: 'FranceAgriMer: hemp sector factsheet 2026 (in French)'
+    https://www.lejournaldesentreprises.com/breve/guillaume-maman-est-le-nouveau-president-de-la-chanvriere-2136198
+- title: 'Réussir: hemp in the Vendée, solving agronomic problems (in French)'
   url: >-
-    https://www.franceagrimer.fr/sites/default/files/2026-02/23_FICHE_FILIERE_CHANVRE_2026.pdf
+    https://www.reussir.fr/grandes-cultures/jai-resolu-des-problemes-agronomiques-avec-la-culture-du-chanvre-en-vendee-tout-en-maintenant-un
 - title: 'Interreg North-West Europe: from field to fabric, the journey of hemp'
   url: >-
     https://nweurope.eu/blog/our-projects-2021-2027-90/from-field-to-fabric-the-journey-of-hemp-1864
@@ -121,6 +124,6 @@ sources:
 notes: >-
   Background: personal research notes (Rethink Construction, construction materials); Grooters Book 1,
   Part 14. CON-03 already covers hempcrete in buildings, so this page focuses on the crop, the mills and
-  the other uses. French hemp area: about 22,000 to 23,600 hectares depending on the source and year,
-  so the page says “more than 20,000 hectares”.
+  the other uses. The French hemp area (23,600 ha) and the expected near-doubling (44,000 ha by 2028,
+  from a prospective study) are figures given by InterChanvre, the French hemp association.
 ---

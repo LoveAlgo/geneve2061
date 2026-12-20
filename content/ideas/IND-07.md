@@ -25,11 +25,11 @@ vision: >-
   A dense network of workshops, small factories and shared fabrication labs produces furniture, clothes,
   tools, household goods and building materials close to where they are used. Designs travel freely around
   the world, but the products are made locally: the region ships ideas rather than containers. Materials
-  come from the region too: wood from the Jura and the Salève, hemp (IND-06), stone, earth, and everything
-  that can be reused. Only what cannot sensibly be made here, such as certain metals, medicines or electronic
-  parts, is imported. With far fewer goods to move, warehouses have shrunk, and the few delivery vans
-  that Verity sees in 2061 glide silently through the streets. People who move to Geneva bring their skills
-  rather than their furniture.
+  come from the region too: wood from the Jura and the Alps, hemp (IND-06), stone, earth, and everything
+  that can be reused. Only what cannot sensibly be made here, such as certain metals or electronic parts,
+  is imported. With far fewer goods to move, warehouses have shrunk, and the few delivery vans that Verity
+  sees in 2061 glide silently through the streets. People who move to Geneva bring their skills rather
+  than their furniture.
 quote_text: >-
   It looked like the only cars around — and there were very few of them — were delivery vans, and all
   of them seemed to be silently powered by electricity.

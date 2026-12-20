@@ -86,7 +86,7 @@ questions:
 view: |-
   Planned obsolescence is good neither for your budget nor for the environment, only for shareholders. If the companies of the future no longer need to make a profit, they have no reason to build products that break, and can instead focus on making the best products possible.
 
-  Companies like Buy Me Once already look for products that last a lifetime: yes, there are pots and pans with lifetime guarantees. Luxury items tend to last longer too. My Mont-Blanc pen has been with me almost every day for more than ten years, and my Swiss watch for more than twenty. One good tool can also replace many: a single dented Victorinox kitchen knife covers almost all my cooking needs.
+  Companies like Buy Me Once already look for products that last a lifetime: yes, there are pots and pans with lifetime guarantees. Luxury items tend to last longer too. My Mont-Blanc pen has been with me for more than fifteen years, and my Maurice Lacroix watch for more than twenty-five. One good tool can also replace many: a single dented Victorinox kitchen knife covers almost all my cooking needs.
 
   So aim to own only a few things that you truly need and love, and choose the ones with the longest guarantees. As at Splendour, the goal is timeless beauty.
 sensitive: false

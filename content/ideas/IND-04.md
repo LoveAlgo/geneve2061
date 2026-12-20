@@ -100,8 +100,6 @@ sensitive: false
 sources:
 - title: 'World Gold Council: how much gold has been mined?'
   url: https://www.gold.org/about-gold/gold-supply/gold-mining/how-much-gold
-- title: 'World Gold Council: above-ground stocks'
-  url: https://www.gold.org/goldhub/data/above-ground-stocks
 - title: 'Mining.com: global gold demand hits record high in 2025, WGC says (2026)'
   url: https://www.mining.com/web/global-gold-demand-hits-record-high-in-2025-wgc-says
 - title: 'swissinfo.ch: US tariff negotiations reaffirm Switzerland’s role as a gold hub'

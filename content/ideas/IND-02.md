@@ -123,7 +123,11 @@ sources:
     https://www.geneve.ch/themes/durabilite/zone-industrielle-charmilles/savoir-faire-artisanaux
 - title: >-
     French Directorate General for Enterprise: the Entreprise du patrimoine vivant label (in French)
-  url: https://www.entreprises.gouv.fr/fr/mot-cle/entreprise-du-patrimoine-vivant
+  url: https://www.entreprises.gouv.fr/le-label-entreprise-du-patrimoine-vivant-epv
+- title: >-
+    French Directorate General for Enterprise: study on the Entreprises du patrimoine vivant, 2026 (in
+    French)
+  url: https://www.entreprises.gouv.fr/la-dge/actualites/etude-annuelle-2026-label-epv
 - title: >-
     Prefecture of Occitanie: 26 new companies labelled Entreprises du patrimoine vivant, June 2025 (in
     French)

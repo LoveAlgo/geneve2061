@@ -50,8 +50,8 @@ today_detail: >-
 today_source: Federal Statistical Office and SECO (2026); Canton of Geneva; Public Eye (2023)
 today_facts:
 - >-
-  The University of Geneva offers a Master in commodity trading, developed with the industry association
-  SUISSENÉGOCE.
+  The University of Geneva trains commodity traders in a master’s programme and, since 2008, in an executive
+  diploma created with the industry association SUISSENÉGOCE.
 - >-
   A world organisation with coordination centres for communities is described in INT-06.
 precedents:
@@ -115,8 +115,11 @@ sources:
 - title: 'Public Eye: Goodbye Geneva? Dubai becomes new hub for Russian oil trading (2023)'
   url: >-
     https://www.publiceye.ch/en/media-corner/press-releases/detail/goodbye-geneva-dubai-becomes-new-hub-for-russian-oil-trading
-- title: 'University of Geneva: Master in commodity trading (PDF, in French)'
-  url: https://www.unige.ch/gsem/index.php/download_file/view/9216/1800
+- title: 'University of Geneva: Master of Science in Commodity Trading'
+  url: https://www.unige.ch/gsem/en/programs/masters/commodity-trading
+- title: >-
+    University of Geneva: executive programmes in commodity trading, with SUISSENÉGOCE
+  url: https://unige.ch/gsem/cours/commoditytrading
 - title: 'EITI: the International Secretariat'
   url: https://eiti.org/about/secretariat
 - title: 'EITI: countries implementing the EITI Standard'
