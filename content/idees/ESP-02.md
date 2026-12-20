@@ -32,7 +32,9 @@ today_detail: >-
   (« tous ») ou scienco (« science »). L’ido, un espéranto réformé de 1907, n’utilise déjà l’accusatif
   que lorsque le complément d’objet précède le sujet. Depuis 1879, des dizaines d’autres langues internationales
   ont été proposées. Voici les principales, pour que chacun puisse les découvrir.
-today_source: Wikipédia ; sites de Globasa et de Pandunia
+today_source: >-
+  Wikipédia ; sites de Globasa et de Pandunia ; ICIP ; Bibliothèque nationale suisse ; Bibliothèque du
+  Congrès ; UNESCO
 today_facts:
 - >-
   La famille de l’espéranto : l’espéranto (1887) ; l’ido (1907), un espéranto réformé ; le novial (1928),
@@ -54,10 +56,34 @@ today_facts:
   le kotava (1978), conçu pour être culturellement neutre ; le toki pona (2001), qui ne compte qu’environ
   130 mots ; et le lojban, une langue logique conçue pour éviter toute ambiguïté.
 - >-
+  Genève a été la première capitale du mouvement espérantiste. L’Association universelle d’espéranto y
+  a été fondée en 1908, et après la Première Guerre mondiale, la Société des Nations s’est intéressée
+  de près à la langue : son secrétaire général adjoint, Nitobe Inazō, a assisté au Congrès mondial d’espéranto
+  de Prague en 1921 comme délégué officiel de la SDN, la SDN a parrainé une conférence internationale
+  sur l’espéranto à Genève en avril 1922, et sa troisième Assemblée a adopté un rapport intitulé « L’espéranto
+  comme langue auxiliaire internationale ». Un groupe de délégations, dont le Japon, l’Inde, la Perse,
+  la Pologne, la Roumanie et l’Afrique du Sud, voulait que la SDN recommande de l’enseigner dans les écoles,
+  mais la France a mis son veto.
+- >-
+  L’ONU a été sollicitée à maintes reprises en faveur de l’espéranto. Une première pétition, signée par
+  des centaines de milliers de personnes, est parvenue à l’ONU vers 1950 et a été transmise à l’UNESCO,
+  qui a reconnu en 1954 les résultats de l’espéranto dans les échanges internationaux et, en 1985, a invité
+  ses États membres à introduire l’espéranto dans leurs écoles. En 1966, l’Association universelle d’espéranto
+  a remis à l’ONU une deuxième pétition, signée par près d’un million de personnes, lui demandant de résoudre
+  le problème des langues en soutenant l’espéranto.
+- >-
   D’autres approches : le Basic English (1930), un anglais simplifié de 850 mots ; l’interslave (2006),
   compris sans étude par les locuteurs de la plupart des langues slaves ; et le lincos (1960), une langue
   conçue par le mathématicien néerlandais Hans Freudenthal pour communiquer avec une intelligence extraterrestre.
 precedents:
+- place: Genève (Suisse)
+  text: >-
+    est la ville où Hector Hodler, fils du peintre Ferdinand Hodler, a cofondé l’Association universelle
+    d’espéranto en 1908. Pendant la Première Guerre mondiale, depuis son bureau de Genève, en pays neutre,
+    et avec la Croix-Rouge internationale, ses bénévoles ont acheminé chaque jour des centaines de lettres
+    entre des habitants de pays ennemis, retrouvé des personnes disparues et aidé des prisonniers de guerre.
+    Selon une estimation, ces services ont dépassé 100 000 par an.
+  source_needed: false
 - place: Herzberg am Harz (Allemagne)
   text: >-
     se présente comme la « ville de l’espéranto » depuis que son conseil municipal a adopté ce nom en
@@ -141,7 +167,32 @@ sources:
   url: https://en.wikipedia.org/wiki/Herzberg_am_Harz
 - title: 'Wikipédia : comparaison entre l’ido et l’interlingua (en anglais)'
   url: https://en.wikipedia.org/wiki/Comparison_between_Ido_and_Interlingua
+- title: >-
+    ICIP : les pacifistes pendant la Première Guerre mondiale, l’internationalisme pratique de l’espéranto
+    (en anglais)
+  url: https://www.icip.cat/perlapau/en/?p=6310
+- title: 'Bibliothèque nationale suisse : l’espéranto en Suisse (en anglais)'
+  url: https://www.nb.admin.ch/snl/en/home/recherche/r-monat/esperanto.html
+- title: '1914-1918-Online : Esperanto (Malte König) (en anglais)'
+  url: https://encyclopedia.1914-1918-online.net/article/esperanto/
+- title: >-
+    Bibliothèque du Congrès : conférence internationale sur l’usage de l’espéranto, Genève, 1922 (en anglais)
+  url: https://www.loc.gov/item/2021670575
+- title: >-
+    Société des Nations : l’espéranto comme langue auxiliaire internationale, rapport adopté par la troisième
+    Assemblée (1922) (en anglais)
+  url: >-
+    https://archive.org/download/esperantoasinter00leagrich/esperantoasinter00leagrich_bw.pdf
+- title: >-
+    Evening Post : la conférence espérantiste de Prague, le Dr Nitobe pour la Société des Nations (1921)
+    (en anglais)
+  url: https://paperspast.natlib.govt.nz/newspapers/EP19210811.2.43
+- title: 'Wikipédia : Montevideo Resolution (en anglais)'
+  url: https://en.wikipedia.org/wiki/Montevideo_Resolution
+- title: 'Don Harlow : The Esperanto Book, chapitre 7 (les pétitions à l’ONU) (en anglais)'
+  url: http://literaturo.org/HARLOW-Don/Esperanto/EBook/chap07.html
 notes: >-
   Traduction de SPA-02. Citation du Livre 2 traduite par Claude. Noms de langues en minuscules, selon
-  l’usage français (l’espéranto, l’ido…), sauf Basic English.
+  l’usage français (l’espéranto, l’ido…), sauf Basic English. Histoire genevoise ajoutée le 20 décembre
+  2026 (voir les notes de SPA-02).
 ---

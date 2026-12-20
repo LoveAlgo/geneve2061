@@ -43,7 +43,8 @@ today_detail: >-
   from 1907, already uses the accusative only when the object comes before the subject. Since 1879, dozens
   of other international languages have been proposed. Here are the main ones, so that readers can look
   them up.
-today_source: Wikipedia; Globasa and Pandunia websites
+today_source: >-
+  Wikipedia; Globasa and Pandunia websites; ICIP; Swiss National Library; Library of Congress; UNESCO
 today_facts:
 - >-
   The Esperanto family: Esperanto (1887); Ido (1907), a reformed Esperanto; Novial (1928), by the Danish
@@ -64,10 +65,33 @@ today_facts:
   neutral; Toki Pona (2001), with only about 130 words; and Lojban, a logical language built to avoid
   ambiguity.
 - >-
+  Geneva was the first capital of the Esperanto movement. The Universal Esperanto Association was founded
+  there in 1908, and after the First World War, the League of Nations took a close interest in the language:
+  its Under-Secretary-General, Nitobe Inazō, attended the 1921 World Esperanto Congress in Prague as the
+  League’s official delegate, the League sponsored an international conference on Esperanto in Geneva
+  in April 1922, and its Third Assembly adopted a report on “Esperanto as an International Auxiliary Language”.
+  A group of delegations, including Japan, India, Persia, Poland, Romania and South Africa, wanted the
+  League to recommend teaching it in schools, but France vetoed the proposals.
+- >-
+  The United Nations has been asked again and again to support Esperanto. A first petition, signed by
+  hundreds of thousands of people, reached the U.N. around 1950 and was passed on to UNESCO, which recognised
+  Esperanto’s results in international exchange in 1954 and, in 1985, invited its member states to bring
+  Esperanto into their schools. In 1966, the Universal Esperanto Association presented the U.N. with a
+  second petition, signed by nearly a million people, asking it to solve the language problem by supporting
+  Esperanto.
+- >-
   Other approaches: Basic English (1930), a simplified English of 850 words; Interslavic (2006), understood
   by speakers of most Slavic languages without study; and Lincos (1960), a language designed by the Dutch
   mathematician Hans Freudenthal to communicate with extraterrestrial intelligence.
 precedents:
+- place: Geneva (Switzerland)
+  text: >-
+    is where Hector Hodler, son of the painter Ferdinand Hodler, co-founded the Universal Esperanto Association
+    in 1908. During the First World War, from its office in neutral Geneva and with the International
+    Red Cross, its volunteers forwarded hundreds of letters every day between people in enemy countries,
+    traced missing persons and helped prisoners of war. One estimate puts these services at over 100,000
+    a year.
+  source_needed: false
 - place: Herzberg am Harz (Germany)
   text: >-
     has called itself the “Esperanto city” since its council voted for the name in 2006. Its street signs
@@ -153,9 +177,35 @@ sources:
   url: https://en.wikipedia.org/wiki/Herzberg_am_Harz
 - title: 'Wikipedia: Comparison between Ido and Interlingua'
   url: https://en.wikipedia.org/wiki/Comparison_between_Ido_and_Interlingua
+- title: >-
+    ICIP: Pacifists during the First World War, the practical internationalism of Esperanto
+  url: https://www.icip.cat/perlapau/en/?p=6310
+- title: 'Swiss National Library: Esperanto in Switzerland'
+  url: https://www.nb.admin.ch/snl/en/home/recherche/r-monat/esperanto.html
+- title: '1914-1918-Online: Esperanto (Malte König)'
+  url: https://encyclopedia.1914-1918-online.net/article/esperanto/
+- title: >-
+    Library of Congress: International Conference Regarding the Use of Esperanto, Geneva, 1922
+  url: https://www.loc.gov/item/2021670575
+- title: >-
+    League of Nations: Esperanto as an International Auxiliary Language, report adopted by the Third Assembly
+    (1922)
+  url: >-
+    https://archive.org/download/esperantoasinter00leagrich/esperantoasinter00leagrich_bw.pdf
+- title: >-
+    Evening Post: Esperanto conference at Prague, Dr Nitobe for the League of Nations (1921)
+  url: https://paperspast.natlib.govt.nz/newspapers/EP19210811.2.43
+- title: 'Wikipedia: Montevideo Resolution'
+  url: https://en.wikipedia.org/wiki/Montevideo_Resolution
+- title: 'Don Harlow: The Esperanto Book, chapter 7 (petitions to the United Nations)'
+  url: http://literaturo.org/HARLOW-Don/Esperanto/EBook/chap07.html
 notes: >-
   Background: Henrik’s message of 19 December 2026 (simplified Esperanto without the accusative and without
   words like ĉiuj or scienco; translation technology versus a bonding neutral language); Book 2, Part
   23 “Marstone”. Years: Volapük 1879, Basic English 1930 and Lojban are from general knowledge. Globasa
-  has very few speakers (about 15 in 2025, according to FrathWiki).
+  has very few speakers (about 15 in 2025, according to FrathWiki). Geneva history added on 20 December
+  2026 at Henrik’s request. Not confirmed: that diplomats at the League of Nations spoke Esperanto among
+  themselves (sources show supporters, such as Nitobe, not regular use), and that letters went specifically
+  between Germany and France (sources say between enemy countries). Figures for the petitions vary between
+  sources, hence the rounded wording.
 ---
