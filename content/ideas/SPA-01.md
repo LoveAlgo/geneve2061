@@ -39,18 +39,32 @@ today_detail: >-
   In 1971 he learned that the Ontario Crippled Children’s Centre in Toronto had been using his symbols
   since 1965 to teach children with cerebral palsy to communicate. Today, Blissymbolics Communication
   International, based in Canada, maintains the language for this use, with affiliates in many countries.
-today_source: Wikipedia (Blissymbols, Charles K. Bliss); Unicode proposals N1866 and N5228
+  Its authorised vocabulary has grown to 6,556 symbols in 2026. Unlike most picture-based symbol sets,
+  Bliss can also express abstract ideas, such as feelings, thoughts or time, because its words are built
+  by combining about a hundred basic symbols.
+today_source: >-
+  Wikipedia (Blissymbols, Charles K. Bliss); Blissymbolics Communication International (2026); Unicode
+  proposals N1866 and N5228
 today_facts:
 - >-
   A detailed proposal to add Blissymbols to Unicode, the standard that lets every computer display every
   script, has been submitted to the international standards committee, so that Bliss could one day be
   typed as easily as Latin or Chinese.
+- >-
+  In Sweden, Bliss Online (blissonline.se) offers online tools for writing with Bliss Symbols. Some of
+  its features are only available by subscription.
 precedents:
 - place: Toronto (Canada)
   text: >-
     is where a team at the Ontario Crippled Children’s Centre, now Holland Bloorview Kids Rehabilitation
     Hospital, began using Bliss Symbols with nonspeaking children in the 1960s and early 1970s, which
     gave the language a second life.
+  source_needed: false
+- place: Växjö (Sweden)
+  text: >-
+    is where Blissary is being built: a free online home for Bliss, with a dictionary that can be searched
+    by text or by the shape of a symbol, a tool to compose new Bliss words, learning games, and the writings
+    of Charles Bliss.
   source_needed: false
 patterns: []
 path:
@@ -97,9 +111,19 @@ sources:
   url: https://www.unicode.org/wg2/docs/n5228-blissymbols.pdf
 - title: 'Babbel Magazine: the story of Blissymbolics'
   url: https://www.babbel.com/en/magazine/what-is-blissymbolics
+- title: 'Blissymbolics Communication International: BCI Authorized Vocabulary 2026'
+  url: https://blissymbolics.org/index.php/bci-av-2026
+- title: 'EduTech Wiki (University of Geneva): Blissymbols'
+  url: https://edutechwiki.unige.ch/en/Blissymbols
+- title: Blissary
+  url: https://blissary.com
+- title: Bliss Online (Sweden)
+  url: https://blissonline.se
 notes: >-
   Background: Henrik’s message of 19 December 2026 (Bliss as clear, non-misleading written language for
   space); Book 2, Part 23 “Marstone” (Bliss on Mars) and the Charles Bliss history hack in Book 2. Unicode
   status should be checked before publishing: N5228 is a proposal, not yet an encoded block as far as
-  I could see.
+  I could see. Blissary (Växjö) and Bliss Online added at Henrik’s request (20 December 2026); Henrik
+  knows the person building Blissary. Henrik’s figure of “over 5,000 words” is updated to BCI’s 2026 count
+  of 6,556 symbols.
 ---

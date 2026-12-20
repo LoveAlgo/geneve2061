@@ -2,7 +2,7 @@
 id: SPA-09
 title: Geneva, cradle of exoplanets
 theme: SPA
-readiness: eng
+readiness: front
 status: ready
 summary: >-
   Today, Geneva is proud to have discovered the first planet around another sun, in 1995. In 2061, Geneva’s
@@ -26,7 +26,9 @@ vision: >-
   a public atlas of the most promising worlds: planets with a gravity close to Earth’s, liquid water,
   a breathable or adaptable atmosphere, and days and nights that humans could live with. Some of them
   are tidally locked, with one side always facing their sun, like the planet Dewal in Grooters, and researchers
-  study how people could live in the twilight between day and night. Every Genevan child visits the Observatory
+  study how people could live in the twilight between day and night. Alongside the telescopes, a small
+  part of the research tries unconventional methods that were once taboo, such as working with clairvoyant
+  people, and tests them as rigorously as any other method. Every Genevan child visits the Observatory
   at least once, and looks up at the night sky knowing that the first of these worlds was found here.
 quote_text: >-
   Unlike your planet Earth, Dewal does not rotate on itself, it only rotates around our sun, Orangia.
@@ -79,10 +81,15 @@ questions:
   What gravity, light and climate does the human body need to stay healthy for a whole life?
 - >-
   How can Geneva share the joy of these discoveries with everyone, not only with scientists?
+- >-
+  How could unconventional methods, such as clairvoyance, be tested fairly, so that both believers and
+  sceptics accept the results?
 view: |-
   Geneva scientists have discovered many exoplanets, and some of their recent finds remind me of the planet Dewal, which I imagined in the Flirtown chapter of Book 1: a planet that does not rotate on itself in relation to its sun.
 
   That research is going to be crucial, so that we can identify good places to settle. Mars, for example, does not feel optimal, given its low gravity and barren lands. There must be other planets that would fit humans better.
+
+  Finding exoplanets is part of regular research today. But for serious breakthroughs, we may need taboo research methods to get faster results, for example by involving clairvoyant people in the research (see Researching taboo topics in the Research theme).
 sensitive: false
 sources:
 - title: >-
@@ -115,5 +122,6 @@ notes: >-
   Background: Henrik’s message of 19 December 2026 (Geneva exoplanets; non-rotating planet like Dewal;
   Mars not optimal); Book 1, Part 11 “Flirtown” (Dewal and its sun Orangia). Links with NAT-04 (night
   sky) and INT-10. The Geneva instruments on the ELT (2030 milestone) are an assumption to check: ANDES/HIRES
-  involves Geneva, but the timing should be verified.
+  involves Geneva, but the timing should be verified. Moved to Research frontier on 20 December 2026,
+  because breakthroughs may need taboo methods such as clairvoyance (link with RES-06).
 ---

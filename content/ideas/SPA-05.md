@@ -2,7 +2,7 @@
 id: SPA-05
 title: Test towns on Earth, healthy towns in space
 theme: SPA
-readiness: eng
+readiness: front
 status: ready
 summary: >-
   Today, plans for settlements on Mars are mostly engineering drawings of domes and habitats. In 2061,
@@ -54,6 +54,18 @@ precedents:
     was planned from its inception, following the 1912 design by the Chicago architects Walter Burley
     Griffin and Marion Mahony Griffin, who based their plan on the natural landscape of the site. Successive
     governments have kept many of its fundamental design elements.
+  source_needed: false
+- place: England (United Kingdom)
+  text: >-
+    ran the Healthy New Towns programme from 2016 to 2019: the NHS chose ten demonstrator sites from over
+    100 applicants to explore how new developments could create healthier, connected communities. But
+    they were mostly extensions of existing towns, and long-term health results are still being studied.
+  source_needed: false
+- place: Masdar City, Abu Dhabi (United Arab Emirates)
+  text: >-
+    was announced in 2006 as a carbon-neutral, zero-waste city to be built from the ground up in the desert.
+    The financial crisis and practical lessons led its planners to scale back the original goals, and
+    only part of it has been built. It was a test of clean technology, not of how people live and feel.
   source_needed: false
 - place: Oracle, Arizona (United States)
   text: >-
@@ -134,10 +146,24 @@ sources:
     https://www.naa.gov.au/help-your-research/fact-sheets/walter-burley-griffin-and-design-canberra
 - title: 'Parliament of Australia: Canberra, a planned capital city'
   url: https://aphref.aph.gov.au/house/committee/ncet/natcapauth/report/chapter2.pdf
+- title: 'NHS England: Healthy New Towns'
+  url: https://www.england.nhs.uk/ourwork/innovation/healthy-new-towns/
+- title: 'The King’s Fund: the legacy of the Healthy New Towns programme'
+  url: >-
+    https://www.kingsfund.org.uk/insight-and-analysis/blogs/healthy-new-towns-legacy-innovation-programme
+- title: >-
+    Griffiths and Sovacool: Rethinking the future low-carbon city, the making of Masdar City (2020)
+  url: >-
+    https://khazna.ku.ac.ae/en/publications/rethinking-the-future-low-carbon-city-carbon-neutrality-green-des/
+- title: 'Fast Company: the second life of Masdar, the green utopia that wasn’t'
+  url: >-
+    https://www.fastcompany.com/3064273/the-second-life-of-masdar-the-green-utopia-that-wasnt
 notes: >-
   Background: Henrik’s message of 19 December 2026 (test towns from scratch, A Pattern Language, Australia;
   healthy settlements; Mars not optimal); Book 2, Part 23 “Marstone” (biodomes, bees, planning without
   speculation). Merged from two proposed ideas (test towns and healthy habitats) at Henrik’s request.
   The “rival groups” in Biosphere 2 come from crew accounts and press reports; pattern summaries are written
-  from general knowledge of the book and should be checked against Henrik’s copy.
+  from general knowledge of the book and should be checked against Henrik’s copy. Moved to Research frontier
+  on 20 December 2026: no new town has yet been built from scratch as a research project on health and
+  wellbeing.
 ---

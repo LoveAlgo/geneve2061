@@ -25,7 +25,7 @@ vision: >-
   CERN and the universities, explores ideas that once belonged only to science fiction: propulsion without
   propellant, gravity control, warping space, and ways around the speed of light. Most of these ideas
   will fail, and researchers are proud to say so, because each failure narrows the search. The first quiet,
-  safe craft that rise without explosive fuel are being tested, in the spirit of Ei in the Sky in Grooters.
+  safe craft that rises without explosive fuel is being tested, in the spirit of Ei in the Sky in Grooters.
   And young physicists dream of the day when we can travel at the speed of thought.
 quote_text: >-
   Finally, the last thing that needs to happen is to think outside the box when it comes to space technology.
