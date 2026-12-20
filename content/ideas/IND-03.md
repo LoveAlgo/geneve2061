@@ -31,8 +31,7 @@ vision: >-
   space is chosen by the people who use it, by consent, and every neighbourhood keeps scent-free places
   for those who prefer them. Nearly all fragrances are natural: perfume plants are grown in the Grand
   Genève, distilled in the region and blended by Geneva’s perfumers, whose art is taught to anyone who
-  wants to learn it. Scents are never used to push people to buy, just as there is no advertising in public
-  space.
+  wants to learn it.
 quote_text: The smells were intense and varied. Verity enjoyed every moment of it.
 quote_cite: Grooters Book 1, Part 16 “2061”
 today_headline: >-
@@ -102,8 +101,8 @@ questions:
 - >-
   How can the people who share a space agree on its scent, and how can those who prefer none be protected?
 - >-
-  Where is the line between beautifying a place with scent and manipulating people, as scent marketing
-  does today?
+  Which places suit a scent, such as a clothes or furniture shop, and which are better left neutral, such
+  as a food shop?
 - >-
   Can natural ingredients meet demand without taking too much land or overusing rare plants?
 view: |-
