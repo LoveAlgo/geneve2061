@@ -30,7 +30,7 @@ vision: >-
   and communities share up-to-date information on harvests, stocks and needs. In a crisis, it helps resources
   reach the places that need them most, instead of the highest bidder. Former traders, analysts, shipping
   specialists and trade bankers have brought their knowledge of the world’s flows to this work, or found
-  new occupations (IND-03). Geneva has kept its know-how, but now uses it to serve rather than to profit.
+  new occupations (WOR-09). Geneva has kept its know-how, but now uses it to serve rather than to profit.
 quote_text: >-
   I wish more people would understand how magnificent a world they could build if they started to share
   their cards more efficiently instead of hoarding them, consciously or unconsciously.

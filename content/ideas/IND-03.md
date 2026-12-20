@@ -1,143 +1,153 @@
 ---
 id: IND-03
-title: A personal path for every job that disappears
+title: Scents that decorate time
 theme: IND
-readiness: done
+readiness: will
 status: ready
 summary: >-
-  Today, AI is starting to replace office work, and employment services mostly try to fill the vacancies
-  of their own canton. In 2061, every person whose job disappears gets a personal path to a new occupation,
-  built on their aptitudes and wishes, with opportunities searched for in Geneva and far beyond.
+  Today, Geneva is a world capital of flavours and fragrances, yet most places in the city smell of nothing
+  in particular, and much of the industry’s work goes into scenting cleaning products and processed food.
+  In 2061, scent is an art like music: natural fragrances, many grown in the Grand Genève, are composed
+  for the right place at the right time, with the consent of the people who share the space.
 also_relevant:
-- WOR
-- EDU
-- INT
-- ECO
+- BEA
+- NAT
+- HEA
+- CON
 - GOV
 needs:
-- Purpose
-- Learning
+- Beauty
+- Joy
+- Harmony
+- Air
 - Choice
-- Safety
-- Growth
 vision: >-
-  In 2061, losing a job is no longer a drama in Geneva. When AI or robots take over a task, the people
-  who did it are offered a personal transition: an income for the time it takes, long conversations with
-  a counsellor, a day of aptitude testing (WOR-04), and time to learn something new. The search starts
-  with the person, not with a list of vacancies. What is this person naturally good at, what do they love,
-  and where would they thrive? Through the Universal Placement Coordination (INT-08), the answer can be
-  found anywhere: in a Geneva workshop, in a village of the Grand Genève, or in a community on another
-  continent that needs exactly these skills. Companies that automate jobs pay into the transition fund,
-  so the gains of AI are shared with the people it replaces. Many choose crafts (IND-02), care, farming,
-  research or teaching; some move to a place that suits them better. No two paths are the same.
-quote_text: >-
-  Career advisory programs were introduced to help unhappy people find their mission in life. And upskilling
-  initiatives supported people who wanted to change careers.
+  In 2061, Geneva has learnt to decorate time with scents, as it decorates space with architecture and
+  art. Streets and parks are planted with fragrant trees and flowers, linden, roses, lavender, jasmine
+  and honeysuckle, chosen so that each season has its own scent. Buildings smell of the natural materials
+  they are made of, wood, earth and stone, and bakeries, markets and gardens are part of the city’s scent
+  map. Where people want more, perfumers compose scents for a place or a moment, a library, a concert
+  hall, a wedding or a festival, much as composers write music for an occasion. The scent of a shared
+  space is chosen by the people who use it, by consent, and every neighbourhood keeps scent-free places
+  for those who prefer them. Nearly all fragrances are natural: perfume plants are grown in the Grand
+  Genève, distilled in the region and blended by Geneva’s perfumers, whose art is taught to anyone who
+  wants to learn it. Scents are never used to push people to buy, just as there is no advertising in public
+  space.
+quote_text: The smells were intense and varied. Verity enjoyed every moment of it.
 quote_cite: Grooters Book 1, Part 16 “2061”
 today_headline: >-
-  Since late 2022, generative AI explains about half of the rise in unemployment in Switzerland’s private
-  sector
+  Companies born in Geneva hold about 30% of the world market for flavours and fragrances
 today_detail: >-
-  A study by the University of Zurich and the KOF Swiss Economic Institute, published in December 2026,
-  found that registered unemployment in Switzerland has risen by about 40% since ChatGPT was launched
-  in November 2022. In the eleven sectors studied, the unemployment rate rose from 3.7% to 5.2%, and the
-  researchers attribute 0.8 percentage points of that rise to generative AI. The number of unemployed
-  university graduates more than doubled, and that of unemployed software developers nearly quadrupled;
-  people in AI-exposed jobs are laid off more often and find new work more slowly. According to the Jobs.ch
-  AI Report 2026, job offers for career starters in 2025 were almost a third below their level before
-  AI. In Geneva, the unemployment rate was 5.2% in August 2026, one of the highest in Switzerland.
-today_source: >-
-  University of Zurich and KOF ETH Zurich (2026); Jobs.ch (2026); Geneva Cantonal Statistics Office (2026)
+  According to the canton, some 400 flavour and fragrance companies work in Geneva and its surroundings,
+  the sector employs about 10,000 highly qualified specialists in the canton, about 11% of Geneva’s industrial
+  jobs, and its exports reach CHF 2.4 billion. About forty of the world’s roughly 1,000 perfumers, often
+  called “noses”, work in Geneva. The two world leaders were both founded in 1895: Firmenich, now dsm-firmenich,
+  and Givaudan, which moved to Vernier in 1898 and whose perfumery school, opened in 1946, has trained
+  a third of the world’s creative perfumers. Most of their work, however, goes into flavours and fragrances
+  for everyday consumer products, and the industry grew on synthetic ingredients from the 19th century
+  onwards.
+today_source: Canton of Geneva; House of Switzerland
 today_facts:
 - >-
-  Not everyone agrees: in July 2026, economiesuisse cited a study showing that companies using AI intensively
-  hire more people, including young people starting their careers.
+  Scents are not pleasant for everyone: in surveys in the United States, Australia, the United Kingdom
+  and Sweden, about a third of adults report health problems, such as migraines or breathing difficulties,
+  from fragranced products, and a majority would prefer fragrance-free workplaces, hotels and health care
+  facilities.
 - >-
-  Aptitude testing is described in WOR-04, and a world body that helps people find work and a place to
-  live in INT-08.
+  The flavour and fragrance industry makes up about 12% of Geneva’s exports, alongside watchmaking and
+  commodity trading.
 precedents:
-- place: Singapore
+- place: Grasse (France)
   text: >-
-    announced SkillsFuture in 2015. Every citizen aged 25 and over received a SkillsFuture Credit of 500
-    Singapore dollars to spend on courses of their own choice, and since May 2024 everyone aged 40 and
-    over receives a further 4,000 dollars for a substantial career change. The credits do not expire.
+    has had its perfume skills on UNESCO’s list of the intangible cultural heritage of humanity since
+    2018. The inscription covers three skills practised in the Pays de Grasse since at least the 16th
+    century: growing perfume plants, knowing and processing natural raw materials, and the art of composing
+    perfume. Growers, distillers and perfumers worked together on the application to keep these skills,
+    and the flower fields, alive.
   source_needed: false
-- place: Sweden
+- place: Japan
   text: >-
-    has had job security councils since 1974. Employers pay into them, and when someone is laid off, the
-    council steps in at once with personal counselling, skills assessment, financial support and training.
-    A reform in 2022 extended transition support to most workers. Sweden is among the OECD countries most
-    successful at helping laid-off workers find new jobs; unions accept restructuring because they know
-    their members will be supported.
+    selected 100 “fragrant landscapes” in 2001, chosen by its Ministry of the Environment from 600 nominations.
+    They include natural scents, such as flowers, forests, sea breezes and hot springs, as well as the
+    scents of local crafts and products, such as incense, ink, tea, soy sauce and the old bookshops of
+    Kanda in Tokyo. The aim was to draw attention to pleasant smells rather than only fighting bad ones,
+    and to encourage local people to protect the places and traditions behind them.
   source_needed: false
 path:
 - year: '2028'
   text: >-
-    Geneva pilots a personal transition service for people whose jobs are replaced by AI, combining aptitude
-    testing, counselling and a training budget.
+    Geneva’s flavour and fragrance companies, its art and design school and the canton open a public scent
+    studio, where anyone can learn to compose scents.
 - year: '2030'
-  text: Companies that automate jobs in Geneva pay into a cantonal transition fund.
+  text: >-
+    The canton and the communes start planting fragrant trees and flowers in streets and parks, with a
+    seasonal scent plan for each neighbourhood.
 - year: '2035'
   text: >-
-    Geneva’s employment office searches for opportunities across the Grand Genève and with partner regions
-    abroad, not only in the canton.
+    The first public buildings choose their scents by consent of their users, and every neighbourhood
+    keeps scent-free places.
+- year: '2040'
+  text: >-
+    Perfume plants are grown and distilled in the Grand Genève, and most fragrances used in Geneva are
+    natural.
 - year: '2061'
   text: >-
-    Every person whose job disappears finds a new occupation that suits them, in Geneva or elsewhere.
+    Scent is recognised as an art in Geneva, like music, and the city is known around the world for how
+    good it smells.
 levers:
-- Law
-- Investment
 - Culture
+- Investment
+- Technology
 questions:
-- 'Who should pay for transitions: the companies that automate, the state, or both?'
-- How can people be helped to move far away without being pushed to leave?
-- How can aptitude results open doors without becoming labels?
+- >-
+  How can the people who share a space agree on its scent, and how can those who prefer none be protected?
+- >-
+  Where is the line between beautifying a place with scent and manipulating people, as scent marketing
+  does today?
+- >-
+  Can natural ingredients meet demand without taking too much land or overusing rare plants?
 view: |-
-  When millions of people lost their jobs in the 1930s, the United States created large public work programmes. That was a bulk solution for its time. In the coming decades, solutions can be much more personal, because we now have the tools to understand each person’s aptitudes, history and wishes.
+  I once read that art is how we decorate space, and music how we decorate time. I think scents fall into the second category too: they unfold, change and fade, like a piece of music.
 
-  The problem with today’s recruitment and unemployment services is that they mostly look at their own job boxes, in their own city. They try to fit the person into a vacancy, instead of finding the occupation and the place where the person will thrive, which may be on the other side of the river or on the other side of the world. Organisations should adapt to each new person, not the other way round.
+  Scents are still a largely untapped way to make our world more beautiful. Most places are scent-neutral today, like most of today’s architecture. But it does not need to be like that. Nice scents lift our spirits; even freshly mowed grass smells great. The trick is to agree on scents that everyone who is in the space likes.
 
-  In the future, I believe we will no longer apply for a job: we will apply for a life, in a community where our basic needs, our relationships and a meaningful occupation fit together. The end of many office jobs is a chance to make that move.
+  I am convinced that scents will be much more natural in the future. But, as with music, blending them will remain an art: putting the right scent in the right place at the right time. With its perfumers, its research and its world-leading companies, Geneva is the ideal place to develop that art.
 sensitive: false
 sources:
+- title: 'Canton of Geneva: key sectors, flavours and fragrances (in French)'
+  url: https://www.ge.ch/document/38015/telecharger
 - title: >-
-    Allnews: AI contributes to rising unemployment in Switzerland, a study shows, 15 December 2026 (in
+    House of Switzerland: how Geneva became the Silicon Valley of fragrances and flavours
+  url: >-
+    https://houseofswitzerland.org/swissstories/society/how-geneva-became-silicon-valley-fragrances-and-flavours
+- title: 'Wikipedia: Givaudan'
+  url: https://en.wikipedia.org/wiki/Givaudan
+- title: >-
+    Steinemann (2019): International prevalence of fragrance sensitivity, Air Quality, Atmosphere & Health
+  url: https://link.springer.com/article/10.1007/s11869-019-00699-4
+- title: >-
+    Steinemann (2016): Health and societal effects from exposure to fragranced consumer products, Preventive
+    Medicine Reports
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5122698
+- title: 'UNESCO: the skills related to perfume in Pays de Grasse (2018)'
+  url: >-
+    https://ich.unesco.org/en/RL/the-skills-related-to-perfume-in-pays-de-grasse-the-cultivation-of-perfume-plants-the-knowledge-and-processing-of-natural-raw-materials-and-the-art-of-perfume-composition-01207
+- title: >-
+    French Ministry of Culture: the perfume skills of the Pays de Grasse recognised by UNESCO (2018, in
     French)
-  url: https://allnews.ch/node/162992
-- title: >-
-    swissinfo.ch: AI is transforming the Swiss labour market, entry-level jobs under pressure (2026)
   url: >-
-    https://www.swissinfo.ch/eng/ai-work/ai-is-transforming-the-swiss-labour-market-entry-level-jobs-under-pressure/91639009
+    https://www.culture.gouv.fr/presse/communiques-de-presse/Les-savoir-faire-lies-au-parfum-en-Pays-de-Grasse-reconnus-patrimoine-culturel-immateriel-de-l-humanite-par-l-UNESCO
 - title: >-
-    Geneva Cantonal Statistics Office: Reflets conjoncturels, September 2026 (in French)
+    The Japan Times: ministry compiles list of nation’s 100 best-smelling spots (2001)
   url: >-
-    https://statistique.ge.ch/statistique/tel/publications/2026/analyses/reflets/an-rc-2026-3.pdf
+    https://japantimes.co.jp/news/2001/10/31/national/ministry-compiles-list-of-nations-100-best-smelling-spots
 - title: >-
-    economiesuisse: AI destroys jobs? The myth is losing ground, 16 July 2026 (in French)
-  url: >-
-    https://backend-api.economiesuisse.ch/sites/default/files/archive/2026-07/LIA-dtruit-des-emplois-Le-mythe-a-du-plomb-dans-laile-fr.pdf
-- title: 'SkillsFuture Singapore: SkillsFuture Credit, 25 February 2015'
-  url: https://www.ssg.gov.sg/newsroom/skillsfuture-credit/
-- title: >-
-    Ministry of Education, Singapore: new SkillsFuture Level-Up Programme for mid-career workers (2024)
-  url: >-
-    https://www.moe.gov.sg/news/press-releases/20240304-new-skillsfuture-level-up-programme-to-boost-mid-career-upskilling-and-reskilling
-- title: 'Eurofound: job security councils in Sweden'
-  url: https://static.eurofound.europa.eu/covid19db/cases/SE-1974-43_2484.html
-- title: >-
-    Cedefop: Sweden introduces a major labour market reform to boost flexibility and security
-  url: >-
-    https://www.cedefop.europa.eu/en/news/sweden-introduces-major-labour-market-reform-boost-flexibility-and-security-including-career
-- title: >-
-    Government Executive / The Atlantic: what if getting laid off wasn’t something to be afraid of? (2017)
-  url: >-
-    https://www.govexec.com/management/2017/10/what-if-getting-laid-wasnt-something-be-afraid/142047
+    Ministry of the Environment of Japan: selection of the 100 fragrant landscapes (2001, in Japanese)
+  url: https://www.env.go.jp/press/2941.html
 notes: >-
-  Background: personal research notes (Rethink Jobs; Rethink Your Resume (CV)). As Henrik asked, the page
-  does not use the Civilian Conservation Corps as a model; the author’s view mentions the 1930s only as
-  a contrast. The OECD figure of over 85% re-employment within a year is reported by The Atlantic (2017),
-  so the page only says Sweden is among the most successful countries. A 2018 IFAU study of the blue-collar
-  councils found no clear effect on how long people stayed unemployed, so the page makes no causal claim.
-  The phrase “about half” in the headline follows the study: slightly more than half of the private-sector
-  rise since autumn 2022.
+  Background: Henrik’s own idea (December 2026); personal research notes (Rethink Food, on nice scents
+  as healthy emotional food; Rethink Gardens, on mowed grass); Grooters Book 1, Part 16. The saying about
+  decorating space and time is often attributed to Jean-Michel Basquiat, but its origin is uncertain,
+  so the page does not name an author. The canton’s key-sector sheet gives no publication date. The figure
+  of about a third of adults reporting health problems is the average of four national surveys (32.2%).
 ---
