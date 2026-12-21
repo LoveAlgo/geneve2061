@@ -109,6 +109,8 @@ sources:
 - title: 'Canton of Geneva: buy in bulk (in French)'
   url: >-
     https://www.ge.ch/dossier/reduisons-nos-dechets/reduire-nos-dechets-source/achetez-vrac
+- title: 'Canton of Geneva: achetezenvrac.ge.ch, buy in bulk (in French)'
+  url: https://achetezenvrac.ge.ch
 - title: 'Canton of Geneva: buy in bulk, forget the packaging, your questions (in French)'
   url: https://www.ge.ch/document/achetez-vrac-oubliez-emballage-vos-questions-faq
 - title: 'City of Geneva: good addresses to eat local (in French)'

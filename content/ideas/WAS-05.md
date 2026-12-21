@@ -123,6 +123,8 @@ sources:
   url: https://business.esa.int/projects/vunanexus
 - title: 'Spektrum der Wissenschaft: green energy from the toilet (in German)'
   url: https://www.spektrum.de/news/gruene-energie-aus-der-toilette/1664112
+- title: 'Orbital Systems: the circular shower (Sweden)'
+  url: https://www.orbital-systems.com
 - title: >-
     Hertel et al.: biogas and nutrients from blackwater, experiments for Hamburg’s Jenfelder Au district
     (2015)

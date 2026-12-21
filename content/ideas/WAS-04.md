@@ -20,13 +20,13 @@ needs:
 - Learning
 vision: >-
   In 2061, almost every Genevan composts. Houses with gardens compost in the backyard; apartment buildings
-  have composters in their courtyard or worm composters in the cellar, looked after by trained residents;
-  and every park and community garden has a neighbourhood composter where people meet. In the kitchen,
-  scraps go into a small bin with a lid and a carbon filter, so nothing smells. The compost feeds the
-  gardens, courtyards, roofs and fields inside the city (FOD-03), so the cycle closes close to where the
-  food is eaten. What cannot be composted on the spot, such as large quantities from restaurants, still
-  goes to the canton’s plant to make biogas and compost. And because far less food is wasted (FOD-05),
-  there is less to compost in the first place.
+  have composters in their courtyard, looked after by trained residents, and people without a garden keep
+  small worm composters on their balcony; and every park and community garden has a neighbourhood composter
+  where people meet. In the kitchen, scraps go into a small bin with a lid and a carbon filter, so nothing
+  smells. The compost feeds the gardens, courtyards, roofs and fields inside the city (FOD-03), so the
+  cycle closes close to where the food is eaten. What cannot be composted on the spot, such as large quantities
+  from restaurants, still goes to the canton’s plant to make biogas and compost. And because far less
+  food is wasted (FOD-05), there is less to compost in the first place.
 quote_text: >-
   She took a closer look at one of the vegetable stalls: the fruits and vegetables seemed unusually fresh,
   almost glowing, she had never seen anything like that.
@@ -60,6 +60,14 @@ precedents:
     automated bins weigh each household’s food waste and charge for it via an identity card. The country
     now recycles about 95% of its food waste, into fertiliser and animal feed.
   source_needed: false
+patterns:
+- number: '178'
+  name: Compost
+  text: >-
+    Alexander and his colleagues argue that city sewers and rubbish collection only seem to work well:
+    they carry away the nutrients in kitchen, garden and even toilet waste, and pollute rivers and lakes
+    along the way. Their answer is to compost this waste close to the house, so that it returns to the
+    garden as fertile soil.
 path:
 - year: '2028'
   text: >-
@@ -86,7 +94,7 @@ view: |-
 
   I like to think of the garden as an eternal recycling device for food: we feed it with compost from our food remains and garden scraps, the garden produces food for us, and the cycle continues. And once neighbours compost together, they also start to talk, share tips and trade the vegetables each has in abundance.
 
-  The smell is what puts most people off. In Australia I found a simple kitchen scrap bin with a lid that includes a carbon filter: the scraps don’t smell. Small solutions like this make a big difference.
+  The smell is what puts most people off. In Australia, the retail chain Kmart, among others, sells simple kitchen scrap bins with a lid that includes a carbon filter: the scraps don’t smell. Small solutions like this make a big difference.
 sensitive: false
 sources:
 - title: 'Canton of Geneva: composition of the Genevans’ bin, 2019 study (in French)'
@@ -115,8 +123,7 @@ sources:
   url: >-
     https://www.undp.org/sites/g/files/zskgke326/files/migration/seoul_policy_center/USPC-Policy-Brief-6-Food-Waste.pdf
 notes: >-
-  Background: personal research notes (Rethink Gardens); Grooters Book 1, Part 16. The Kmart link Henrik
-  shared no longer works properly (stale price data, no mention of the carbon filter), so the page describes
-  the bin without naming the brand. The 30% of organic waste still incinerated is the City of Geneva’s
-  figure, not the canton’s.
+  Background: personal research notes (Rethink Gardens); Grooters Book 1, Part 16. Kmart’s Australian
+  website cannot be reached from Europe, so the page names the chain without a link. The 30% of organic
+  waste still incinerated is the City of Geneva’s figure, not the canton’s.
 ---

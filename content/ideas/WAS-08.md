@@ -50,10 +50,14 @@ precedents:
 - place: Henderson Island (Pitcairn Islands)
   text: >-
     was cleaned in February 2024 by the crew of the Plastic Odyssey ship, a 40-metre floating laboratory
-    launched from Marseille in 2022. After a first expedition in 2019 had been unable to take its bags
-    across the coral reef, the team collected and sorted 9.3 tonnes of plastic, recycled 2.3 tonnes in
-    the ship’s workshop, and made public furniture from it for the neighbouring island of Pitcairn. During
-    its 2022–2025 expedition, Plastic Odyssey trained 2,000 entrepreneurs and launched 15 recycling micro-factories.
+    launched from Marseille in 2022. In 2019, a first expedition had to leave its bags of rubbish behind,
+    because waves breaking on the coral reef made it impossible to reach a boat. In 2024, the team got
+    the bags over the reef with home-made rafts, partly built from recycled plastic and towed through
+    a marked passage, and tested a parachute wing pulled by a boat to lift 200 kg bags over the reef through
+    the air, with a drone carrying the first line. It collected and sorted 9.3 tonnes of plastic, recycled
+    2.3 tonnes in the ship’s workshop, and made public furniture from it for the neighbouring island of
+    Pitcairn. During its 2022–2025 expedition, Plastic Odyssey trained 2,000 entrepreneurs and launched
+    15 recycling micro-factories.
   source_needed: false
 - place: Rotterdam (Netherlands)
   text: >-
@@ -122,6 +126,10 @@ sources:
 - title: >-
     Plastic Odyssey: the world’s most polluted protected island gets rid of 9 tons of plastic waste (2024)
   url: https://plasticodyssey.org/en/?p=44819
+- title: 'Plastic Odyssey: Henderson Expedition, operation rafts (2024)'
+  url: https://henderson.plasticodyssey.org/?p=2671
+- title: 'Plastic Odyssey: Henderson Expedition, day 5, first parachute trials (2024)'
+  url: https://henderson.plasticodyssey.org/day-5-first-parachute-trials/
 - title: >-
     The Better India: this unique ship sails the world, collecting and recycling plastic waste
   url: >-

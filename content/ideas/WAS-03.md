@@ -61,10 +61,11 @@ precedents:
   source_needed: false
 - place: Vienna (Austria)
   text: >-
-    has had a reuse shop run by its waste department since 1989. Today’s 48er-Tandler, opened in 2015
-    and now in two locations, sells objects that residents leave in special boxes at the city’s 13 recycling
-    centres, together with unclaimed lost property and furniture the administration no longer needs, and
-    gives the proceeds to social projects such as a homeless shelter and an animal shelter.
+    has a reuse shop run by its waste department, the 48er-Tandler, which opened in 2015 and added a second
+    branch in 2022. It sells intact objects that residents leave in special boxes at the city’s 13 recycling
+    centres, together with unclaimed lost property and items the city administration no longer needs.
+    The proceeds go to charities such as the Gruft homeless shelter, the Integrationshaus refugee centre
+    and the TierQuarTier animal shelter.
   source_needed: false
 path:
 - year: '2028'
@@ -115,12 +116,15 @@ sources:
     Inside Retail: the world’s first second-hand mall is still leading the circular revolution (2026)
   url: >-
     https://insideretail.us/the-worlds-first-second%e2%80%91hand-mall-is-still-leading-the-circular-revolution/
-- title: 'European Circular Economy Stakeholder Platform: the 48er-Tandler re-use shop'
+- title: 'Vienna.at: second 48er-Tandler opens in Vienna-Donaustadt (2022, in German)'
   url: >-
-    https://circulareconomy.europa.eu/platform/en/good-practices/48er-tandler-re-use-shop-waste-prevention-and-re-use-initiative-city-vienna
-- title: 'City of Vienna: the 48er-Tandler re-use shop (information sheet)'
+    https://www.vienna.at/zweiter-48er-tandler-in-wien-donaustadt-rabatte-zur-eroeffnung/7524394
+- title: 'ORF Wien: second-hand shopping in Vienna, the 48er-Tandler (in German)'
+  url: https://wien.orf.at/stories/3273488/
+- title: >-
+    City of Vienna: locations of the waste department, 13 recycling centres (in German)
   url: >-
-    https://www.wien.gv.at/umwelt/ma48/service/publikationen/pdf/infoblatt-48er-tandler-en.pdf
+    https://www.wien.gv.at/spezial/umwelterklaerung-ma48/aufgaben/ubersicht-der-standorte/
 - title: 'City of Vienna: MA 48 pocket waste separation guide (2024)'
   url: https://www.wien.gv.at/pdf/ma48/flugblatt-getrennte-sammlung-en.pdf
 notes: >-
