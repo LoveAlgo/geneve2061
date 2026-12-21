@@ -1,6 +1,6 @@
 ---
 id: IND-01
-title: 'La haute facture demeure : montres et bijoux'
+title: 'Haute horlogerie et haute joaillerie : un savoir-faire qui demeure'
 status: ready
 summary: >-
   Aujourd’hui, les maisons genevoises d’horlogerie et de joaillerie comptent parmi les meilleures du monde,
@@ -75,8 +75,8 @@ path:
     qui les a fabriqués.
 - year: '2061'
   text: >-
-    Genève reste une capitale mondiale de la haute facture, et ses savoir-faire rares se transmettent
-    de maître à apprenti.
+    Genève reste une capitale mondiale de la haute horlogerie et de la haute joaillerie, et ses savoir-faire
+    rares se transmettent de maître à apprenti.
 questions:
 - >-
   Comment les ateliers indépendants peuvent-ils prospérer aux côtés des grandes maisons ?

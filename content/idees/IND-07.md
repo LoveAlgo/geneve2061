@@ -86,7 +86,7 @@ view: |-
 
   Repenser la logistique commence par repenser nos besoins et ce que nous possédons. Si nous organisions tous nos vies un peu plus sagement, le monde n’aurait bientôt plus besoin que de la moitié de sa flotte maritime actuelle.
 
-  Chaque communauté devrait maximiser son autonomie en nourriture, en matériaux de construction, en vêtements et en services de base, et se spécialiser dans quelque chose qu’elle peut échanger avec d’autres contre ce qu’elle ne peut pas fabriquer elle-même. Pour Genève, ce quelque chose est déjà clair : la haute facture, le savoir, et la coordination du monde.
+  Chaque communauté devrait maximiser son autonomie en nourriture, en matériaux de construction, en vêtements et en services de base, et se spécialiser dans quelque chose qu’elle peut échanger avec d’autres contre ce qu’elle ne peut pas fabriquer elle-même. Pour Genève, ce quelque chose est déjà clair : la haute horlogerie et la haute joaillerie, le savoir, et la coordination du monde.
 sources:
 - title: >-
     Canton de Genève : le Grand Genève investit dans l’économie circulaire, mais de quoi parle-t-on ?

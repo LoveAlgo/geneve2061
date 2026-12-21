@@ -18,6 +18,8 @@ needs:
 - Independence
 - Harmony
 - Ease
+- Efficiency
+- Effectiveness
 - Community
 - Stability
 vision: >-
