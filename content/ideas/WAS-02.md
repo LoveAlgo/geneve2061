@@ -90,7 +90,7 @@ questions:
 view: |-
   Switzerland was fairly early with recycling, but today it is not doing very well, because most plastics are simply not recycled. In Geneva, only PET bottles are, and in my opinion that is totally unacceptable.
 
-  An extremely creative initiative is the Plastic Odyssey ship, which travels around the world, collects plastic waste and turns it into furniture and other useful objects. Its crew has even had to invent new ways of reaching the most remote beaches. If they can do this on a ship, Geneva can do it in a workshop.
+  An extremely creative initiative is the Plastic Odyssey ship, which travels around the world, collects plastic waste and turns it into furniture and other useful objects. Its crew has even had to invent new ways of reaching the most remote beaches: on Henderson Island, where waves breaking on the coral reef stopped boats from landing, they used a drone to carry the first line and a parachute wing, towed by a boat like a kite, to lift bags of rubbish over the reef (WAS-08). If they can do this on a ship, Geneva can do it in a workshop.
 
   And what better way to make people respect plastic than to sit on a beautiful bench made from the yoghurt pots they threw away last year?
 sensitive: false
@@ -126,6 +126,8 @@ sources:
 - title: >-
     German Environment Agency: recycling rate for plastic packaging at 70 percent (2026, in German)
   url: https://www.umweltbundesamt.de/node/306338
+- title: 'Plastic Odyssey: Henderson Expedition, day 5, first parachute trials (2024)'
+  url: https://henderson.plasticodyssey.org/day-5-first-parachute-trials/
 - title: 'Logistik Heute: Germany no longer a model pupil for recycling (2026, in German)'
   url: >-
     https://logistik-heute.de/news/entsorgung-deutschland-nicht-mehr-recycling-musterschueler-246802.html
@@ -133,7 +135,7 @@ notes: >-
   Background: Henrik’s notes for this theme (December 2026). The 13% share of plastics is from the canton’s
   2019 bin study (12% other plastics, 1% PET). The statement that RecyPac bags can often only be dropped
   off at a recycling centre comes from a customer forum, so the page keeps it general. Plastic Odyssey’s
-  micro-factories are described in WAS-08. The view no longer mentions drones and kites: Plastic Odyssey
-  describes drone mapping for its cleanup on Coco Island (Mauritius), but its pages say nothing about
-  kites; please tell me if you have a source.
+  micro-factories are described in WAS-08. The drone and the towed parachute wing are described in Plastic
+  Odyssey’s account of day 5 of the Henderson expedition (2024); the wing lifted a 200 kg bag over the
+  reef on the third attempt.
 ---

@@ -69,6 +69,15 @@ precedents:
     provides heat and electricity for the district, while greywater and rainwater are handled separately.
     The system cost about €13 million, including scientific monitoring.
   source_needed: false
+- place: Malmö (Sweden)
+  text: >-
+    is where Orbital Systems is headquartered. Its name says where the idea came from: its founder, the
+    industrial designer Mehrdad Mahdjoubi, worked on NASA’s Mars mission project, where every drop of
+    water counts, and founded the company in 2012 on his return to Malmö. Its circular shower filters,
+    purifies with UV light and recirculates the water as it drains, using as little as 5 to 10 litres
+    for a 10-minute shower instead of about 100, and around 80% less energy. The company employs about
+    100 people and sells mainly to hotels and property developers in the Nordic countries.
+  source_needed: false
 path:
 - year: '2028'
   text: >-
@@ -125,6 +134,10 @@ sources:
   url: https://www.spektrum.de/news/gruene-energie-aus-der-toilette/1664112
 - title: 'Orbital Systems: the circular shower (Sweden)'
   url: https://www.orbital-systems.com
+- title: 'European Investment Bank: Swedish space shower'
+  url: https://www.eib.org/en/stories/swedish-space-shower
+- title: 'Pictet: transforming the world’s water usage, interview with Mehrdad Mahdjoubi'
+  url: https://www.pictet.com/ch/fr/insights/transforming-the-worlds-water-usage
 - title: >-
     Hertel et al.: biogas and nutrients from blackwater, experiments for Hamburg’s Jenfelder Au district
     (2015)
