@@ -12,7 +12,7 @@ vision: >-
   ; les immeubles ont des composteurs dans leur cour, entretenus par des habitants formés, et ceux qui
   n’ont pas de jardin gardent un petit lombricomposteur sur leur balcon ; chaque parc et chaque jardin
   communautaire a son composteur de quartier, où l’on se rencontre. Dans la cuisine, les restes vont dans
-  une petite poubelle munie d’un couvercle et d’un filtre à charbon, pour que rien ne sente. Le compost
+  une petite poubelle munie d’un couvercle avec un filtre à charbon, pour que rien ne sente. Le compost
   nourrit les jardins, les cours, les toits et les champs en ville (ALI-03), si bien que le cycle se referme
   près de l’endroit où la nourriture est mangée. Ce qui ne peut pas être composté sur place, comme les
   grandes quantités des restaurants, part toujours à l’usine du canton pour produire du biogaz et du compost.

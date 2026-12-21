@@ -84,7 +84,7 @@ questions:
   Comment les personnes qui manquent de temps peuvent-elles faire leurs courses sans emballage, par exemple
   grâce à des livraisons en caisses consignées ?
 view: |-
-  Il a fallu très longtemps pour que la plupart des supermarchés du monde cessent de distribuer des sacs plastiques gratuits et encouragent les gens à réutiliser leurs sacs de courses. Une ancienne colocataire italienne, un peu plus âgée que moi, m’a raconté qu’il y avait beaucoup moins d’ordures ménagères dans les années 1980. Les gens apportaient leurs propres sacs et contenants au marché, et les produits des magasins avaient tout simplement moins d’emballage.
+  Il a fallu très longtemps pour que la plupart des supermarchés du monde cessent de distribuer des sacs plastiques gratuits et encouragent les gens à réutiliser leurs sacs de courses. Un ancien colocataire italien, un peu plus âgé que moi, m’a raconté qu’il y avait beaucoup moins d’ordures ménagères dans les années 1980. Les gens apportaient leurs propres sacs et contenants au marché, et les produits des magasins avaient tout simplement moins d’emballage.
 
   Depuis, les supermarchés sont devenus experts en reconditionnement : ils prennent un produit que les gens ont l’habitude d’acheter 5 $ les 500 g, et le vendent en plus petits paquets, 4,50 $ les 400 g. La plupart des clients pensent qu’il est devenu moins cher, et en plus, davantage d’emballage finit à la poubelle.
 
@@ -127,7 +127,7 @@ sources:
 notes: >-
   Contexte : notes de recherche personnelles (Rethink Business Ethics, sur le reconditionnement ; Rethink
   Respect, sur le respect de l’environnement) ; Grooters, Livre 1, Partie 16. Le souvenir des années 1980
-  vient de l’ancienne colocataire d’Henrik ; faute de chiffres italiens, la page utilise le chiffre fédéral
+  vient de l’ancien colocataire d’Henrik ; faute de chiffres italiens, la page utilise le chiffre fédéral
   suisse sur 50 ans. La baisse de 86 % des sacs plastiques est indiquée par le canton. L’alimentation
   de la région est traitée dans ALI-01.
 ---

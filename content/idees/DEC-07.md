@@ -19,14 +19,14 @@ vision: >-
   soin.
 quote_text: La ville était belle et bien entretenue.
 quote_cite: Grooters, Livre 1, Partie 16 « 2061 »
-today_headline: En 2025, la Ville de Genève a infligé 405 amendes pour littering
+today_headline: En 2025, la Ville de Genève a infligé 405 amendes pour abandon de déchets
 today_detail: >-
   Selon le Plan Propreté 2026-2030 de la Ville, 1123 infractions aux règles sur les déchets ont été signalées
   en 2025, et environ 3000 éléments de mobilier urbain sont endommagés chaque année. Outre davantage de
   contrôles et de sanctions, le plan mise sur la prévention : campagnes de sensibilisation, 20 % d’écopoints
   en plus d’ici 2030, tri des déchets dans les programmes scolaires avec le département de l’instruction
   publique, et soutien à des initiatives citoyennes comme le Clean-Up Day. Au niveau national, le Conseil
-  fédéral prévoit des amendes uniformes jusqu’à 250 francs pour le littering et le dépôt illégal de déchets.
+  fédéral prévoit des amendes uniformes jusqu’à 250 francs pour l’abandon de déchets et les dépôts illégaux.
 today_source: Ville de Genève (2026) ; Conseil fédéral (2026)
 today_facts:
 - >-
@@ -117,6 +117,6 @@ notes: >-
   Contexte : notes de recherche personnelles (Rethink Respect, la liste de ce que feraient les gens s’ils
   respectaient l’environnement ; Rethink Education) ; Grooters, Livre 1, Partie 16. Henrik ne se souvenait
   pas du nom de l’ONG koweïtienne ; la page cite deux groupes actifs (Trash Hero Kuwait et la Kuwait Dive
-  Team) sans affirmer que l’un d’eux est celui dont il a entendu parler. L’amende nationale pour littering
-  a été annoncée en juin 2026, sans date d’entrée en vigueur.
+  Team) sans affirmer que l’un d’eux est celui dont il a entendu parler. L’amende nationale pour abandon
+  de déchets a été annoncée en juin 2026, sans date d’entrée en vigueur.
 ---

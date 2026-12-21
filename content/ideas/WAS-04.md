@@ -22,11 +22,11 @@ vision: >-
   In 2061, almost every Genevan composts. Houses with gardens compost in the backyard; apartment buildings
   have composters in their courtyard, looked after by trained residents, and people without a garden keep
   small worm composters on their balcony; and every park and community garden has a neighbourhood composter
-  where people meet. In the kitchen, scraps go into a small bin with a lid and a carbon filter, so nothing
-  smells. The compost feeds the gardens, courtyards, roofs and fields inside the city (FOD-03), so the
-  cycle closes close to where the food is eaten. What cannot be composted on the spot, such as large quantities
-  from restaurants, still goes to the canton’s plant to make biogas and compost. And because far less
-  food is wasted (FOD-05), there is less to compost in the first place.
+  where people meet. In the kitchen, scraps go into a small bin with a lid that includes a carbon filter,
+  so nothing smells. The compost feeds the gardens, courtyards, roofs and fields inside the city (FOD-03),
+  so the cycle closes close to where the food is eaten. What cannot be composted on the spot, such as
+  large quantities from restaurants, still goes to the canton’s plant to make biogas and compost. And
+  because far less food is wasted (FOD-05), there is less to compost in the first place.
 quote_text: >-
   She took a closer look at one of the vegetable stalls: the fruits and vegetables seemed unusually fresh,
   almost glowing, she had never seen anything like that.
