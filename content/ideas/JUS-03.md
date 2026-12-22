@@ -22,11 +22,11 @@ needs:
 vision: >-
   In 2061, nobody in Geneva ends up living with people they cannot stand. Before moving in together, couples,
   housemates and neighbours can check their compatibility with algorithms such as Compalgo, which look
-  at values, lifestyles and rhythms of life, and Placealgo helps people find the place where they are
-  likely to thrive. Intentional communities welcome new members only after a trial period, so that both
-  sides can see whether they fit. When people realise that they are not compatible, they part in peace
-  and find a better match, without drama. Most of the quarrels, violence and loneliness that once filled
-  police reports have disappeared, because they were never given the chance to start.
+  at the name compatibility between people, and Placealgo helps people find the place where they are likely
+  to thrive. Intentional communities welcome new members only after a trial period, so that both sides
+  can see whether they fit. When people realise that they are not compatible, they part in peace and find
+  a better match, without drama. Most of the quarrels, violence and loneliness that once filled police
+  reports have disappeared, because they were never given the chance to start.
 quote_text: >-
   The university administration does in-depth compatibility tests before they assign roommates to each
   other.
@@ -117,12 +117,14 @@ sources:
   url: https://ecovillage.org/map/community/twin-oaks-community/
 - title: 'Sieben Linden Ecovillage: visit us'
   url: https://siebenlinden.org/en/visit-us/
+- title: 'Compalgo: compatibility algorithms'
+  url: https://compalgo.com/
 - title: 'Placealgo: the science page'
   url: https://www.placealgo.com/science
 notes: >-
   Background: personal research notes (Rethink Quarrels; Rethink Housemates; How to Avoid Conflicts in
   Communities; Rethink Romantic Relationships); Grooters Book 2, Part 25, and the compatibility algorithm
-  built by Leo and Webbo in Book 3. Compalgo is Henrik’s planned algorithm; the page describes it as existing
-  in 2061, not today. Readiness is Research frontier because the predictive power of compatibility algorithms
-  is still unproven.
+  built by Leo and Webbo in Book 3. Compalgo currently looks at the letters in people’s names, their birth
+  dates and birth order. Readiness is Research frontier because the predictive power of compatibility
+  algorithms is still unproven.
 ---

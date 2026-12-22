@@ -65,6 +65,15 @@ precedents:
     students aged 15 and 16, in all 82 secondary schools of the three counties, answered a 77-question
     survey, whose results guided local action with parents, schools and youth services.
   source_needed: false
+patterns:
+- number: '84'
+  name: Teenage Society
+  text: >-
+    Alexander and his colleagues argue that high school keeps teenagers in a passive, dependent role at
+    the very age when they need to prove themselves as adults. They propose replacing it with a small
+    society of teenagers, largely run by the young people themselves, with places of their own where they
+    can also stay overnight, and where learning comes from real responsibilities and apprenticeships with
+    adults in the wider community. It becomes a passage from childhood to adulthood.
 path:
 - year: '2028'
   text: >-
@@ -118,5 +127,6 @@ notes: >-
   Book 1, Part 17. The report was filed in February 2026, so its 2025 figures may not cover the whole
   year. The motions also cite a 41% rise in fights and assaults in 2023, based on the juvenile court’s
   report; the commission heard that the longer trend is downward, so the page gives both. Aptitude tests
-  and career guidance belong to the Work theme.
+  and career guidance belong to the Work theme. Please check the summary of pattern 84 against your copy
+  of A Pattern Language.
 ---

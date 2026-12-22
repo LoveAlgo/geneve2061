@@ -22,11 +22,10 @@ needs:
 vision: >-
   In 2061, no one in Geneva has to choose between hunger and theft. Every resident has what they need
   to live with dignity: a home, food, clothes and care, provided by a universal basic income or by the
-  pooled resources of their community. People who struggle with addiction are treated as patients, not
-  as criminals: they receive care, a roof and, where needed, their substance under medical supervision,
-  so the street market loses its customers. With survival no longer at stake, most of the theft, dealing
-  and violence linked to poverty has disappeared. Freed from fear, people can turn to what gives their
-  life meaning (WOR).
+  pooled resources of their community. The heavy addictions of the early 21st century have become rare,
+  because the needs behind them are met (JUS-02). With survival no longer at stake, most of the theft,
+  dealing and violence linked to poverty has disappeared. Freed from fear, people can turn to what gives
+  their life meaning (WOR).
 quote_text: >-
   In other words, as long as there continues to be a demand for numbing drugs, medical services, cigarettes,
   weapons, junk food, banking or legal services, etc., there will be people and corporations to provide
@@ -56,7 +55,7 @@ precedents:
     made Housing First its national policy in 2008. Instead of making homeless people earn a flat by first
     getting sober, it gives them a permanent home straight away, with support, and converted its shelters
     into ordinary rented flats. Long-term homelessness fell by 68% between 2008 and 2022. Homelessness
-    has risen again since 2024, which shows that the work is never finished.
+    has risen again since 2024, which shows that the full underlying causes have not yet been addressed.
   source_needed: false
 - place: Switzerland
   text: >-
@@ -74,8 +73,11 @@ path:
   text: >-
     A Geneva commune tests a basic income or a pooled community fund for its residents, with an independent
     evaluation of its effect on crime.
-- year: '2040'
-  text: No one in Geneva sleeps outside or depends on the street market to survive.
+- year: '2038'
+  text: >-
+    People who struggle with addiction are treated as patients, not as criminals: they receive care, a
+    roof and, where needed, their substance under medical supervision, so the street market loses its
+    customers. No one in Geneva sleeps outside.
 - year: '2061'
   text: >-
     Every resident has food, clothes, shelter and care, and survival crime has disappeared.
@@ -111,8 +113,8 @@ sources:
     https://www.geneve.ch/autorites-administration/conseil-municipal/documents/M-1895-182/rapport-19-02-2026
 - title: 'SDG16+: Housing First policy in Finland'
   url: https://www.sdg16.plus/policies/housing-first-policy-finland/
-- title: 'Y-Foundation: homelessness in Finland'
-  url: https://ysaatio.fi/en/housing-first/homelessness-in-finland/
+- title: 'Centre for State-Subsidised Housing Construction (Varke): homeless people 2025'
+  url: https://www.varke.fi/en/statistics/homelessness/homeless-people-2025
 - title: 'Federal Office of Public Health: heroin-assisted treatment'
   url: >-
     https://www.bag.admin.ch/bag/en/home/gesund-leben/sucht-und-gesundheit/suchtberatung-therapie/substitutionsgestuetzte-behandlung/heroingestuetzte-behandlung.html

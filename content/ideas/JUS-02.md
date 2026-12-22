@@ -87,7 +87,7 @@ questions:
 - Which of the 80 needs are most often unmet in people who cause harm?
 - Should circles be open to people who have not been reported to the police?
 view: |-
-  As the monk explains to Verity in the third Grooters book, still to be published: whenever there is a problem in a society, any problem, it is because one or several of the needs on the list of universal human needs have not been met. The list is like the checklist of a mechanic: when a machine doesn’t work, you go through it until you find what went wrong.
+  As the monk explains to Verity in the third Grooters book, still to be published: whenever there is a problem in a society, any problem, it is because one or several of the needs on the list of universal human needs have not been met. The list is like the checklist of a mechanic: when a machine doesn’t work, you go through it until you find what went wrong. The list of about 80 universal human needs that I use comes from Jane Marantz Connor and Dian Killian’s book Connecting Across Differences (2012, p. 368), which builds on the Needs Inventory of the Center for Nonviolent Communication.
 
   I already apply this to housemates: when someone breaks a house rule, it is worth asking which of their needs isn’t being met. And I am convinced that even the most crooked of crooks would choose a different behaviour if he were aware of all the upsides of ethical behaviour, and if his needs were met.
 
@@ -114,10 +114,13 @@ sources:
     IIRP: toward peace and justice in Brazil, Dominic Barter and Restorative Circles (2009)
   url: >-
     https://www.iirp.edu/news/toward-peace-and-justice-in-brazil-dominic-barter-and-restorative-circles
-- title: 'IIRP: Hull, towards the world’s first restorative city (Nigel Richardson)'
-  url: https://iirp.edu/ap8
-- title: 'IIRP: Estelle MacDonald, restorative practice in Hull’s Riverside schools (2008)'
-  url: https://iirp.edu/k8q9
+- title: 'IIRP: Hull, UK, on track to becoming a restorative city (2009)'
+  url: https://www.iirp.edu/news/hull-uk-on-track-to-becoming-a-restorative-city
+- title: 'IIRP: Estelle MacDonald, my restorative journey and the story of Hull, UK (2008)'
+  url: https://www.iirp.edu/news/my-restorative-journey-and-the-story-of-hull-uk
+- title: >-
+    PuddleDancer Press: Connor and Killian, Connecting Across Differences, second edition (2012)
+  url: https://nonviolentcommunication.com/product/connecting-across-differences/
 notes: >-
   Background: personal research notes (Rethink Human Needs; Rethink Housemates, on breaking the rules;
   Rethink Ethics; Rethink Quarrels, on unmet needs); Grooters Book 1, Part 16; the monk’s rule is from

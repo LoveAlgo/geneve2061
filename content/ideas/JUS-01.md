@@ -106,9 +106,9 @@ sources:
   url: >-
     https://www.ge.ch/document/criminalite-geneve-recul-marque-2025-au-dela-moyennes-nationales
 - title: >-
-    Trafikverket: Vision Zero, no fatalities or serious injuries through road accidents
-  url: >-
-    https://bransch.trafikverket.se/en/road-safety-conference/about-the-conference/vision-zero---no-fatalities-or-serious-injuries-through-road-accidents
+    Vision Zero: no one should be killed or severely injured in road traffic (Swedish factsheet, January
+    2020)
+  url: https://theiacp.org/sites/default/files/2024-05/Sweden%20Vision%20Zero.pdf
 - title: 'Swiss Transportation Safety Investigation Board: the investigation process'
   url: https://www.sust.admin.ch/en/topics/investigation
 - title: 'Swiss Transportation Safety Investigation Board: organisation'
