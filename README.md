@@ -13,6 +13,8 @@ The website for the Geneva 2061 vision. Every idea is one small file in `content
 | Title, copyright and footer | `data/site.yml` |
 | The four “how far along” levels | `data/readiness.yml` |
 | Universal Human Needs | `data/needs.yml` |
+| The page listing the needs (introduction and source line) | `content/needs.md`, `content/fr/needs.md` |
+| Images and documents shown on pages | `assets/images/`, `assets/downloads/` |
 | Design and layout (no need to touch) | `templates/`, `assets/style.css`, `build.py` |
 
 ## One-time setup
@@ -32,6 +34,18 @@ In Pages CMS, open **Ideas** → **Add an entry**. Fill in the code (e.g. `MOB-0
 - **Ready** shows the full page.
 
 Empty sections are simply left out, so a page can be filled in step by step.
+
+## Images and documents on an idea page
+
+At the end of each idea, after the author’s view, you can add images and documents. In Pages CMS, open the idea and use **Images and documents**:
+
+- For an **image**, give it a title (shown as the caption), choose or upload the image, and add a short explanation if you like. Clicking the image opens it in full size, or the link you enter.
+- For a **document**, give it a title (shown on the download button) and choose or upload the file, for example a PDF. The button shows the file type and size.
+- For an **outside page or file**, fill in only the title and the link.
+
+Uploaded images go into `assets/images/`, documents into `assets/downloads/`. A French idea shows the English images and documents unless you add its own (for example with French captions or a French PDF).
+
+In any text field, `[[needs]]` (or `[[besoins]]`) becomes a link to the page of universal human needs, like `[[HEA-01]]` links to an idea.
 
 ## Checking before publishing (optional)
 

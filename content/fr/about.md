@@ -39,4 +39,4 @@ Dans l’histoire, Belinda transforme son île par de nouvelles lois. Smaranda e
 
 ## Les besoins humains
 
-Une ville existe pour répondre aux besoins humains. Chaque idée est reliée aux besoins humains universels qu’elle sert : sept groupes (connexion, honnêteté, paix, jeu, bien-être physique, sens et autonomie) et environ quatre-vingts besoins, de la sécurité et la nourriture à l’appartenance, la beauté et la raison d’être. La liste vient de Connor et Killian, *Connecting Across Differences* (2012), et elle apparaît aussi dans la série des Grooters.
+Une ville existe pour répondre aux besoins humains. Chaque idée est reliée aux besoins humains universels qu’elle sert : sept groupes (connexion, honnêteté, paix, jeu, bien-être physique, sens et autonomie) et environ quatre-vingts besoins, de la sécurité et la nourriture à l’appartenance, la beauté et la raison d’être. La liste vient de Connor et Killian, *Connecting Across Differences* (2012), et elle apparaît aussi dans la série des Grooters. Vous pouvez consulter [la liste complète, et les idées qui servent chaque besoin](../besoins/).

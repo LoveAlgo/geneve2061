@@ -1,5 +1,5 @@
 {% macro badge(code) %}<span class="badge r-{{ code }}">{{ readiness[code].label }}</span>{% endmacro %}
 {% macro needs_block(idea) %}{% if idea.needs %}
-<h3>{{ t.h_needs }}</h3>
-<div class="levers">{% for n in idea.needs %}<span class="lever need" title="{{ need_group(n) }}">{{ need_name(n) }}<small>{{ need_group(n) }}</small></span>{% endfor %}</div>
+<h3><a class="needs-title" href="{{ needs_url }}" title="{{ t.needs_link_title }}">{{ t.h_needs }}</a></h3>
+<div class="levers">{% for n in idea.needs %}<a class="lever need" href="{{ need_url(n) }}" title="{{ need_group(n) }}">{{ need_name(n) }}<small>{{ need_group(n) }}</small></a>{% endfor %}</div>
 {% endif %}{% endmacro %}

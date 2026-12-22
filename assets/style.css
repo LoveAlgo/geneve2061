@@ -252,3 +252,38 @@ nav.main a:hover{color:var(--terra)}
 .sr-text{display:block;font-size:.95rem;line-height:1.45;color:var(--muted);margin-top:.15rem}
 .search mark{background:var(--eng-bg);color:inherit;padding:0 .1em;border-radius:2px}
 @media (max-width:760px){ .search-btn-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap} }
+/* Universal human needs page, and links from idea pages */
+h3 a.needs-title{color:inherit;text-decoration:underline;text-decoration-color:var(--ruby);text-decoration-thickness:1px}
+h3 a.needs-title:hover{color:var(--ruby)}
+a.lever.need{color:var(--ink);text-decoration:none}
+a.lever.need:hover{background:var(--lake-soft)}
+.needs-groups{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 .5rem}
+.needs-groups a{border:1px solid var(--rule);border-radius:6px;padding:.25rem .6rem;background:var(--paper);text-decoration:none;color:var(--ink);font-size:.95rem}
+.needs-groups a small{color:var(--muted);margin-left:.2rem}
+.needs-groups a:hover{background:var(--lake-soft)}
+.needs-group{margin-top:2rem;scroll-margin-top:5rem}
+.needs-list{list-style:none;padding:0;margin:.5rem 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));column-gap:2rem;align-items:start}
+.needs-list>li:has(details[open]){grid-column:1/-1}
+.needs-list>li{padding:.35rem 0 .35rem 1.1rem;border-bottom:1px solid var(--rule);scroll-margin-top:5rem;text-align:left}
+.needs-list>li:target{background:var(--lake-soft)}
+.needs-list summary{cursor:pointer;list-style:none;margin-left:-1.1rem;padding-left:1.1rem;position:relative}
+.needs-list summary::-webkit-details-marker{display:none}
+.needs-list summary::before{content:"▸";position:absolute;left:0;color:var(--ruby)}
+.needs-list details[open] summary::before{content:"▾"}
+.need-name{font-weight:600;font-size:1.02rem}
+.need-count{color:var(--muted);font-size:.85rem;margin-left:.3rem}
+.need-ideas{margin:.3rem 0 .4rem;padding:0;list-style:none;font-size:.92rem;columns:2 18rem;column-gap:2rem}
+.need-ideas li{margin:.2rem 0;text-align:left;break-inside:avoid}
+.need-ideas a{text-decoration:none}
+.need-ideas a:hover{text-decoration:underline}
+.need-ideas .code{color:var(--muted);font-size:.8rem;margin-right:.2rem}
+.needs-credit{margin-top:2rem}
+/* Images and documents at the end of an idea page */
+.extras{margin:1rem 0 2rem}
+.x-fig{margin:0 0 1.5rem}
+.x-fig a{display:block}
+.x-fig img{width:auto;max-width:100%;max-height:36rem;margin:0 auto}
+.x-dl{margin:0 0 1.2rem}
+.x-dl p{margin:.5rem 0 0}
+.needs-credit{font-size:.85rem;color:var(--muted)}
+.x-fig figcaption b{display:block;color:var(--ink)}

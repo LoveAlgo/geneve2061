@@ -21,7 +21,9 @@ OUT = ROOT / "_site"
 SITE_URL = "https://geneve2061.ch"  # used for sitemap.xml
 LANGS = ("fr", "en")
 PREFIX = {"fr": "", "en": "en/"}
-SECTION = {"fr": {"ideas": "idees", "about": "a-propos"}, "en": {"ideas": "ideas", "about": "about"}}
+SECTION = {"fr": {"ideas": "idees", "about": "a-propos", "disclaimer": "mentions-legales", "needs": "besoins"},
+           "en": {"ideas": "ideas", "about": "about", "disclaimer": "disclaimer", "needs": "needs"}}
+IMAGE_EXT = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".avif")
 SHARED = ("theme", "readiness", "needs", "levers", "also_relevant", "sensitive")
 problems = []
 
@@ -85,14 +87,76 @@ def idea_text(e):
     parts += [f"{p.get('year', '')} {p.get('text', '')}" for p in e.get("path") or []]
     parts += list(e.get("questions") or [])
     parts += [e.get("view")]
+    parts += [f"{x.get('title', '')} {x.get('text', '')}" for x in e.get("extras") or []]
     parts = [plain(x) for x in parts if x]
     return " ".join(x if x[-1] in ".!?…:;»”\"" else x + "." for x in parts if x)
+
+
+def slug(text):
+    """Anchor for a need: 'Respect / Self-respect' -> 'respect-self-respect'."""
+    s = unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def human_size(n):
+    return f"{n / 1024:.0f} KB" if n < 1024 * 1024 else f"{n / 1024 / 1024:.1f} MB".replace(".0 MB", " MB")
+
+
+def resolve_asset(value, folder, where):
+    """A file chosen in the editor is saved as '/assets/images/x.jpg'; a bare name is looked up in folder.
+    Returns (path relative to the site root, or a full https link; True if it is an outside link)."""
+    v = str(value or "").strip()
+    if not v:
+        return "", False
+    if re.match(r"https?://", v):
+        return v, True
+    v = v.lstrip("/")
+    if "/" not in v:
+        v = f"{folder}/{v}"
+    if not (ROOT / v).exists():
+        problems.append(f"{where}: file not found ({v}); it is left out of the page")
+        return "", False
+    return v, False
+
+
+def prepare_extras(idea, where):
+    """Images and downloads at the end of an idea page."""
+    out = []
+    for x in idea.get("extras") or []:
+        if not isinstance(x, dict):
+            continue
+        item = dict(title=x.get("title") or "", text=x.get("text") or "", alt=x.get("alt") or "")
+        img, img_ext = resolve_asset(x.get("image"), "assets/images", where)
+        f, f_ext = resolve_asset(x.get("file"), "assets/downloads", where)
+        link = str(x.get("link") or "").strip()
+        if img:
+            item.update(kind="image", src=img, external=img_ext, href=link or None)
+            if not item["alt"]:
+                item["alt"] = item["title"]
+        elif f or link:
+            target, ext = (f, f_ext) if f else (link, True)
+            meta = []
+            suffix = Path(target.split("?")[0]).suffix.lower().lstrip(".")
+            if f and suffix:
+                meta.append(suffix.upper())
+            if f and not f_ext and (ROOT / f).exists():
+                meta.append(human_size((ROOT / f).stat().st_size))
+            item.update(kind="file" if f else "link", src=target, external=ext, meta=" · ".join(meta),
+                        is_image=suffix in [e.lstrip(".") for e in IMAGE_EXT])
+            if not item["title"]:
+                item["title"] = Path(target).name
+        else:
+            continue
+        out.append(item)
+    return out
 
 
 def main():
     ui = load_yaml("data/ui.yml")
     ui["fr"] = typo_all(ui["fr"])
     site = {"en": load_yaml("data/site.yml"), "fr": typo_all(load_yaml("data/site_fr.yml"))}
+    # The Google Analytics ID is set once, in data/site.yml, and used for both languages.
+    site["fr"]["google_analytics_id"] = site["en"].get("google_analytics_id", "")
     walk = {"en": load_yaml("data/walk.yml"), "fr": typo_all(load_yaml("data/walk_fr.yml"))}
     themes_en = load_yaml("data/themes.yml")["themes"]
     themes_fr_extra = {t["code"]: t for t in typo_all(load_yaml("data/themes_fr.yml")).get("themes", [])}
@@ -211,6 +275,8 @@ def main():
             return p + SECTION[lang]["about"] + "/"
         if kind == "grooters":
             return p + "grooters/"
+        if kind in ("disclaimer", "needs"):
+            return p + SECTION[lang][kind] + "/"
         return p
 
     written = []
@@ -230,6 +296,8 @@ def main():
             lk=make_linker(lang, root),
             theme_url=lambda key: root + page_path(lang, "theme", key),
             idea_url=lambda i: root + page_path(lang, "idea", i["id"]),
+            needs_url=root + page_path(lang, "needs"),
+            need_url=lambda n: root + page_path(lang, "needs") + "#" + slug(n),
             **ctx)
         written.append(rel)
         target = OUT / rel / "index.html"
@@ -254,6 +322,15 @@ def main():
                     if code:
                         link_index[lang][code.upper()] = target
 
+    needs_src = {"en": "content/needs.md", "fr": "content/fr/needs.md"}
+    needs_meta = {}
+    for lang in LANGS:
+        meta, body = load_front_matter(needs_src[lang])
+        if lang == "fr":
+            meta, body = typo_all(meta), fr_typo(body)
+        needs_meta[lang] = (meta, body)
+    needs_title = {lang: needs_meta[lang][0].get("title") or ui[lang]["needs_title"] for lang in LANGS}
+
     def make_linker(lang, root):
         def lk(text):
             if not text:
@@ -267,10 +344,17 @@ def main():
                 problems.append(f"link [[{code}]] points to an idea that does not exist or is hidden")
                 return code
             s = re.sub(r"\[\[([A-Za-z]{3}-\d{2})\]\]", internal, s)
+            s = re.sub(r"\[\[(needs|besoins)\]\]",
+                       lambda m: f'<a href="{root}{page_path(lang, "needs")}">{needs_title[lang]}</a>', s)
             s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
                        lambda m: f'<a href="{m.group(2)}" target="_blank" rel="noopener">{m.group(1)}</a>', s)
             return Markup(s)
         return lk
+
+    for e, f in pairs:
+        e["extras_list"] = prepare_extras(e, e["id"])
+        if f:
+            f["extras_list"] = prepare_extras(f, f["id"]) or e["extras_list"]
 
     pages = {"fr": {}, "en": {}}
     for lang in LANGS:
@@ -312,6 +396,47 @@ def main():
         write(lang, page_path(lang, "grooters"), "grooters.html", page_path(other, "grooters"), nav="grooters",
               page_title=meta.get("title", "Grooters"), page=meta)
 
+    disclaimer_src = {"en": "content/disclaimer.md", "fr": "content/fr/disclaimer.md"}
+    for lang in LANGS:
+        other = "en" if lang == "fr" else "fr"
+        meta, body = load_front_matter(disclaimer_src[lang])
+        if not meta and not body:
+            problems.append(f"Disclaimer page missing ({disclaimer_src[lang]})")
+            continue
+        if lang == "fr":
+            meta, body = typo_all(meta), fr_typo(body)
+        meta["html"] = md(body)
+        write(lang, page_path(lang, "disclaimer"), "disclaimer.html", page_path(other, "disclaimer"),
+              nav="disclaimer", page_title=meta.get("title", ui[lang]["footer_disclaimer"]), page=meta)
+
+    # The Universal Human Needs page, with the ideas that serve each need
+    for lang in LANGS:
+        other = "en" if lang == "fr" else "fr"
+        meta, body = needs_meta[lang]
+        rel = page_path(lang, "needs")
+        root = "../" * len([x for x in rel.split("/") if x])
+        html = md(body)
+        html = re.sub(r"\[\[([A-Za-z]{3}-\d{2})\]\]",
+                      lambda m: (f'<a href="{root}{link_index[lang][m.group(1).upper()][0]}">'
+                                 f'{link_index[lang][m.group(1).upper()][1]}</a>')
+                      if m.group(1).upper() in link_index[lang] else m.group(1), html)
+        serving = {}
+        for t in themes[lang]:
+            for i in t["ideas"]:
+                for n in i.get("needs") or []:
+                    serving.setdefault(n, []).append(i)
+        groups = []
+        for g in needs["groups"]:
+            gname = need_fr.get(g["name"], g["name"]) if lang == "fr" else g["name"]
+            items = [dict(key=n, name=need_fr.get(n, n) if lang == "fr" else n, anchor=slug(n),
+                          ideas=sorted(serving.get(n, []), key=lambda i: i["id"])) for n in g["needs"]]
+            groups.append(dict(name=gname, anchor="g-" + slug(g["name"]), needs=items))
+        total = sum(len(g["needs"]) for g in groups)
+        write(lang, rel, "needs.html", page_path(other, "needs"), nav="about",
+              page_title=needs_title[lang], description=meta.get("description"),
+              page=dict(title=needs_title[lang], html=html, credit=meta.get("credit", ""), groups=groups,
+                        total=total))
+
     # Search index, one file per language, read by assets/search.js in the visitor's browser
     search = {"fr": [], "en": []}
     for lang in LANGS:
@@ -328,7 +453,7 @@ def main():
                                      s=plain(idea.get("summary")),
                                      x=idea_text(idea) if idea.get("status") == "ready" else ""))
     for lang in LANGS:
-        for kind, src in (("about", about_src), ("grooters", grooters_src)):
+        for kind, src in (("about", about_src), ("grooters", grooters_src), ("needs", needs_src)):
             meta, body = load_front_matter(src[lang])
             body = re.sub(r"\[\[bridge-diagram\]\]", " ", body)
             search[lang].append(dict(k="page", id="", t=meta.get("title", ""), u=page_path(lang, kind),

@@ -74,6 +74,26 @@
 
   {% if e.sensitive %}<div class="help" role="note"><p>{{ site.helpline }}</p></div>{% endif %}
 
+  {% if e.extras_list %}
+  <h2 id="s-extras">{{ t.h_extras }}</h2>
+  <div class="extras">
+  {% for x in e.extras_list %}
+    {% set src = x.src if x.external else root ~ x.src %}
+    {% if x.kind == 'image' %}
+    <figure class="x-fig">
+      <a href="{{ x.href or src }}"{% if x.href %} target="_blank" rel="noopener"{% endif %} title="{{ t.extras_open }}"><img src="{{ src }}" alt="{{ x.alt }}" loading="lazy"></a>
+      {% if x.title or x.text %}<figcaption>{% if x.title %}<b>{{ x.title }}</b>{% if x.text %} {% endif %}{% endif %}{{ lk(x.text) }}</figcaption>{% endif %}
+    </figure>
+    {% else %}
+    <div class="x-dl">
+      <a class="dl" href="{{ src }}"{% if x.kind == 'file' and not x.external %} download{% else %} target="_blank" rel="noopener"{% endif %}>{{ x.title }}{% if x.meta %}<small>{{ x.meta }}</small>{% endif %}</a>
+      {% if x.text %}<p>{{ lk(x.text) }}</p>{% endif %}
+    </div>
+    {% endif %}
+  {% endfor %}
+  </div>
+  {% endif %}
+
   {% if e.sources %}
   <h2 id="s-sources">{{ t.h_sources }}</h2>
   <ol class="sources">{% for s in e.sources %}<li>{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}</li>{% endfor %}</ol>

@@ -39,4 +39,4 @@ In the story, Belinda changes her island through new laws. Smaranda explains cha
 
 ## Human needs
 
-A city exists to meet human needs. Each idea is linked to the Universal Human Needs it serves: seven groups (connection, honesty, peace, play, physical well-being, meaning and autonomy) and some eighty needs, from safety and food to belonging, beauty and purpose. The list comes from Connor and Killian, *Connecting Across Differences* (2012), and it also appears in the Grooters series.
+A city exists to meet human needs. Each idea is linked to the Universal Human Needs it serves: seven groups (connection, honesty, peace, play, physical well-being, meaning and autonomy) and some eighty needs, from safety and food to belonging, beauty and purpose. The list comes from Connor and Killian, *Connecting Across Differences* (2012), and it also appears in the Grooters series. You can see the [whole list, and the ideas that serve each need](../needs/).

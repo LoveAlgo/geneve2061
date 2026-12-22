@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% import "side.html" as side with context %}
+{% block main %}
+<div class="measure prose">
+  <h1>{{ page.title }}</h1>
+  {{ page.html | safe }}
+  <nav class="needs-groups" aria-label="{{ t.needs_groups_label }}">
+    {% for g in page.groups %}<a href="#{{ g.anchor }}">{{ g.name }} <small>{{ g.needs | length }}</small></a>{% endfor %}
+  </nav>
+</div>
+<div class="measure">
+  {% for g in page.groups %}
+  <section class="needs-group" id="{{ g.anchor }}">
+    <h2>{{ g.name }}</h2>
+    <ul class="needs-list">
+      {% for n in g.needs %}
+      <li id="{{ n.anchor }}">
+        {% if n.ideas %}
+        <details>
+          <summary><span class="need-name">{{ n.name }}</span> <span class="need-count">{{ n.ideas | length }} {{ t.idea_one if n.ideas | length == 1 else t.idea_many }}</span></summary>
+          <ul class="need-ideas">{% for i in n.ideas %}<li><a href="{{ idea_url(i) }}"><span class="code">{{ i.id }}</span> {{ i.title }}</a></li>{% endfor %}</ul>
+        </details>
+        {% else %}
+        <span class="need-name">{{ n.name }}</span> <span class="need-count">{{ t.needs_none }}</span>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+  {% if page.credit %}<p class="src needs-credit">{{ lk(page.credit) }}</p>{% endif %}
+</div>
+<script>
+(function(){
+  /* Opening a link such as needs/#belonging unfolds that need's list of ideas */
+  function open(){ var el=location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(el){ var d=el.querySelector('details'); if(d) d.open=true; } }
+  open(); window.addEventListener('hashchange', open);
+})();
+</script>
+{% endblock %}
+{% block aside %}{{ side.download() }}{% endblock %}

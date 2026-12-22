@@ -1,4 +1,17 @@
 # Pages CMS configuration: https://pagescms.org/docs/
+media:
+- name: images
+  label: Images
+  input: assets/images
+  output: /assets/images
+  categories: [image]
+  rename: safe
+- name: documents
+  label: Documents
+  input: assets/downloads
+  output: /assets/downloads
+  categories: [document, spreadsheet]
+  rename: safe
 content:
 - name: ideas
   label: Ideas (English, master)
@@ -255,6 +268,36 @@ content:
   - name: view
     label: The author’s view
     type: text
+  - name: extras
+    label: Images and documents (shown at the end of the page, after the author’s view)
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {title}'
+    fields:
+    - name: title
+      label: Title (caption of an image, or text on the download button)
+      type: string
+    - name: image
+      label: Image (upload or choose one; leave empty for a document)
+      type: image
+      options:
+        media: images
+    - name: alt
+      label: Description of the image for screen readers (optional; the title is used otherwise)
+      type: string
+    - name: file
+      label: Document to download, e.g. a PDF (leave empty for an image)
+      type: file
+      options:
+        media: documents
+    - name: link
+      label: Or a link to an outside page or file (optional; for an image, it is opened when the image is clicked)
+      type: string
+    - name: text
+      label: Short explanation (optional)
+      type: text
   - name: sensitive
     label: Sensitive topic (shows the helpline box)
     type: boolean
@@ -378,6 +421,36 @@ content:
   - name: view
     label: The author’s view
     type: text
+  - name: extras
+    label: 'Images et documents (en fin de page, après le point de vue de l’auteur ; laissez vide pour reprendre ceux de la version anglaise)'
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {title}'
+    fields:
+    - name: title
+      label: Title (caption of an image, or text on the download button)
+      type: string
+    - name: image
+      label: Image (upload or choose one; leave empty for a document)
+      type: image
+      options:
+        media: images
+    - name: alt
+      label: Description of the image for screen readers (optional; the title is used otherwise)
+      type: string
+    - name: file
+      label: Document to download, e.g. a PDF (leave empty for an image)
+      type: file
+      options:
+        media: documents
+    - name: link
+      label: Or a link to an outside page or file (optional; for an image, it is opened when the image is clicked)
+      type: string
+    - name: text
+      label: Short explanation (optional)
+      type: text
   - name: sources
     label: Sources
     type: object
@@ -714,6 +787,68 @@ content:
     - name: wide
       label: Full width
       type: boolean
+- name: needs
+  label: Universal human needs page (English)
+  type: file
+  path: content/needs.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description for search engines
+    type: string
+  - name: body
+    label: Introduction (the list itself comes from data/needs.yml)
+    type: rich-text
+  - name: credit
+    label: Source line at the bottom of the page
+    type: text
+- name: needs_fr
+  label: Page des besoins humains universels (français)
+  type: file
+  path: content/fr/needs.md
+  fields:
+  - name: title
+    label: Titre
+    type: string
+  - name: description
+    label: Description pour les moteurs de recherche
+    type: string
+  - name: body
+    label: Introduction (la liste elle-même vient de data/needs.yml)
+    type: rich-text
+  - name: credit
+    label: Ligne de source en bas de la page
+    type: text
+- name: disclaimer
+  label: Disclaimer page (English)
+  type: file
+  path: content/disclaimer.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: updated
+    label: Last updated (e.g. 30 October 2026)
+    type: string
+  - name: body
+    label: Text
+    type: rich-text
+- name: disclaimer_fr
+  label: Mentions légales (français)
+  type: file
+  path: content/fr/disclaimer.md
+  fields:
+  - name: title
+    label: Titre
+    type: string
+  - name: updated
+    label: Dernière mise à jour (p. ex. 30 octobre 2026)
+    type: string
+  - name: body
+    label: Texte
+    type: rich-text
 - name: site
   label: Site settings and footer (English)
   type: file
@@ -740,6 +875,9 @@ content:
   - name: helpline
     label: Helpline box text
     type: text
+  - name: google_analytics_id
+    label: Google Analytics ID (used for both languages; G-XXXXXXXXXX turns it off)
+    type: string
 - name: site_fr
   label: Réglages et pied de page (français)
   type: file

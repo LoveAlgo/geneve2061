@@ -30,6 +30,12 @@ en:
   path_note: Milestones proposed for discussion.
   h_levers: What moves it
   h_needs: Human needs it serves
+  needs_link_title: See all the universal human needs, and the ideas that serve each one
+  needs_title: Universal human needs
+  needs_groups_label: Groups of needs
+  needs_none: no idea yet
+  h_extras: Images and documents
+  extras_open: Open the image in full size
   h_questions: Open questions
   h_view: The author’s view
   h_sources: Sources
@@ -132,6 +138,12 @@ fr:
   path_note: Étapes proposées pour la discussion.
   h_levers: Ce qui la fait avancer
   h_needs: Les besoins humains qu’elle sert
+  needs_link_title: Voir tous les besoins humains universels, et les idées qui servent chacun d’eux
+  needs_title: Besoins humains universels
+  needs_groups_label: Groupes de besoins
+  needs_none: pas encore d’idée
+  h_extras: Images et documents
+  extras_open: Ouvrir l’image en grand
   h_questions: Questions ouvertes
   h_view: Le point de vue de l’auteur
   h_sources: Sources
