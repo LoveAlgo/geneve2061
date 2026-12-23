@@ -66,8 +66,8 @@ precedents:
   text: >-
     is a Camphill village that treats its own wastewater in a chain of ponds, sand filters and wetlands.
     Water flows down Flowforms, sculpted basins invented by the British sculptor John Wilkes, which make
-    it swing in a rhythm and take in air all year round. An earlier Norwegian study found that such ponds
-    kept working at −10 °C, under 50 cm of ice.
+    it swing in a rhythm and take in air. A study of ten years of measurements, from 2004 to 2014, found
+    that the treated water met all the legal requirements on average, in a country with cold winters.
   source_needed: false
 patterns:
 - number: '64'
@@ -124,9 +124,9 @@ sources:
 - title: 'PKS: biography of Viktor Schauberger'
   url: https://pks.or.at/?p=189
 - title: >-
-    Browne and Jenssen: a pond and reed bed system with Flowforms at Vidaråsen, Norway (2005)
-  url: >-
-    https://old2019.sswm.info/sites/default/files/reference_attachments/BROWNE%20and%20JENSSEN%202005.%20Exceeding%20Tertiary%20Standards%20with%20a%20PondReed%20bed.pdf
+    FAO AGRIS: long-term performance of the wastewater treatment system at Vidaråsen, Norwegian University
+    of Life Sciences (2017); click “more” to read the full summary
+  url: https://agris.fao.org/search/en/records/6474810979cbb2c2c1b91478
 - title: >-
     Canton of Geneva: the renaturation of the Drize wins a national award, 2 December 2026 (in French)
   url: >-

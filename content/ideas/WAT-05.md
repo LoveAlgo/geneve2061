@@ -51,9 +51,9 @@ precedents:
   text: >-
     in the canton of Aargau, has been helped to breathe since 1985. In winter, large air bubbles released
     at the deepest point help the lake to mix; in summer, fine bubbles add oxygen to the deep water. Together
-    with better sewage treatment, this brought life back to the lake bed. The system is being renewed
-    in 2026, because the lake still needs it: oxygen is still too low in autumn, and climate change makes
-    it harder.
+    with better sewage treatment and less fertiliser in the fields, this has clearly improved the lake,
+    although whitefish still cannot reproduce there naturally. The system is being renewed in 2026, because
+    the lake still needs it: oxygen is still too low in autumn, and climate change makes it harder.
   source_needed: false
 - place: Vinton, Virginia (United States)
   text: >-
@@ -112,9 +112,9 @@ sources:
     Canton of Aargau: Lake Hallwil still needs aeration after 40 years, February 2026 (in German)
   url: >-
     https://www.ag.ch/media/kanton-aargau/bvu/umwelt-natur/oberflaechengewaesser/hallwilersee/uag-100-43-neue-bel-ftung-hallwilersee.pdf
-- title: >-
-    Canton of Aargau: aeration has allowed worms to recolonise the lake bed (in German)
-  url: https://ag.ch/umwelt-aargau/pdf/UAG_58_13.pdf
+- title: 'SRF: Lake Hallwil is doing much better than 30 years ago (2015, in German)'
+  url: >-
+    https://www.srf.ch/news/aargau-solothurn-dem-hallwilersee-geht-es-deutlich-besser-als-vor-30-jahren
 - title: 'Virginia Tech: oxygenation and water quality at Falling Creek Reservoir (2015)'
   url: https://vtechworks.lib.vt.edu/items/e5a5cc4c-839c-4f44-b454-56ab405c552c
 notes: >-

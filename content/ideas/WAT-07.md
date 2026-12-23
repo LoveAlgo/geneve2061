@@ -56,7 +56,8 @@ precedents:
   text: >-
     opened the first full-scale water square in the world, Benthemplein, in December 2013. Its three basins
     can hold about 1.7 million litres of rain. When it is dry, which is most of the time, people use them
-    to play basketball, skateboard or watch a play. The local community helped to design it.
+    to play basketball, skateboard or watch a play. Teachers, students and local residents helped to design
+    it.
   source_needed: false
 patterns:
 - number: '51'
@@ -127,9 +128,8 @@ sources:
     Water Environment Federation: first full-scale water square opens in Rotterdam (2014)
   url: >-
     https://stormwater.wef.org/2014/03/first-full-scale-water-square-opens-rotterdam/
-- title: 'Architects’ Council of Europe: Waterplein Benthemplein'
-  url: >-
-    https://www.ace-cae.eu/activities/eu-funded-projects/connect-arch/20-projects-architectural-projects-against-climate-change/waterplein-bethemplein/
+- title: 'Stylepark: Bad weather pool, on Benthemplein (2014)'
+  url: https://www.stylepark.com/en/news/bad-weather-pool
 notes: >-
   Background: conversation with Henrik; the asphalt paragraph of the view is written for Henrik and is
   not in his notes: please check. Grooters Book 1, Part 1 (Verity arrives in Shoparadise). “Several degrees

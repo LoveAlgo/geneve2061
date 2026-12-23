@@ -55,8 +55,8 @@ precedents:
   text: >-
     rebuilt Potsdamer Platz in the 1990s around the idea that rain should be used where it falls. The
     roofs of 19 buildings feed large underground cisterns. The water flushes toilets, irrigates green
-    areas and fills an urban lake, which plants help to keep clean. According to the owner, this saves
-    about 20 million litres of drinking water a year.
+    areas and fills an urban lake, which plants help to keep clean. About 23 million litres of rain are
+    managed in this way every year.
   source_needed: false
 - place: Hong Kong (China)
   text: >-
@@ -110,10 +110,8 @@ sources:
 - title: 'ZHAW: Potsdamer Platz, case study (PDF)'
   url: >-
     https://www.zhaw.ch/storage/lsfm/institute-zentren/iunr/oekotechnologie/zebistis/casestudies/potsdamer-platz-berlin-germany.pdf
-- title: >-
-    Brookfield Properties: Potsdamer Platz, a sustainable future started 30 years in the past (2024)
-  url: >-
-    https://brookfieldproperties.com/2024/03/20/a-sustainable-future-started-30-years-in-the-past
+- title: 'Dreiseitl Consulting: Potsdamer Platz, the designers’ project page'
+  url: https://www.dreiseitlconsulting.com/potsdamer-platz
 - title: 'Legislative Council of Hong Kong: water resources in Hong Kong (2015)'
   url: >-
     https://www.legco.gov.hk/research-publications/english/1415rb05-water-resources-in-hong-kong-20150611-e.pdf
@@ -125,6 +123,7 @@ notes: >-
   dry showers of Timove to Boss. This page includes the leaks idea, as agreed. WAS-05 covers dry toilets,
   greywater and recycling showers, so they are only linked here. The household figures are those the canton
   of Geneva publishes for a typical Swiss household; its table is several years old. That rainwater contains
-  hardly any minerals is general knowledge. Berlin’s 20 million litres a year is the owner’s own figure.
-  The Le Courrier article is partly behind a paywall, and no open source was found for the leaks figure.
+  hardly any minerals is general knowledge. Berlin’s 23 million litres (23,000 m³) of rain a year is the
+  ZHAW case study’s figure; it is the rain managed on the site, not the drinking water saved. The Le Courrier
+  article is partly behind a paywall, and no open source was found for the leaks figure.
 ---

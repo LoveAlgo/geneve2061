@@ -112,8 +112,9 @@ sources:
     https://www.tdg.ch/geneve-70-000-m3-deaux-usees-deverses-dans-le-rhone-en-2025-263699646922
 - title: 'Canton of Geneva: Water Act (LEaux-GE), in force since 4 July 2026 (in French)'
   url: https://silgeneve.ch/legis/data/rsg_l2_05.htm
-- title: 'Nordregio: Copenhagen harbour baths'
-  url: https://nordregio.org/sustainable_cities/copenhagen-harbour-baths
+- title: 'DHI: safe bathing water in the heart of Copenhagen Harbour'
+  url: >-
+    https://www.dhigroup.com/projects/safe-bathing-water-in-the-heart-of-copenhagen-harbour
 - title: 'State of Green: from industrial harbour to urban harbour bath'
   url: https://stateofgreen.com/en/news/from-industrial-harbour-to-urban-harbour-bath
 - title: 'Al Jazeera: the Seine reopens to swimmers, 5 July 2025'

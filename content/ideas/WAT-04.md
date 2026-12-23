@@ -99,7 +99,7 @@ questions:
 view: |-
   When a bathtub overflows, you don’t start by buying a better mop. You turn off the tap. With pollution, we have been buying mops for decades: bigger treatment plants, finer filters, stricter tests. All of this helps, but the real solution is not to put poison into the water in the first place.
 
-  Whenever there is a problem, I like to ask what we can do so that the exact same problem never occurs again. Lake Geneva has already shown that it is possible. When people understood that phosphates were suffocating the lake, they acted, and the lake recovered.
+  Whenever there is a problem, I like to ask what we can do so that the exact same problem never occurs again (JUS-01). Lake Geneva has already shown that it is possible. When people understood that phosphates were suffocating the lake, they acted, and the lake recovered.
 
   Paying farmers for clean water, as Munich does, is a good example of how everybody can win: the farmers, the residents and the lake.
 sensitive: false
@@ -126,9 +126,9 @@ sources:
   url: https://www.swm.de/oekobauern
 - title: 'Stadtwerke München: a visit to a farm in the Mangfall valley, 2021 (in German)'
   url: https://swm.de/magazin/leben/oekolandbau-wasserschutz
-- title: 'City of New York: new filtration waiver for the city’s tap water, 2017'
-  url: >-
-    https://www.nyc.gov/office-of-the-mayor/news/779-17/high-quality-nyc-tap-water-receives-new-filtration-waiver
+- title: >-
+    National Academies: Assessing the New York City Strategy, chapter 1, on the 1997 agreement (2000)
+  url: https://www.nationalacademies.org/read/9677/chapter/3
 - title: 'New York State: New York City watershed programme'
   url: https://dec.ny.gov/nature/waterbodies/lakes-rivers/new-york-city-water-supply
 notes: >-

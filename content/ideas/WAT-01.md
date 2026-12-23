@@ -118,8 +118,8 @@ sources:
     Riskin et al.: the impact of rudeness on medical team performance, a randomized trial (Pediatrics,
     2015)
   url: https://pubmed.ncbi.nlm.nih.gov/26260718/
-- title: 'Technion: dangerous rudeness (2015)'
-  url: https://www.technion.ac.il/en/blog/2015/12/dangerous-rudeness/
+- title: 'ScienceDaily: rudeness damages medical staff performance (2015)'
+  url: https://www.sciencedaily.com/releases/2015/09/150908131431.htm
 notes: >-
   Background: personal research notes (Rethink Water; Rethink Words); Grooters Book 2, Part 24 (Aurora
   on love languages). The page deliberately does not say that unkind words make people ugly or ill: it
