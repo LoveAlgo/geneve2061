@@ -40,3 +40,23 @@ In the story, Belinda changes her island through new laws. Smaranda explains cha
 ## Human needs
 
 A city exists to meet human needs. Each idea is linked to the Universal Human Needs it serves: seven groups (connection, honesty, peace, play, physical well-being, meaning and autonomy) and some eighty needs, from safety and food to belonging, beauty and purpose. The list comes from Connor and Killian, *Connecting Across Differences* (2012), and it also appears in the Grooters series. You can see the [whole list, and the ideas that serve each need](../needs/).
+
+# About the author
+
+I’m Henrik Hillerström. I was born in Sydney, grew up in international Geneva, and have since lived and worked in nine countries. Geneva 2061 is my vision for the city I grew up in.
+
+At the University of St. Gallen, I was taught *ganzheitliches Denken*, or holistic thinking: you don’t solve a problem by looking at one part of the system. I then worked as a financial auditor at PricewaterhouseCoopers, where I learned to check claims against evidence, and later as CFO of a microfinance organisation in Geneva.
+
+In 2007, I began independent research into the root causes of illness and built a website on preventive health. It led me to a question I hadn’t expected: how much do the places we live in shape our health? To answer it, I went back to university in Australia to study urban planning, sustainable living and architecture, then trained in residential drafting. Alongside those courses, I made my own study of Christopher Alexander’s *A Pattern Language*, whose patterns run through this website.
+
+That is why Geneva 2061 looks at mindsets, health, work and relationships as well as streets and buildings. I first explored many of these ideas in fiction, in the Grooters book series, which I began writing in 2011.
+
+I use AI as an assistant to research, check sources, draft and translate. The vision, the choice of ideas and the opinions are mine, and so is the responsibility for any mistakes.
+
+## Education
+
+- **lic. oec. HSG in Business Administration** (equivalent to a master’s degree), University of St. Gallen, Switzerland (1999)
+- **Graduate Diploma in Urban and Regional Planning**, University of South Australia, now Adelaide University (2020)
+- **Diploma of Sustainable Living**, University of Tasmania (2021)
+- **Architecture**, one year of study, University of Notre Dame Australia, Fremantle (2021)
+- **Certificate IV in Residential Drafting**, South Regional TAFE, Western Australia (2023)

@@ -151,6 +151,20 @@ def prepare_extras(idea, where):
     return out
 
 
+def author_photo(meta, fallback, root, where):
+    """The photo under 'About the author'. The French page uses the English photo unless it has its own."""
+    src, external = resolve_asset(meta.get("photo"), "assets/images", where)
+    if not src:
+        src, external = resolve_asset(fallback.get("photo"), "assets/images", where)
+    if not src:
+        return ""
+    alt = escape(str(meta.get("photo_alt") or "Henrik Hillerström"))
+    caption = str(meta.get("photo_caption") or "").strip()
+    cap = f"<figcaption>{escape(caption)}</figcaption>" if caption else ""
+    url = escape(src if external else root + src)
+    return f'<figure class="author-fig"><img src="{url}" alt="{alt}">{cap}</figure>'
+
+
 def main():
     ui = load_yaml("data/ui.yml")
     ui["fr"] = typo_all(ui["fr"])
@@ -387,6 +401,8 @@ def main():
         bridge = env.get_template("bridge.html").render(
             t=ui[lang], readiness_levels=[readiness[lang][l["code"]] for l in levels])
         html = re.sub(r"<p>\s*\[\[bridge-diagram\]\]\s*</p>|\[\[bridge-diagram\]\]", lambda m: bridge, md(body))
+        photo = author_photo(meta, load_front_matter(about_src["en"])[0], "../" * depth, about_src[lang])
+        html = re.sub(r"</h1>", lambda m: "</h1>" + photo, html, count=1)  # under "About the author"
         write(lang, page_path(lang, "about"), "about.html", page_path(other, "about"), nav="about",
               page_title=meta.get("title", ui[lang]["nav_about"]), about={"title": meta.get("title", ""), "html": html})
         meta, body = load_front_matter(grooters_src[lang])

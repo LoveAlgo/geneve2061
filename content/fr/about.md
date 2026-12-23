@@ -40,3 +40,23 @@ Dans l’histoire, Belinda transforme son île par de nouvelles lois. Smaranda e
 ## Les besoins humains
 
 Une ville existe pour répondre aux besoins humains. Chaque idée est reliée aux besoins humains universels qu’elle sert : sept groupes (connexion, honnêteté, paix, jeu, bien-être physique, sens et autonomie) et environ quatre-vingts besoins, de la sécurité et la nourriture à l’appartenance, la beauté et la raison d’être. La liste vient de Connor et Killian, *Connecting Across Differences* (2012), et elle apparaît aussi dans la série des Grooters. Vous pouvez consulter [la liste complète, et les idées qui servent chaque besoin](../besoins/).
+
+# À propos de l’auteur
+
+Je m’appelle Henrik Hillerström. Je suis né à Sydney, j’ai grandi dans la Genève internationale, et j’ai depuis vécu et travaillé dans neuf pays. Genève 2061 est ma vision pour la ville où j’ai grandi.
+
+À l’Université de Saint-Gall, on m’a enseigné le *ganzheitliches Denken*, la pensée holistique : on ne résout pas un problème en n’examinant qu’une partie du système. J’ai ensuite travaillé comme auditeur financier chez PricewaterhouseCoopers, où j’ai appris à confronter les affirmations aux preuves, puis comme directeur financier d’une organisation de microfinance à Genève.
+
+En 2007, j’ai commencé des recherches indépendantes sur les causes profondes des maladies et créé un site web sur la santé préventive. Elles m’ont conduit à une question que je n’attendais pas : à quel point les lieux où nous vivons influencent-ils notre santé ? Pour y répondre, j’ai repris des études universitaires en Australie, en urbanisme, en mode de vie durable et en architecture, puis je me suis formé au dessin de bâtiments résidentiels. En parallèle, j’ai étudié par moi-même *A Pattern Language* de Christopher Alexander, dont les patterns sont présents dans tout ce site.
+
+C’est pourquoi Genève 2061 s’intéresse aux mentalités, à la santé, au travail et aux relations autant qu’aux rues et aux bâtiments. J’ai d’abord exploré beaucoup de ces idées dans la fiction, avec la série des Grooters, que j’ai commencé à écrire en 2011.
+
+J’utilise l’IA comme assistante pour faire des recherches, vérifier les sources, rédiger et traduire. La vision, le choix des idées et les opinions sont les miens, tout comme la responsabilité d’éventuelles erreurs.
+
+## Formation
+
+- **lic. oec. HSG en gestion d’entreprise** (équivalent d’un master), Université de Saint-Gall, Suisse (1999)
+- **Graduate Diploma in Urban and Regional Planning** (diplôme de troisième cycle en urbanisme et aménagement du territoire), University of South Australia, aujourd’hui Adelaide University (2020)
+- **Diploma of Sustainable Living** (diplôme en mode de vie durable), University of Tasmania (2021)
+- **Architecture**, une année d’études, University of Notre Dame Australia, Fremantle (2021)
+- **Certificate IV in Residential Drafting** (certificat de dessin de bâtiments résidentiels), South Regional TAFE, Australie-Occidentale (2023)

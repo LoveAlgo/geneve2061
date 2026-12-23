@@ -690,6 +690,17 @@ content:
   - name: body
     label: Text (write [[bridge-diagram]] on its own line where the diagram goes)
     type: rich-text
+  - name: photo
+    label: Photo of the author (JPG or PNG; shown next to “About the author”, also on the French page)
+    type: image
+    options:
+      media: images
+  - name: photo_caption
+    label: Photo caption (optional)
+    type: string
+  - name: photo_alt
+    label: Description of the photo for screen readers (optional; your name is used otherwise)
+    type: string
 - name: about_fr
   label: À propos (français)
   type: file
@@ -701,6 +712,17 @@ content:
   - name: body
     label: Text (write [[bridge-diagram]] on its own line where the diagram goes)
     type: rich-text
+  - name: photo
+    label: Photo de l’auteur (laissez vide pour reprendre celle de la page anglaise)
+    type: image
+    options:
+      media: images
+  - name: photo_caption
+    label: Légende de la photo (facultatif)
+    type: string
+  - name: photo_alt
+    label: Description de la photo pour les lecteurs d’écran (facultatif ; votre nom est utilisé sinon)
+    type: string
 - name: grooters
   label: Grooters page (English)
   type: file

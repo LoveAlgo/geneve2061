@@ -7,7 +7,7 @@ The website for the Geneva 2061 vision. Every idea is one small file in `content
 | What | File |
 | --- | --- |
 | One idea per file | `content/ideas/HEA-01.md` … |
-| The About page | `content/about.md` |
+| The About page, with the photo of the author (fields under the text) | `content/about.md`, `content/fr/about.md` |
 | The 24 themes, with French names and codes | `data/themes.yml` |
 | Verity’s walk on the home page | `data/walk.yml` |
 | Title, copyright and footer | `data/site.yml` |

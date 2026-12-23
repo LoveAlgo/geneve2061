@@ -287,3 +287,8 @@ a.lever.need:hover{background:var(--lake-soft)}
 .x-dl p{margin:.5rem 0 0}
 .needs-credit{font-size:.85rem;color:var(--muted)}
 .x-fig figcaption b{display:block;color:var(--ink)}
+/* About the author, at the end of the About page */
+.prose h1:not(:first-child){margin-top:3.5rem}
+.author-fig{float:right;width:42%;margin:.4rem 0 1rem 1.5rem}
+.author-fig ~ h2{clear:both}
+@media (max-width:560px){ .author-fig{float:none;width:100%;margin:0 0 1.2rem} }
