@@ -107,8 +107,10 @@ sources:
 - title: 'ZHAW : Potsdamer Platz, étude de cas (PDF, en anglais)'
   url: >-
     https://www.zhaw.ch/storage/lsfm/institute-zentren/iunr/oekotechnologie/zebistis/casestudies/potsdamer-platz-berlin-germany.pdf
-- title: 'Dreiseitl Consulting : Potsdamer Platz, la page des concepteurs (en anglais)'
-  url: https://www.dreiseitlconsulting.com/potsdamer-platz
+- title: >-
+    Urban Nature Atlas : gestion durable des eaux de pluie à la Potsdamer Platz (2025, en anglais)
+  url: >-
+    https://una.city/nbs/berlin-fua/sustainable-urban-drainage-system-potsdamer-platz
 - title: >-
     Conseil législatif de Hong Kong : les ressources en eau de Hong Kong (2015, en anglais)
   url: >-

@@ -10,13 +10,13 @@ summary: >-
 vision: >-
   En 2061, on peut nager au large des Bains des Pâquis, ouvrir la bouche et ne pas s’en inquiéter. L’eau
   du lac est si propre qu’elle n’a presque plus besoin de traitement avant d’arriver au robinet. Les usines,
-  les fermes, les hôpitaux et les ménages, du Valais à Genève, suivent une règle simple : une substance
-  ne peut être utilisée que si la nature sait la décomposer, ou si elle ne quitte jamais le bâtiment.
-  Chaque nouveau produit chimique doit prouver qu’il est inoffensif avant d’être utilisé, et non après
-  avoir été retrouvé dans le lac. Les agriculteurs autour du lac travaillent sans pesticides de synthèse
-  et sont payés pour l’eau propre qu’ils offrent à la région. Les mesures sont publiques, et les écoliers
-  aident à les faire. Les dernières traces de la pollution des années 2020 ont disparu il y a quelques
-  années, et on a fêté cela sur les rives.
+  les fermes et les ménages, du Valais à Genève, suivent une règle simple : une substance ne peut être
+  utilisée que si la nature sait la décomposer, ou si elle ne quitte jamais le bâtiment. Chaque nouveau
+  produit chimique doit prouver qu’il est inoffensif avant d’être utilisé, et non après avoir été retrouvé
+  dans le lac. Les agriculteurs autour du lac travaillent sans pesticides de synthèse et sont payés pour
+  l’eau propre qu’ils offrent à la région. Les mesures sont publiques, et les écoliers aident à les faire.
+  Les dernières traces de la pollution des années 2020 ont disparu il y a quelques années, et on a fêté
+  cela sur les rives.
 quote_text: >-
   Elle fut heureuse de voir l’eau de la fontaine souffler vers la ville, signe d’un beau temps persistant.
 quote_cite: Grooters, Livre 1, Partie 16 « 2061 »

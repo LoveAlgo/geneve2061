@@ -20,13 +20,13 @@ needs:
 - Integrity
 vision: >-
   In 2061, you can swim out from the Bains des Pâquis, open your mouth and not worry about it. The water
-  of the lake is so clean that it needs hardly any treatment before it reaches the tap. Factories, farms,
-  hospitals and households from Valais to Geneva follow one simple rule: a substance may only be used
-  if nature can break it down, or if it never leaves the building. Every new chemical has to prove that
-  it is harmless before it is used, not after it has been found in the lake. Farmers around the lake work
-  without synthetic pesticides and are paid for the clean water they give the region. The measurements
-  are public, and schoolchildren help to take them. The last traces of the pollution of the 2020s disappeared
-  a few years ago, and people celebrated on the shore.
+  of the lake is so clean that it needs hardly any treatment before it reaches the tap. Factories, farms
+  and households from Valais to Geneva follow one simple rule: a substance may only be used if nature
+  can break it down, or if it never leaves the building. Every new chemical has to prove that it is harmless
+  before it is used, not after it has been found in the lake. Farmers around the lake work without synthetic
+  pesticides and are paid for the clean water they give the region. The measurements are public, and schoolchildren
+  help to take them. The last traces of the pollution of the 2020s disappeared a few years ago, and people
+  celebrated on the shore.
 quote_text: >-
   And she was happy to see the water of the fountain blowing in towards the city, a sign of continued
   good weather.
