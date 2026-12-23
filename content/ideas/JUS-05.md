@@ -1,6 +1,6 @@
 ---
 id: JUS-05
-title: A Geneva youth model
+title: 'Jeune Ève: a Genevan youth model'
 theme: JUS
 readiness: done
 status: ready
@@ -128,5 +128,6 @@ notes: >-
   year. The motions also cite a 41% rise in fights and assaults in 2023, based on the juvenile court’s
   report; the commission heard that the longer trend is downward, so the page gives both. Aptitude tests
   and career guidance belong to the Work theme. Please check the summary of pattern 84 against your copy
-  of A Pattern Language.
+  of A Pattern Language. The title is a play on words: in French, “Jeune Ève” (young Eve) sounds like
+  “Genève”.
 ---

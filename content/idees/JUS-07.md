@@ -92,7 +92,7 @@ view: |-
 
   La Norvège et le Brésil montrent que ce n’est pas un rêve. Quand les gens sont traités comme des êtres humains capables de changer, la plupart changent. Enfermer des gens pour des amendes impayées, comme Genève le fait encore, ne fait qu’appauvrir les pauvres et remplir nos prisons.
 
-  Nous devons cesser de penser en termes de punition et commencer à penser en termes de réparation. Le but n’est pas de faire souffrir quelqu’un, mais de veiller à ce que le tort soit réparé et ne se reproduise jamais.
+  Nous devons cesser de penser en termes de punition et commencer à penser en termes de réparation. Le but n’est pas de faire souffrir quelqu’un, mais de veiller à ce que le tort soit réparé et ne se reproduise jamais (JUS-01).
 sources:
 - title: >-
     Université de Genève, Campus n° 163 : faut-il vider les prisons ? Entretien avec Julie de Dardel,

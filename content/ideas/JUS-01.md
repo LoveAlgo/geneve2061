@@ -21,14 +21,14 @@ needs:
 - Effectiveness
 - Awareness
 vision: >-
-  In 2061, Genevans treat every problem the way aviation treats a near miss. When something goes wrong,
-  whether a theft, a fight, an accident or a broken promise, the first question is no longer “who is guilty?”
-  but “what do we change so that this never happens again?” The people involved, their neighbours and,
-  where useful, an experienced facilitator look for the causes together: a dark passage, a lonely person,
-  a lack of money, a rule that made no sense, a need that went unmet (JUS-02). The answer is always a
-  change in the conditions, never only a punishment. Communities share what they learned, so that one
-  neighbourhood’s mistake protects all the others. Because problems are fixed at the source, each year
-  there are fewer of them.
+  In 2061, Genevans treat every problem the way aviation treats an accident or a near miss. When something
+  goes wrong, whether a theft, a fight, an accident or a broken promise, the first question is no longer
+  “who is guilty?” but “what do we change so that this never happens again?” The people involved, their
+  neighbours and, where useful, an experienced facilitator look for the causes together: a dark passage,
+  a lonely person, a lack of money, a rule that made no sense, a need that went unmet (JUS-02). The answer
+  is always a change in the conditions, never only a punishment. Communities share what they learned,
+  so that one neighbourhood’s mistake protects all the others. Because problems are fixed at the source,
+  each year there are fewer of them.
 quote_text: >-
   such things happen for a reason, although they don’t understand the cause-effect relationship because
   there is a time lag between doing something wrong and getting the punishment for it.
@@ -94,7 +94,7 @@ view: |-
 
   Most of our society still works like the panel beaters in a town with many car accidents: they work longer and longer hours repairing cars, until someone suggests teaching people to drive properly and building safer roads. Then the panel beaters have less work, and the world is a better place. The same is true of police, lawyers and courts. As long as their work depends on problems, nobody has much of an incentive to make the problems disappear.
 
-  Aviation and Swiss transport show that another way is possible. Air crash investigators don’t look for someone to punish; they look for what to change. Why shouldn’t we do the same after a burglary, a fight or a divorce?
+  Aviation and Swiss transport show that another way is possible. Air crash investigators don’t look for someone to punish; they look for what to change. Why shouldn’t we do the same after a burglary, a fight, a divorce, or even an illegally parked car?
 sensitive: false
 sources:
 - title: >-

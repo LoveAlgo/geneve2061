@@ -46,7 +46,8 @@ today_facts:
 - >-
   The canton increased its funding to Vires in 2025 and hired an additional psychologist.
 - >-
-  Geneva’s criminal policy for 2024 to 2026 includes violence and prevention among its priorities.
+  Among the priorities of Geneva’s criminal policy for 2024 to 2026 are reducing violence and preventing
+  crime.
 precedents:
 - place: Brazil
   text: >-
@@ -89,7 +90,7 @@ questions:
 view: |-
   As the monk explains to Verity in the third Grooters book, still to be published: whenever there is a problem in a society, any problem, it is because one or several of the needs on the list of universal human needs have not been met. The list is like the checklist of a mechanic: when a machine doesn’t work, you go through it until you find what went wrong. The list of about 80 universal human needs that I use comes from Jane Marantz Connor and Dian Killian’s book Connecting Across Differences (2012, p. 368), which builds on the Needs Inventory of the Center for Nonviolent Communication.
 
-  I already apply this to housemates: when someone breaks a house rule, it is worth asking which of their needs isn’t being met. And I am convinced that even the most crooked of crooks would choose a different behaviour if he were aware of all the upsides of ethical behaviour, and if his needs were met.
+  A good understanding of universal needs makes empathy easier, and empathy is a very important ingredient for avoiding or resolving a conflict.
 
   The three things people need most so that they don’t become “problematic” are positive relationships; food, clothes and shelter; and meaning in their lives. Ideally, all people have their 80 universal needs met, or at least know which ones aren’t met yet, so they can do something about it.
 sensitive: false

@@ -8,15 +8,15 @@ summary: >-
   En 2061, chaque incident, d’un cambriolage à une dispute, est suivi d’une brève analyse sans recherche
   de coupable, qui change les conditions qui l’ont rendu possible.
 vision: >-
-  En 2061, les Genevoises et les Genevois traitent chaque problème comme l’aviation traite un incident
-  évité de justesse. Quand quelque chose tourne mal, qu’il s’agisse d’un vol, d’une bagarre, d’un accident
-  ou d’une promesse non tenue, la première question n’est plus « qui est coupable ? » mais « que changer
-  pour que cela ne se reproduise jamais ? » Les personnes concernées, leurs voisins et, si c’est utile,
-  une personne expérimentée qui anime l’échange cherchent ensemble les causes : un passage sombre, une
-  personne isolée, un manque d’argent, une règle absurde, un besoin non satisfait (JUS-02). La réponse
-  est toujours un changement des conditions, jamais seulement une punition. Les communautés partagent
-  ce qu’elles ont appris, si bien que l’erreur d’un quartier protège tous les autres. Comme les problèmes
-  sont réglés à la source, il y en a chaque année un peu moins.
+  En 2061, les Genevoises et les Genevois traitent chaque problème comme l’aviation traite un accident
+  ou un incident évité de justesse. Quand quelque chose tourne mal, qu’il s’agisse d’un vol, d’une bagarre,
+  d’un accident ou d’une promesse non tenue, la première question n’est plus « qui est coupable ? » mais
+  « que changer pour que cela ne se reproduise jamais ? » Les personnes concernées, leurs voisins et,
+  si c’est utile, une personne expérimentée qui anime l’échange cherchent ensemble les causes : un passage
+  sombre, une personne isolée, un manque d’argent, une règle absurde, un besoin non satisfait (JUS-02).
+  La réponse est toujours un changement des conditions, jamais seulement une punition. Les communautés
+  partagent ce qu’elles ont appris, si bien que l’erreur d’un quartier protège tous les autres. Comme
+  les problèmes sont réglés à la source, il y en a chaque année un peu moins.
 quote_text: >-
   ces choses arrivent pour une raison, même s’ils ne comprennent pas la relation de cause à effet, parce
   qu’il y a un décalage entre le moment où l’on fait quelque chose de mal et celui où l’on en reçoit la
@@ -89,7 +89,7 @@ view: |-
 
   Notre société fonctionne encore en grande partie comme les carrossiers d’une ville où les accidents sont nombreux : ils travaillent de plus en plus d’heures à réparer des voitures, jusqu’à ce que quelqu’un propose d’apprendre aux gens à bien conduire et de construire des routes plus sûres. Les carrossiers ont alors moins de travail, et le monde se porte mieux. Il en va de même pour la police, les avocats et les tribunaux. Tant que leur travail dépend des problèmes, personne n’a vraiment intérêt à les faire disparaître.
 
-  L’aviation et les transports suisses montrent qu’une autre voie est possible. Les enquêteurs des accidents d’avion ne cherchent pas quelqu’un à punir ; ils cherchent ce qu’il faut changer. Pourquoi ne pas faire de même après un cambriolage, une bagarre ou un divorce ?
+  L’aviation et les transports suisses montrent qu’une autre voie est possible. Les enquêteurs des accidents d’avion ne cherchent pas quelqu’un à punir ; ils cherchent ce qu’il faut changer. Pourquoi ne pas faire de même après un cambriolage, une bagarre, un divorce, ou même une voiture mal parquée ?
 sources:
 - title: >-
     Canton de Genève : rapport FLAG, l’éclairage de la police cantonale, 14 août 2026

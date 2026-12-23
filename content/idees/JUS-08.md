@@ -18,7 +18,7 @@ vision: >-
   décisions sont prises ensemble, et aucune profession ne gagne davantage quand les problèmes augmentent.
   Les avocats ont mis leur esprit affûté au service de la médiation, de la recherche et de l’enseignement.
 quote_text: >-
-  Seuls ceux qui s’accrochent de manière contre nature au pouvoir ont besoin de clôtures et d’agents de
+  Seuls ceux qui s’accrochent au pouvoir de manière non naturelle ont besoin de clôtures et d’agents de
   sécurité.
 quote_cite: Grooters, Livre 2, Partie 26 « President »
 today_headline: >-

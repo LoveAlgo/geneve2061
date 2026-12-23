@@ -38,7 +38,8 @@ today_facts:
 - >-
   Le canton a augmenté son financement à Vires en 2025 et engagé un psychologue supplémentaire.
 - >-
-  La politique criminelle genevoise pour 2024 à 2026 compte la violence et la prévention parmi ses priorités.
+  Parmi les priorités de la politique criminelle genevoise pour 2024 à 2026 figurent la lutte contre la
+  violence et la prévention des délits.
 precedents:
 - place: Brésil
   text: >-
@@ -85,7 +86,7 @@ questions:
 view: |-
   Comme le moine l’explique à Verity dans le troisième livre des Grooters, pas encore publié : chaque fois qu’il y a un problème dans une société, quel qu’il soit, c’est qu’un ou plusieurs des besoins de la liste des besoins humains universels n’ont pas été satisfaits. Cette liste est comme la liste de contrôle d’un mécanicien : quand une machine ne fonctionne pas, on la parcourt jusqu’à trouver ce qui ne va pas. La liste d’environ 80 besoins humains universels que j’utilise vient du livre de Jane Marantz Connor et Dian Killian, Connecting Across Differences (2012, p. 368), qui s’appuie sur l’inventaire des besoins du Center for Nonviolent Communication.
 
-  J’applique déjà cela aux colocataires : quand quelqu’un enfreint une règle de la maison, il vaut la peine de se demander lequel de ses besoins n’est pas satisfait. Et je suis convaincu que même le plus véreux des escrocs choisirait un autre comportement s’il connaissait tous les avantages d’un comportement éthique, et si ses besoins étaient satisfaits.
+  Une bonne compréhension des besoins universels facilite l’empathie, un ingrédient très important pour éviter ou résoudre un conflit.
 
   Les trois choses dont les gens ont le plus besoin pour ne pas devenir « problématiques » sont des relations positives ; de quoi se nourrir, se vêtir et se loger ; et du sens dans leur vie. Idéalement, chacun a ses 80 besoins universels satisfaits, ou sait au moins lesquels ne le sont pas encore, pour pouvoir y remédier.
 sources:

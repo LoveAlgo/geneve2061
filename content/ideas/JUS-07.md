@@ -97,7 +97,7 @@ view: |-
 
   Norway and Brazil show that this is not a dream. When people are treated as human beings who can change, most of them do. Locking people up for unpaid fines, as Geneva still does, only makes poor people poorer and fills our prisons.
 
-  We need to stop thinking in terms of punishment and start thinking in terms of repair. The aim is not to make someone suffer, but to make sure that the harm is put right and never happens again.
+  We need to stop thinking in terms of punishment and start thinking in terms of repair. The aim is not to make someone suffer, but to make sure that the harm is put right and never happens again (JUS-01).
 sensitive: false
 sources:
 - title: >-

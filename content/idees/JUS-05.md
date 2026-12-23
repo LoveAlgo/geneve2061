@@ -1,6 +1,6 @@
 ---
 id: JUS-05
-title: Un modèle genevois pour la jeunesse
+title: 'Jeune Ève : un modèle genevois pour la jeunesse'
 status: ready
 summary: >-
   Aujourd’hui, près de la moitié des suspects d’agressions de rue identifiés par la police genevoise sont
