@@ -44,7 +44,8 @@ today_source: >-
   Canton of Geneva (2024–2026); Tribune de Genève (November 2026); Geneva Water Act (2026)
 today_facts:
 - >-
-  The same law forbids communes from reserving bathing places for their own residents.
+  The same law forbids treating bathers differently according to where they live, whether for access or
+  for the entry price.
 - >-
   SIG says that no pollution or fish deaths were found after the spill of March 2025.
 precedents:

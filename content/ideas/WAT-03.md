@@ -47,8 +47,8 @@ today_source: id·eau; City of Geneva, motion M-1633 (2021); swissinfo.ch
 today_facts:
 - The Rhône runs for 812 kilometres through Switzerland and France.
 - >-
-  Geneva’s new Water Act, in force since 4 July 2026, says that everyone must protect water and use it
-  sparingly, but it gives water no rights of its own.
+  Geneva’s new Water Act, in force since 4 July 2026, says that water is a common good, which everyone
+  must protect and use sparingly, but it gives water no rights of its own.
 precedents:
 - place: Mar Menor (Spain)
   text: >-
