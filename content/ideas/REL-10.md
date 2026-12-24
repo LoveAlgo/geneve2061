@@ -58,7 +58,12 @@ precedents:
     in workshops worldwide. In a six-year study of 130 newlyweds, husbands who accepted their wives’ influence
     had happier and more stable marriages.
   source_needed: false
-patterns: []
+patterns:
+- number: 27
+  name: Men and Women
+  text: >-
+    A city should keep a balance between the values and activities of women and men in every part of it,
+    so that neither sex dominates any neighbourhood, workplace or public place.
 path:
 - year: '2028'
   text: >-

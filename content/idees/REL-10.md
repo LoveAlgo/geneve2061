@@ -53,6 +53,12 @@ precedents:
     mariés, les maris qui acceptaient l’influence de leur femme avaient des mariages plus heureux et plus
     stables.
   source_needed: false
+patterns:
+- number: 27
+  name: Men and Women
+  text: >-
+    Une ville devrait garder un équilibre entre les valeurs et les activités des femmes et des hommes
+    dans chacune de ses parties, pour qu’aucun sexe ne domine un quartier, un lieu de travail ou un lieu public.
 path:
 - year: '2028'
   text: >-
