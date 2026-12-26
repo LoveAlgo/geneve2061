@@ -1,6 +1,7 @@
 themes:
   - code: BEA
     covers: Qualité architecturale, art public, esthétique
+    heading: "Beauté : une ville qui fait du bien à regarder"
     intro: >-
       Sur la Plaine de Plainpalais, Verity est frappée par l’harmonie des lieux,
       comme si tous les bâtiments laids avaient été remplacés par de plus beaux.
@@ -12,6 +13,7 @@ themes:
       de l’inscrire dans la loi.
   - code: COM
     covers: Information et médias, internet et réseaux numériques
+    heading: "Communication : une ville où l’on s’écoute"
     intro: >-
       La communication, c'est plus que la technologie. Dans Grooters, Verity
       remarque que les gens de son Monde de Rêve se regardent dans les yeux,
@@ -26,6 +28,7 @@ themes:
     covers: >-
       Comment on construit : matériaux, bâtiments frais, conduites et réseaux,
       chantiers
+    heading: "Construction : une ville bâtie avec fierté"
     intro: >-
       Verity découvre beaucoup de nouveaux bâtiments, qui se fondent joliment
       dans le paysage urbain. Ce qu’elle ne voit pas, c’est comment ils ont été
@@ -38,6 +41,7 @@ themes:
       relient.
   - code: ECO
     covers: Monnaie, impôts, banques, revenu de base, monnaies locales
+    heading: "Économie : une ville où l’argent sert les gens"
     intro: >-
       L’économie ne se voit pas pendant une promenade, mais Smaranda en donne la
       clé à Verity : l’offre et la demande. Tant que les gens demandent de la
@@ -50,6 +54,7 @@ themes:
     covers: >-
       Écoles, universités, formation indépendante et apprentissage tout au long
       de la vie
+    heading: "Éducation : une ville où l’on apprend à vivre"
     intro: >-
       Dans Émile (1762), Rousseau fait apprendre l'enfant par l'expérience et
       les choses plus que par les livres, et en 1912 l'Institut Jean-Jacques
@@ -62,6 +67,7 @@ themes:
     covers: >-
       Production, chauffage et rafraîchissement, maisons autonomes, énergie
       libre
+    heading: "Énergie : une ville qui produit sa propre énergie"
     intro: >-
       De retour de la Genève de 2061, Verity se souvient que la plupart des
       foyers étaient autonomes en énergie, et que Smaranda a mentionné l’énergie
@@ -74,6 +80,7 @@ themes:
       paraissent plus chauds que d’autres.
   - code: FOD
     covers: Fermes, marchés, approvisionnement local, additifs, restaurants
+    heading: "Alimentation : une ville qui connaît ses paysans"
     intro: >-
       La promenade de Verity commence au marché de la Plaine de Plainpalais,
       entre des myrtilles divines et des légumes si frais qu’ils en sont presque
@@ -87,6 +94,7 @@ themes:
     covers: >-
       Prise de décision, consentement, participation, administration, relations
       transfrontalières et extérieures
+    heading: "Gouvernance : une ville qui décide ensemble"
     intro: >-
       Au parc des Bastions, en 2061, Verity découvre un Mur des Réformateurs
       transformé : POST TENEBRAS LUX a laissé place à REFORME GENEVE. Sans
@@ -114,6 +122,7 @@ themes:
     covers: >-
       Patrimoine bâti et vivant, histoire, traditions et fêtes, identité,
       langues
+    heading: "Patrimoine et culture : une ville qui garde son âme"
     intro: >-
       Dans la Vieille-Ville de 2061, les cloches de Saint-Pierre sonnent
       toujours, et Smaranda emmène Verity dans un cercle de lecture vieux de 243
@@ -128,6 +137,7 @@ themes:
     covers: >-
       Qui habite où, accessibilité financière, coopératives, communautés
       intentionnelles, spéculation
+    heading: "Logement : une ville où chacun se sent chez soi"
     intro: >-
       Ce qui étonne le plus Verity en 2061, c’est à quel point les gens sont
       rayonnants. Ce qu’elle ne voit pas depuis la rue, c’est comment ils
@@ -141,6 +151,7 @@ themes:
     covers: >-
       Ce que l’on fabrique et transporte : artisanat, production, logistique,
       livraisons
+    heading: "Industrie : une ville qui fabrique pour durer"
     intro: >-
       Il faut des inventeurs et des entrepreneurs pour rendre la vie des gens
       meilleure, dit Smaranda à Verity, car les clients demandent rarement ce
@@ -153,6 +164,7 @@ themes:
       coordination ouverte des ressources du monde.
   - code: INT
     covers: ONU et organisations internationales, des Nations Unies renouvelées
+    heading: "Genève internationale : une ville au service du monde"
     intro: >-
       Quand les Grooters se demandent comment changer Genève, ils comprennent
       vite qu’il faudrait changer le monde entier, car tout est lié. Peu de
@@ -165,6 +177,7 @@ themes:
       établissements dans l’espace.
   - code: JUS
     covers: Droit, sécurité, police, prisons, corruption
+    heading: "Justice : une ville qui répare plutôt que de punir"
     intro: >-
       Dans l’histoire que Smaranda raconte à Verity, la plupart des criminels
       sortent de prison : on leur explique ce qui a conduit à leur comportement,
@@ -177,6 +190,7 @@ themes:
       monde comprend.
   - code: LEI
     covers: Sport, jeux, cafés, fêtes, arts de la scène, tourisme
+    heading: "Loisirs : une ville qui prend le temps de jouer"
     intro: >-
       Au parc des Bastions, Verity voit des gens jouer aux échecs sur les
       échiquiers géants, tandis que d’autres jouent aux cartes, lisent,
@@ -201,6 +215,7 @@ themes:
       meilleurs réseaux et beaucoup moins de voitures.
   - code: NAT
     covers: Arbres, parcs, biodiversité, animaux, rives du lac
+    heading: "Nature : une ville qui fait partie de la nature"
     intro: >-
       Il y a des arbres partout dans la Genève de 2061, et des cygnes blancs sur
       le lac. Au parc des Bastions, les chiens courent sans laisse, et au pied
@@ -213,7 +228,7 @@ themes:
       nous dire.
   - code: NEI
     covers: Forme urbaine, densité, centres locaux, villages
-    heading: "Quartiers : une ville de villages."
+    heading: "Quartiers : une ville de villages"
     intro: >-
       Lors de sa promenade dans la Genève de 2061, Verity passe du marché de la
       Plaine de Plainpalais au parc des Bastions, puis monte vers la
@@ -225,6 +240,7 @@ themes:
       verdure et un design urbain que l'on reconnaît.
   - code: POP
     covers: Démographie, vieillissement, migrations, la Grande Migration
+    heading: "Population : une ville qui gagne en sagesse, pas en taille"
     intro: >-
       Verity remarque que même les personnes âgées de 2061 sont rayonnantes. Les
       plans officiels se demandent surtout combien de personnes vivront à
@@ -237,6 +253,7 @@ themes:
       l’endroit qui est fait pour elles.
   - code: REL
     covers: Famille, couple, amitié, solitude, vie communautaire
+    heading: "Relations : une ville où personne n’est seul"
     intro: >-
       Au parc des Bastions, des gens s’enlacent sur les bancs et sur la pelouse.
       Puis, dans un vieux cercle de lecture, Verity tient le Cristal d’Amour
@@ -249,6 +266,7 @@ themes:
       ni de violence.
   - code: RES
     covers: Institutions de recherche, front de la recherche, IA
+    heading: "Recherche : une ville qui ose poser toutes les questions"
     intro: >-
       Dans Grooters, Arrendee est une île où quelque 800 chercheurs vivent,
       jouent et travaillent ensemble, avec pour but de lever tout ce qui empêche
@@ -259,6 +277,7 @@ themes:
       répondre aux questions de la frontière de la recherche genevoise.
   - code: WAS
     covers: Recyclage, réparation, réemploi, économie circulaire
+    heading: "Déchets : une ville qui ne jette presque rien"
     intro: >-
       La Genève que Verity découvre en 2061 est belle et bien entretenue. Une
       ville propre, c’est une ville qui ramasse bien ses déchets, mais surtout
@@ -271,6 +290,7 @@ themes:
       internationale qui œuvre pour des océans propres.
   - code: WAT
     covers: Lac et rivières, eau potable, eaux de pluie, eaux usées, crues
+    heading: "Eau : une ville qui prend soin de son lac et de ses rivières"
     intro: >-
       Au Jardin Anglais, Verity s’assoit au bord de l’eau et regarde le Jet
       d’Eau. Aucun bateau à moteur ne se fait entendre, seuls des voiliers
@@ -282,6 +302,7 @@ themes:
       pour le bon usage, et de ce que l’eau a peut-être encore à nous apprendre.
   - code: WOR
     covers: Emplois, métiers, orientation professionnelle, placement
+    heading: "Travail : une ville où l’on aime ce que l’on fait"
     intro: >-
       Dans l’histoire que Smaranda raconte à Verity, des conseillers en
       orientation aident les gens malheureux à trouver leur mission dans la vie.
@@ -312,6 +333,7 @@ themes:
     covers: >-
       Astronomie, recherche et industrie spatiales, exploration spatiale, ciel
       nocturne
+    heading: "Espace : une ville qui regarde vers les étoiles"
     intro: >-
       Dans Grooters, Livre 2, Verity visite Marstone, une ville de trois
       millions d’habitants sur Mars, où l’histoire de l’humanité est gravée sur
