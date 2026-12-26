@@ -862,12 +862,6 @@ content:
   - name: description
     label: Description for search engines
     type: text
-  - name: related_themes
-    label: Theme pages that show a link to this page
-    type: select
-    options:
-      multiple: true
-      values: *id001
   - name: body
     label: "Text (Markdown; [words](POP-07) links to an idea)"
     type: text

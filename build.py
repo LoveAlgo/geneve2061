@@ -345,10 +345,9 @@ def main():
             return p + SECTION[lang][kind] + "/"
         return p
 
-    # The page comparing Geneva 2061 with the official plans, and the themes that link to it
+    # The page comparing Geneva 2061 with the official plans
     compare_src = {"en": "content/geneva-2050.md", "fr": "content/fr/geneve-2050.md"}
     has_compare = all((ROOT / p).exists() for p in compare_src.values())
-    compare_themes = load_front_matter(compare_src["en"])[0].get("related_themes") or []
 
     written = []  # (page, source file used for its date in the sitemap)
 
@@ -370,7 +369,7 @@ def main():
             idea_url=lambda i: root + page_path(lang, "idea", i["id"]),
             needs_url=root + page_path(lang, "needs"),
             need_url=lambda n: root + page_path(lang, "needs") + "#" + slug(n),
-            compare_url=root + page_path(lang, "compare") if has_compare else "", compare_themes=compare_themes,
+            compare_url=root + page_path(lang, "compare") if has_compare else "",
             site_url=SITE_URL, page_url=f"{SITE_URL}/{rel}",
             alt_url=f"{SITE_URL}/{alt}" if translated else "",
             **ctx)
@@ -526,6 +525,8 @@ def main():
             return f"]({root}{link_index[lang][code][0]})"
 
         html = label_tables(md(re.sub(r"\]\(([A-Za-z]{3}-\d{2})\)", idea_link, body)))
+        # Links to other websites open in a new tab
+        html = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', html)
         write(lang, rel, "compare.html", page_path(other, "compare"), nav="about", source=compare_src[lang],
               page_title=meta.get("title", ""), description=meta.get("description"),
               page=dict(title=meta.get("title", ""), html=html))
