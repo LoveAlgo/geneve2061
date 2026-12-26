@@ -2,8 +2,20 @@
 {% from "macros.html" import badge with context %}
 {% import "side.html" as side with context %}
 {% block main %}
+{# Previous / next theme, in the same alphabetical order as the Themes page. The first and last themes link to each other. #}
+{% macro theme_nav() %}
+{% set all = themes | sort(attribute='sortkey') | list %}
+{% set i = (all | map(attribute='key') | list).index(th.key) %}
+{% set p = all[i - 1] %}
+{% set n = all[(i + 1) % (all | length)] %}
+<nav class="crumbs idea-nav" style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem">
+  <span style="flex:1;text-align:left"><a href="{{ theme_url(p.key) }}" title="{{ p.name }}" rel="prev">←&nbsp;{{ p.code }}</a></span>
+  <span style="flex:2;text-align:center"><a href="{{ base }}themes/">{{ t.themes_title }}</a> / {{ th.name }}</span>
+  <span style="flex:1;text-align:right"><a href="{{ theme_url(n.key) }}" title="{{ n.name }}" rel="next">{{ n.code }}&nbsp;→</a></span>
+</nav>
+{% endmacro %}
+{{ theme_nav() }}
 <div class="measure">
-  <p class="crumbs"><a href="{{ base }}themes/">{{ t.themes_title }}</a> / {{ th.name }}</p>
   <h1>{{ th.heading or th.name }}</h1>
   {% if th.intro_html %}<div class="lede">{{ th.intro_html | safe }}</div>{% else %}<p class="lede">{{ th.covers }}.</p>{% endif %}
 </div>
@@ -20,5 +32,6 @@
 {% else %}
 <div class="measure"><div class="stub">{{ t.theme_empty }}</div></div>
 {% endif %}
+<div style="margin-top:2.5rem">{{ theme_nav() }}</div>
 {% endblock %}
 {% block aside %}{% if th.ideas %}{{ side.levels(th.by) }}{% else %}{{ side.levels() }}{% endif %}{{ side.download() }}{% endblock %}
