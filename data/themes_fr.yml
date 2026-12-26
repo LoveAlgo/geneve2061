@@ -1,6 +1,15 @@
 themes:
   - code: BEA
     covers: Qualité architecturale, art public, esthétique
+    intro: >-
+      Sur la Plaine de Plainpalais, Verity est frappée par l’harmonie des lieux,
+      comme si tous les bâtiments laids avaient été remplacés par de plus beaux.
+      Aucune publicité nulle part, et même l’entrée du métro est magnifiquement
+      décorée. Dans Genève 2061, la beauté est un besoin humain comme les
+      autres, car ce que nous voyons chaque jour autour de nous influence ce que
+      nous ressentons. Les idées ci-dessous vont des règles que suivent artistes
+      et bâtisseurs depuis des siècles jusqu’aux moyens de mesurer la beauté et
+      de l’inscrire dans la loi.
   - code: COM
     covers: Information et médias, internet et réseaux numériques
     intro: >-
@@ -17,8 +26,26 @@ themes:
     covers: >-
       Comment on construit : matériaux, bâtiments frais, conduites et réseaux,
       chantiers
+    intro: >-
+      Verity découvre beaucoup de nouveaux bâtiments, qui se fondent joliment
+      dans le paysage urbain. Ce qu’elle ne voit pas, c’est comment ils ont été
+      construits. Dans l’histoire que lui raconte Smaranda, sa guide, les
+      architectes font graver leur nom sur leurs bâtiments, pour ne jamais rien
+      construire dont ils ne seraient pas fiers. Genève 2061 construit dans cet
+      esprit, à taille humaine et avec des matériaux qui poussent ou qui sortent
+      du sol tout près. Les idées ci-dessous portent sur les bâtiments, sur
+      celles et ceux qui les font, et sur les conduites et les rues qui les
+      relient.
   - code: ECO
     covers: Monnaie, impôts, banques, revenu de base, monnaies locales
+    intro: >-
+      L’économie ne se voit pas pendant une promenade, mais Smaranda en donne la
+      clé à Verity : l’offre et la demande. Tant que les gens demandent de la
+      malbouffe ou des armes, quelqu’un leur en fournira, et quand ils demandent
+      mieux, l’offre suit. Les idées ci-dessous appliquent le même bon sens à
+      Genève : des entreprises honnêtes, des objets que l’on partage et que l’on
+      répare, un revenu de base pour tous, des impôts plus simples, et des
+      investisseurs qui pensent à la ville de 2061.
   - code: EDU
     covers: >-
       Écoles, universités, formation indépendante et apprentissage tout au long
@@ -35,8 +62,27 @@ themes:
     covers: >-
       Production, chauffage et rafraîchissement, maisons autonomes, énergie
       libre
+    intro: >-
+      De retour de la Genève de 2061, Verity se souvient que la plupart des
+      foyers étaient autonomes en énergie, et que Smaranda a mentionné l’énergie
+      libre. Les idées ci-dessous partent de ce que l’on sait déjà faire : la
+      chaleur du lac et du sous-sol, de beaux toits solaires, des logements qui
+      stockent leur propre énergie. Elles avancent ensuite vers la frontière de
+      la recherche : l’énergie venue de l’espace, et le rêve de Nikola Tesla,
+      l’énergie pour tous. Les deux dernières s’intéressent aux gens plutôt
+      qu’aux centrales : ce qui nous recharge, et pourquoi certains logements
+      paraissent plus chauds que d’autres.
   - code: FOD
     covers: Fermes, marchés, approvisionnement local, additifs, restaurants
+    intro: >-
+      La promenade de Verity commence au marché de la Plaine de Plainpalais,
+      entre des myrtilles divines et des légumes si frais qu’ils en sont presque
+      luisants. Un peu plus loin, la grande chaîne de restauration rapide a
+      disparu, et un bistrot authentique a remplacé le café de franchise. Dans
+      Genève 2061, la nourriture est fraîche, naturelle et locale, et la plupart
+      des gens connaissent les paysans qui la produisent. Les idées ci-dessous
+      visent à en produire davantage tout près, à la manger avec bon sens, à
+      n’en gaspiller presque rien, et à faire en sorte que personne n’en manque.
   - code: GOV
     covers: >-
       Prise de décision, consentement, participation, administration, relations
@@ -68,20 +114,79 @@ themes:
     covers: >-
       Patrimoine bâti et vivant, histoire, traditions et fêtes, identité,
       langues
+    intro: >-
+      Dans la Vieille-Ville de 2061, les cloches de Saint-Pierre sonnent
+      toujours, et Smaranda emmène Verity dans un cercle de lecture vieux de 243
+      ans, où le temps semble s’être arrêté. L’année elle-même est un clin d’œil
+      : 2061, c’est 1602, l’année de l’Escalade, lue à l’envers. Le patrimoine
+      est ce qui distingue Genève de toutes les autres villes : ses bâtiments,
+      mais aussi ses fêtes, ses métiers et ses noms de rues. Les idées
+      ci-dessous visent à le garder vivant : protéger ce que les gens aiment,
+      construire aujourd’hui ce qui méritera d’être protégé demain, et célébrer
+      les vivants autant que le passé.
   - code: HOU
     covers: >-
       Qui habite où, accessibilité financière, coopératives, communautés
       intentionnelles, spéculation
+    intro: >-
+      Ce qui étonne le plus Verity en 2061, c’est à quel point les gens sont
+      rayonnants. Ce qu’elle ne voit pas depuis la rue, c’est comment ils
+      habitent. Aujourd’hui, Genève manque de logements parce que beaucoup trop
+      de gens doivent vivre là où se trouvent les emplois et l’argent. Genève
+      2061 part d’une autre question : où, et avec qui, chacun de nous
+      s’épanouirait-il ? Les idées ci-dessous en découlent : des immeubles qui
+      appartiennent à leurs habitants, des voisins qui se choisissent, des
+      espaces à partager, et des prix justes à chaque étape de la vie.
   - code: IND
     covers: >-
       Ce que l’on fabrique et transporte : artisanat, production, logistique,
       livraisons
+    intro: >-
+      Il faut des inventeurs et des entrepreneurs pour rendre la vie des gens
+      meilleure, dit Smaranda à Verity, car les clients demandent rarement ce
+      qui n’existe pas encore. Dans Genève 2061, l’industrie fabrique moins de
+      choses, mais elle les fabrique bien, tout près et avec cœur. La ville a
+      une longueur d’avance : ses montres, ses bijoux et ses parfums sont connus
+      dans le monde entier. Les idées ci-dessous s’appuient sur ces
+      savoir-faire, ramènent la production dans la région, du chanvre aux
+      meubles, et transforment le négoce genevois de matières premières en une
+      coordination ouverte des ressources du monde.
   - code: INT
     covers: ONU et organisations internationales, des Nations Unies renouvelées
+    intro: >-
+      Quand les Grooters se demandent comment changer Genève, ils comprennent
+      vite qu’il faudrait changer le monde entier, car tout est lié. Peu de
+      villes sont mieux placées pour essayer : la Croix-Rouge est née ici, et
+      les Nations Unies y travaillent. Genève 2061 imagine une Genève
+      internationale plus légère, plus proche des habitants de la ville, et plus
+      apte à prévenir les conflits. Les idées ci-dessous donnent une voix à
+      chaque communauté, cherchent le consentement, forment les pilotes du
+      Vaisseau Terre, et coordonnent ce qui nous concerne tous, jusqu’aux
+      établissements dans l’espace.
   - code: JUS
     covers: Droit, sécurité, police, prisons, corruption
+    intro: >-
+      Dans l’histoire que Smaranda raconte à Verity, la plupart des criminels
+      sortent de prison : on leur explique ce qui a conduit à leur comportement,
+      et on les aide à trouver leurs passions dans la vie. Genève 2061 regarde
+      chaque conflit de la même façon. Derrière le tort, il y a généralement un
+      besoin non satisfait, et la meilleure justice est celle qui évite le tort
+      suivant. Les idées ci-dessous vont de la prévention à la réparation : un
+      socle sûr sous chacun, des voisins qui s’entendent, des communautés qui
+      règlent leurs propres conflits, et quelques règles claires que tout le
+      monde comprend.
   - code: LEI
     covers: Sport, jeux, cafés, fêtes, arts de la scène, tourisme
+    intro: >-
+      Au parc des Bastions, Verity voit des gens jouer aux échecs sur les
+      échiquiers géants, tandis que d’autres jouent aux cartes, lisent,
+      discutent ou s’enlacent sur la pelouse. Des artistes de rue chantent et
+      jouent sur des instruments originaux. Voilà à quoi ressemble une ville où
+      les gens ont du temps. Genève 2061 leur en donne davantage, et leur permet
+      d’en profiter ensemble. Les idées ci-dessous proposent de jouer pour le
+      plaisir plutôt que pour gagner, de garder la forme en plein air,
+      d’accueillir les visiteurs comme des amis, et de rendre la vie plus
+      sereine aux gens de l’hôtellerie et de la restauration.
   - code: MOB
     covers: Marche, vélo, métro, véhicules
     heading: "Mobilité : une ville où se déplacer est un plaisir"
@@ -96,6 +201,16 @@ themes:
       meilleurs réseaux et beaucoup moins de voitures.
   - code: NAT
     covers: Arbres, parcs, biodiversité, animaux, rives du lac
+    intro: >-
+      Il y a des arbres partout dans la Genève de 2061, et des cygnes blancs sur
+      le lac. Au parc des Bastions, les chiens courent sans laisse, et au pied
+      du Mur des Réformateurs, Verity observe un chien et un chat qui jouent
+      ensemble. Aujourd’hui, nous voyons souvent la nature comme extérieure à la
+      ville, à visiter le week-end. Dans Genève 2061, nous savons que nous en
+      faisons partie. Les idées ci-dessous ramènent en ville les arbres, les
+      ruisseaux, les animaux sauvages et le ciel étoilé, rendent leur liberté
+      aux animaux de compagnie, et se demandent ce que les animaux auraient à
+      nous dire.
   - code: NEI
     covers: Forme urbaine, densité, centres locaux, villages
     heading: "Quartiers : une ville de villages."
@@ -110,8 +225,28 @@ themes:
       verdure et un design urbain que l'on reconnaît.
   - code: POP
     covers: Démographie, vieillissement, migrations, la Grande Migration
+    intro: >-
+      Verity remarque que même les personnes âgées de 2061 sont rayonnantes. Les
+      plans officiels se demandent surtout combien de personnes vivront à
+      Genève, et comment les loger toutes. Genève 2061 pose deux autres
+      questions : qui s’épanouirait vraiment ici, et de quoi chacun a-t-il
+      besoin à chaque étape de sa vie ? Certains partiront, d’autres seront
+      attirés par Genève, et la ville elle-même cessera de grandir. Les idées
+      ci-dessous suivent la vie de la naissance à la vieillesse, et préparent la
+      Grande Migration, où des milliards de personnes rejoindront librement
+      l’endroit qui est fait pour elles.
   - code: REL
     covers: Famille, couple, amitié, solitude, vie communautaire
+    intro: >-
+      Au parc des Bastions, des gens s’enlacent sur les bancs et sur la pelouse.
+      Puis, dans un vieux cercle de lecture, Verity tient le Cristal d’Amour
+      entre ses mains. C’est le plus puissant de tous les cristaux, lui dit
+      Smaranda, mais aussi le plus difficile à matérialiser : pour l’obtenir,
+      Verity doit créer le monde qu’elle vient de parcourir. Les idées
+      ci-dessous cherchent à faire une place à l’amour dans ce monde, dans les
+      couples, les familles, les amitiés et les communautés de toutes sortes,
+      avec plus de tendresse, des accords plus clairs, et sans plus de solitude
+      ni de violence.
   - code: RES
     covers: Institutions de recherche, front de la recherche, IA
     intro: >-
@@ -124,10 +259,39 @@ themes:
       répondre aux questions de la frontière de la recherche genevoise.
   - code: WAS
     covers: Recyclage, réparation, réemploi, économie circulaire
+    intro: >-
+      La Genève que Verity découvre en 2061 est belle et bien entretenue. Une
+      ville propre, c’est une ville qui ramasse bien ses déchets, mais surtout
+      une ville qui en produit très peu. La nature montre comment faire : dans
+      une forêt, rien ne se jette, et ce qu’un être vivant laisse derrière lui
+      en nourrit un autre. Les idées ci-dessous suivent cet exemple : des
+      courses sans emballage, une seconde vie pour les objets et les plastiques,
+      des restes de cuisine et même des toilettes qui nourrissent la terre, des
+      enfants qui apprennent à prendre soin de la Terre, et une Genève
+      internationale qui œuvre pour des océans propres.
   - code: WAT
     covers: Lac et rivières, eau potable, eaux de pluie, eaux usées, crues
+    intro: >-
+      Au Jardin Anglais, Verity s’assoit au bord de l’eau et regarde le Jet
+      d’Eau. Aucun bateau à moteur ne se fait entendre, seuls des voiliers
+      glissent en silence. Genève doit beaucoup à son lac et à ses rivières, et
+      pourtant, aujourd’hui, elle se contente surtout de canaliser l’eau, de
+      l’utiliser et de l’évacuer. Genève 2061 la traite comme un être vivant.
+      Les idées ci-dessous parlent d’un lac assez propre pour y boire, de
+      rivières où se baigner, de rues qui absorbent la pluie, de la bonne eau
+      pour le bon usage, et de ce que l’eau a peut-être encore à nous apprendre.
   - code: WOR
     covers: Emplois, métiers, orientation professionnelle, placement
+    intro: >-
+      Dans l’histoire que Smaranda raconte à Verity, des conseillers en
+      orientation aident les gens malheureux à trouver leur mission dans la vie.
+      Dans Genève 2061, le travail part de la même idée : une activité qui a du
+      sens est un besoin humain, et personne ne devrait accepter un emploi juste
+      pour survivre. Comme un revenu de base couvre l’essentiel, les gens
+      choisissent un travail qui compte pour eux. Les idées ci-dessous aident
+      chacun à découvrir ses aptitudes et sa voie, rapprochent le travail, le
+      logement et les amis, et offrent un nouveau départ à chaque personne dont
+      l’emploi disparaît.
   - code: CAL
     covers: >-
       Routes silencieuses, technologie silencieuse, solutions de réduction du
@@ -148,3 +312,13 @@ themes:
     covers: >-
       Astronomie, recherche et industrie spatiales, exploration spatiale, ciel
       nocturne
+    intro: >-
+      Dans Grooters, Livre 2, Verity visite Marstone, une ville de trois
+      millions d’habitants sur Mars, où l’histoire de l’humanité est gravée sur
+      les bâtiments en symboles Bliss. Genève a son propre lien avec les autres
+      mondes : en 1995, des astronomes de son observatoire ont découvert la
+      première planète autour d’un autre soleil. Le jour où nous nous y
+      installerons, il faudra se comprendre et s’entendre. Les idées ci-dessous
+      portent sur des langues, des réseaux et des villes pour plus d’une
+      planète, sur la vie au-delà de la Terre, et sur la recherche des mondes où
+      les humains pourraient vivre le mieux.
