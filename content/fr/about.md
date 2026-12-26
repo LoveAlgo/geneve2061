@@ -29,7 +29,7 @@ Chaque idée suit la même structure : à quoi ressemble Genève en 2061 ; un fa
 
 La plus grande partie de Genève 2061 est un pont à construire, pas un acte de foi. Chaque idée est placée sur l’un des quatre ponts, selon la part du chemin qui existe déjà.
 
-[[bridge-diagram]]
+\[\[bridge-diagram\]\]
 
 Avant de juger impossible l’une de ces idées, regardez 34 ans en arrière. En 1993, le CERN, ici à Genève, mettait le World Wide Web dans le domaine public, et presque personne n’imaginait à quel point il allait changer nos vies. Nous avons devant nous les mêmes 34 ans, et un nouvel allié puissant, l’intelligence artificielle, pour trouver les solutions qui manquent encore. Et la plupart des idées de ce site n’exigent aucune invention : seulement une décision. « Impossible » veut souvent simplement dire « pas encore ».
 
@@ -60,3 +60,7 @@ J’utilise l’IA comme assistante pour faire des recherches, vérifier les sou
 - **Diploma of Sustainable Living** (diplôme en mode de vie durable), University of Tasmania (2021)
 - **Architecture**, une année d’études, University of Notre Dame Australia, Fremantle (2021)
 - **Certificate IV in Residential Drafting** (certificat de dessin de bâtiments résidentiels), South Regional TAFE, Australie-Occidentale (2023)
+
+# Contact
+
+Vous avez une remarque constructive, ou une idée à ajouter à ce site ? Écrivez-moi : \[[contact@geneve2061.ch](mailto:contact@geneve2061.ch)\]([mailto:contact@geneve2061.ch](mailto:contact@geneve2061.ch)). Je lis tous les messages.
