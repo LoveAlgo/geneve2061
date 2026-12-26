@@ -82,8 +82,10 @@ precedents:
     text: >-
       is where the great Zeppelins of the 1920s and 1930s were built, beside Lake
       Constance. They crossed the Atlantic in two or three days, with cabins and
-      freshly cooked meals. Since 2001, a new generation filled with helium, which
-      does not burn, has carried passengers on sightseeing flights over the lake.
+      freshly cooked meals. Since 2001, a new generation, the Zeppelin NT, has
+      carried passengers on sightseeing flights. It is filled with helium, which
+      does not burn. The flights began over the lake, and today they also take
+      place over German cities such as Cologne, Frankfurt and Munich.
     source_needed: false
   - place: Paris and Venice
     text: >-
@@ -179,6 +181,8 @@ sources:
     url: https://www.worldhistory.org/article/2752/the-transatlantic-zeppelins/
   - title: "Wikipedia: Zeppelin NT"
     url: https://en.wikipedia.org/wiki/Zeppelin_NT
+  - title: "Deutsche Zeppelin-Reederei: overview of Zeppelin NT flights in Germany"
+    url: https://zeppelinflug.de/en/zeppelin-flights/overview
   - title: "Belmond: Venice Simplon-Orient-Express, our history"
     url: https://www.belmond.com/en/stories/history-of-the-venice-simplon-orient-express
   - title: "Twiliner: night bus destinations"
