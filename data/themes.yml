@@ -4,6 +4,7 @@ themes:
     covers: Architecture quality, public art, aesthetics
     name_fr: Beauté
     code_fr: BEA
+    heading: "Beauty: a city that feels good to look at"
     intro: >-
       On the Plaine de Plainpalais, Verity is struck by how harmonious
       everything is, as if all the ugly buildings had been replaced with more
@@ -18,6 +19,7 @@ themes:
     covers: News and media, internet and digital networks
     name_fr: Communication
     code_fr: COM
+    heading: "Communication: a city where people listen to each other"
     intro: >-
       Communication is more than technology. In Grooters, Verity notices that
       the people of her Dream World look each other in the eye, while the people
@@ -32,6 +34,7 @@ themes:
     covers: "How we build: materials, cool buildings, pipes and networks, roadworks"
     name_fr: Construction
     code_fr: CON
+    heading: "Construction: a city built with pride"
     intro: >-
       Verity discovers many new buildings that blend beautifully into the
       cityscape. What she can’t see is how they were built. In the story that
@@ -46,6 +49,7 @@ themes:
     covers: Money, taxes, banks, basic income, local currencies
     name_fr: Économie
     code_fr: ECO
+    heading: "Economy: a city where money serves people"
     intro: >-
       Verity can’t see the economy on her walk, but Smaranda gives her the key
       to it: supply and demand. As long as people demand junk food or weapons,
@@ -58,6 +62,7 @@ themes:
     covers: Schools, universities, independent learning, lifelong learning
     name_fr: Éducation
     code_fr: EDU
+    heading: "Education: a city where you learn how to live"
     intro: >-
       In Rousseau's Émile (1762), a child learns from experience and things more
       than from books, and in 1912 the Institut Jean-Jacques Rousseau made
@@ -70,6 +75,7 @@ themes:
     covers: Production, heating and cooling, off-grid homes, free energy
     name_fr: Énergie
     code_fr: ENE
+    heading: "Energy: a city that powers itself"
     intro: >-
       Back from the Geneva of 2061, Verity remembers that most households were
       off the grid, and that Smaranda mentioned something about free energy. The
@@ -84,6 +90,7 @@ themes:
     covers: Farms, markets, local sourcing, additives, eateries
     name_fr: Alimentation
     code_fr: ALI
+    heading: "Food: a city that knows its farmers"
     intro: >-
       Verity’s walk begins at the market on the Plaine de Plainpalais, among
       heavenly blueberries and vegetables so fresh that they almost glow. A
@@ -99,6 +106,7 @@ themes:
       external relations
     name_fr: Gouvernance
     code_fr: GOU
+    heading: "Governance: a city that decides together"
     intro: >-
       In the Parc des Bastions, in 2061, Verity finds the Reformation Wall
       changed: POST TENEBRAS LUX has given way to REFORME GENEVE. Without its
@@ -130,6 +138,7 @@ themes:
       languages
     name_fr: Patrimoine et culture
     code_fr: PAT
+    heading: "Heritage and culture: a city that keeps its soul"
     intro: >-
       In the Old Town of 2061, the bells of Saint-Pierre still ring, and
       Smaranda takes Verity to a 243-year-old book club where time seems to have
@@ -146,6 +155,7 @@ themes:
       speculation
     name_fr: Logement
     code_fr: LOG
+    heading: "Housing: a city where everyone feels at home"
     intro: >-
       What astonishes Verity most in 2061 is how radiant people look. What she
       can’t see from the street is how they live. Today, Geneva lacks housing
@@ -159,6 +169,7 @@ themes:
     covers: "What we make and move: crafts, manufacturing, logistics, deliveries"
     name_fr: Industrie
     code_fr: IND
+    heading: "Industry: a city that makes things to last"
     intro: >-
       We need inventors and entrepreneurs to make people’s lives better,
       Smaranda tells Verity, because customers rarely ask for something that
@@ -173,6 +184,7 @@ themes:
     covers: UN and international organisations, a renewed United Nations
     name_fr: Genève internationale
     code_fr: INT
+    heading: "International Geneva: a city at the service of the world"
     intro: >-
       When the Grooters discuss how to change Geneva, they soon realise that
       they would have to change the whole world, because everything is
@@ -187,6 +199,7 @@ themes:
     covers: Law, safety, police, prisons, corruption
     name_fr: Justice
     code_fr: JUS
+    heading: "Justice: a city that repairs rather than punishes"
     intro: >-
       In the story that Smaranda tells Verity, most criminals are let out of
       prison: they learn what led to their behaviour, and get help to find their
@@ -201,6 +214,7 @@ themes:
     covers: Sport, games, cafés, festivals, performing arts, tourism
     name_fr: Loisirs
     code_fr: LOI
+    heading: "Leisure: a city that takes time to play"
     intro: >-
       In the Parc des Bastions, Verity finds people playing chess on the giant
       boards, while others play cards, read, chat or embrace on the lawn. Street
@@ -227,6 +241,7 @@ themes:
     covers: Trees, parks, biodiversity, animals, lakeshore
     name_fr: Nature
     code_fr: NAT
+    heading: "Nature: a city that is part of nature"
     intro: >-
       There are trees all over the Geneva of 2061, and white swans on the lake.
       In the Parc des Bastions, dogs run around without a leash, and at the foot
@@ -240,7 +255,7 @@ themes:
     covers: Urban form, density, local centres, villages
     name_fr: Quartiers
     code_fr: QUA
-    heading: "Neighbourhoods: a city of villages."
+    heading: "Neighbourhoods: a city of villages"
     intro: >-
       On her walk through Geneva in 2061, Verity crosses from the market on the
       Plaine de Plainpalais to the Parc des Bastions, then up to the Old Town,
@@ -254,6 +269,7 @@ themes:
     covers: Demographics, ageing, migration, the Great Migration
     name_fr: Population
     code_fr: POP
+    heading: "Population: a city that grows wiser, not bigger"
     intro: >-
       Verity notices that even the older people of 2061 look radiant. Official
       plans mostly ask how many people will live in Geneva, and how to house
@@ -268,6 +284,7 @@ themes:
     covers: Family, couples, friendship, loneliness, community life
     name_fr: Relations
     code_fr: REL
+    heading: "Relationships: a city where no one is alone"
     intro: >-
       In the Parc des Bastions, people embrace on the benches and on the lawn.
       In an old book club, Verity then holds the Crystal of Love in her hands.
@@ -282,6 +299,7 @@ themes:
     covers: Research institutions, the research frontier, AI
     name_fr: Recherche
     code_fr: REC
+    heading: "Research: a city that dares to ask every question"
     intro: >-
       In Grooters, Arrendee is an island where about 800 researchers live, play
       and work together, with the aim of removing anything that stands in the
@@ -295,6 +313,7 @@ themes:
     covers: Recycling, repair, reuse, circular economy
     name_fr: Déchets
     code_fr: DEC
+    heading: "Waste: a city that throws almost nothing away"
     intro: >-
       The Geneva that Verity discovers in 2061 is beautiful and well kept. A
       clean city is one that collects its rubbish properly, but above all one
@@ -309,6 +328,7 @@ themes:
     covers: Lake and rivers, drinking water, rainwater, sewage, floods
     name_fr: Eau
     code_fr: EAU
+    heading: "Water: a city that cares for its lake and rivers"
     intro: >-
       In the Jardin Anglais, Verity sits down next to the water and watches the
       Jet d’Eau. There are no motorboats to be heard, only sailing boats gliding
@@ -322,6 +342,7 @@ themes:
     covers: Jobs, occupations, career guidance, placement
     name_fr: Travail
     code_fr: TRA
+    heading: "Work: a city where people love what they do"
     intro: >-
       In the story that Smaranda tells Verity, career advisers help unhappy
       people find their mission in life. Work in Geneva 2061 starts from the
@@ -351,6 +372,7 @@ themes:
     covers: Astronomy, space research and industry, space exploration, the night sky
     name_fr: Espace
     code_fr: ESP
+    heading: "Space: a city that looks to the stars"
     intro: >-
       In Grooters Book 2, Verity visits Marstone, a city of three million people
       on Mars, where the history of humanity is chiselled into the buildings in
