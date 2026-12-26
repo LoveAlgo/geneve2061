@@ -36,4 +36,4 @@ Cette page peut être mise à jour à tout moment. La date en haut de la page in
 
 ## Contact
 
-Pour toute question sur cette page ou sur vos données, écrivez à [henrik@thegrooters.com](mailto:henrik@thegrooters.com).
+Pour toute question sur cette page ou sur vos données, [écrivez-nous](mailto:contact@geneve2061.ch).
