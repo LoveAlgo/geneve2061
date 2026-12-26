@@ -73,6 +73,9 @@ en:
     reshape: the work of urban planners on streets, buildings and parks. With it, <em>réformer</em>
     means to reform mindsets, laws and institutions, as Calvin did. Geneva 2061 needs both.
   side_reform_cite: As Verity explains in Grooters, Book 1.
+  side_compare_title: And the official plans?
+  side_compare_text: Where Geneva 2061 agrees with Grand Genève 2050 and the canton’s Plan directeur, and where it differs.
+  side_compare_link: Compare the visions
   side_progress_title: The site so far
   side_progress_ideas: ideas published
   side_progress_themes: "themes started, out of {n}"
@@ -183,6 +186,9 @@ fr:
     <em>réformer</em>, c’est transformer les mentalités, les lois et les institutions, comme l’a fait Calvin.
     Genève 2061 a besoin des deux.
   side_reform_cite: Comme l’explique Verity dans Grooters, Livre 1.
+  side_compare_title: Et les plans officiels ?
+  side_compare_text: Ce que Genève 2061 partage avec le Grand Genève 2050 et le Plan directeur du canton, et ce qui les sépare.
+  side_compare_link: Comparer les visions
   side_progress_title: Le site à ce jour
   side_progress_ideas: idées publiées
   side_progress_themes: "thèmes entamés sur {n}"

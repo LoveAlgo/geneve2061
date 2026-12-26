@@ -851,6 +851,40 @@ content:
   - name: credit
     label: Ligne de source en bas de la page
     type: text
+- name: compare
+  label: Geneva 2050 and 2061 page (English)
+  type: file
+  path: content/geneva-2050.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description for search engines
+    type: text
+  - name: related_themes
+    label: Theme pages that show a link to this page
+    type: select
+    options:
+      multiple: true
+      values: *id001
+  - name: body
+    label: "Text (Markdown; [words](POP-07) links to an idea)"
+    type: text
+- name: compare_fr
+  label: Page Genève 2050 et 2061 (français)
+  type: file
+  path: content/fr/geneve-2050.md
+  fields:
+  - name: title
+    label: Titre
+    type: string
+  - name: description
+    label: Description pour les moteurs de recherche
+    type: text
+  - name: body
+    label: "Texte (Markdown ; [mots](POP-07) crée un lien vers une idée)"
+    type: text
 - name: disclaimer
   label: Disclaimer page (English)
   type: file

@@ -23,8 +23,10 @@ OUT = ROOT / "_site"
 SITE_URL = "https://geneve2061.ch"  # used for sitemap.xml and the tags read by search engines
 LANGS = ("fr", "en")
 PREFIX = {"fr": "", "en": "en/"}
-SECTION = {"fr": {"ideas": "idees", "about": "a-propos", "disclaimer": "mentions-legales", "needs": "besoins"},
-           "en": {"ideas": "ideas", "about": "about", "disclaimer": "disclaimer", "needs": "needs"}}
+SECTION = {"fr": {"ideas": "idees", "about": "a-propos", "disclaimer": "mentions-legales", "needs": "besoins",
+                  "compare": "geneve-2050"},
+           "en": {"ideas": "ideas", "about": "about", "disclaimer": "disclaimer", "needs": "needs",
+                  "compare": "geneva-2050"}}
 IMAGE_EXT = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".avif")
 SHARED = ("theme", "readiness", "needs", "levers", "also_relevant", "sensitive")
 problems = []
@@ -117,6 +119,17 @@ def first_paragraph(body):
     """The first paragraph of a Markdown page, without headings."""
     m = re.search(r"<p>(.*?)</p>", md(body), re.S)
     return m.group(1) if m else ""
+
+
+def label_tables(html):
+    """Give every table cell the name of its column, shown on phones, where each row becomes a block."""
+    def table(m):
+        heads = [plain(h) for h in re.findall(r"<th[^>]*>(.*?)</th>", m.group(0), re.S)]
+        def row(r):
+            n = iter(heads)
+            return re.sub(r"<td>", lambda _: f'<td data-l="{escape(next(n, ""))}">', r.group(0))
+        return re.sub(r"<tr>.*?</tr>", row, m.group(0), flags=re.S)
+    return re.sub(r"<table>.*?</table>", table, html, flags=re.S)
 
 
 def git_dates():
@@ -328,9 +341,14 @@ def main():
             return p + SECTION[lang]["about"] + "/"
         if kind == "grooters":
             return p + "grooters/"
-        if kind in ("disclaimer", "needs"):
+        if kind in ("disclaimer", "needs", "compare"):
             return p + SECTION[lang][kind] + "/"
         return p
+
+    # The page comparing Geneva 2061 with the official plans, and the themes that link to it
+    compare_src = {"en": "content/geneva-2050.md", "fr": "content/fr/geneve-2050.md"}
+    has_compare = all((ROOT / p).exists() for p in compare_src.values())
+    compare_themes = load_front_matter(compare_src["en"])[0].get("related_themes") or []
 
     written = []  # (page, source file used for its date in the sitemap)
 
@@ -352,6 +370,7 @@ def main():
             idea_url=lambda i: root + page_path(lang, "idea", i["id"]),
             needs_url=root + page_path(lang, "needs"),
             need_url=lambda n: root + page_path(lang, "needs") + "#" + slug(n),
+            compare_url=root + page_path(lang, "compare") if has_compare else "", compare_themes=compare_themes,
             site_url=SITE_URL, page_url=f"{SITE_URL}/{rel}",
             alt_url=f"{SITE_URL}/{alt}" if translated else "",
             **ctx)
@@ -490,6 +509,27 @@ def main():
               nav="disclaimer", page_title=meta.get("title", ui[lang]["footer_disclaimer"]),
               source=disclaimer_src[lang], description=describe(first_paragraph(body)), page=meta)
 
+    # Geneva 2061 and the official plans. In the text, [words](POP-07) links to an idea of this website.
+    for lang in LANGS if has_compare else ():
+        other = "en" if lang == "fr" else "fr"
+        meta, body = load_front_matter(compare_src[lang])
+        if lang == "fr":
+            meta, body = typo_all(meta), fr_typo(body)
+        rel = page_path(lang, "compare")
+        root = "../" * len([x for x in rel.split("/") if x])
+
+        def idea_link(m):
+            code = m.group(1).upper()
+            if code not in link_index[lang]:
+                problems.append(f"{compare_src[lang]}: link to {code}, an idea that does not exist or is hidden")
+                return "](#)"
+            return f"]({root}{link_index[lang][code][0]})"
+
+        html = label_tables(md(re.sub(r"\]\(([A-Za-z]{3}-\d{2})\)", idea_link, body)))
+        write(lang, rel, "compare.html", page_path(other, "compare"), nav="about", source=compare_src[lang],
+              page_title=meta.get("title", ""), description=meta.get("description"),
+              page=dict(title=meta.get("title", ""), html=html))
+
     # The Universal Human Needs page, with the ideas that serve each need
     for lang in LANGS:
         other = "en" if lang == "fr" else "fr"
@@ -534,9 +574,10 @@ def main():
                                      s=plain(idea.get("summary")),
                                      x=idea_text(idea) if idea.get("status") == "ready" else ""))
     for lang in LANGS:
-        for kind, src in (("about", about_src), ("grooters", grooters_src), ("needs", needs_src)):
+        for kind, src in (("about", about_src), ("grooters", grooters_src), ("needs", needs_src)) + ((("compare", compare_src),) if has_compare else ()):
             meta, body = load_front_matter(src[lang])
             body = re.sub(r"\[\[bridge-diagram\]\]", " ", body)
+            body = re.sub(r"\]\(([A-Za-z]{3}-\d{2})\)", "](#)", body)
             search[lang].append(dict(k="page", id="", t=meta.get("title", ""), u=page_path(lang, kind),
                                      s="", x=plain(md(body))))
         (OUT / "assets" / f"search-{lang}.json").write_text(

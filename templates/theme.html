@@ -34,4 +34,4 @@
 {% endif %}
 <div style="margin-top:2.5rem">{{ theme_nav() }}</div>
 {% endblock %}
-{% block aside %}{% if th.ideas %}{{ side.levels(th.by) }}{% else %}{{ side.levels() }}{% endif %}{{ side.download() }}{% endblock %}
+{% block aside %}{% if th.ideas %}{{ side.levels(th.by) }}{% else %}{{ side.levels() }}{% endif %}{% if th.key in compare_themes %}{{ side.compare() }}{% endif %}{{ side.download() }}{% endblock %}

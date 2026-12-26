@@ -18,6 +18,16 @@
 </section>
 {% endmacro %}
 
+{% macro compare() %}
+{% if compare_url %}
+<section class="card">
+  <h2>{{ t.side_compare_title }}</h2>
+  <p>{{ t.side_compare_text }}</p>
+  <p><a href="{{ compare_url }}">{{ t.side_compare_link }}</a></p>
+</section>
+{% endif %}
+{% endmacro %}
+
 {% macro progress() %}
 <section class="card">
   <h2>{{ t.side_progress_title }}</h2>
