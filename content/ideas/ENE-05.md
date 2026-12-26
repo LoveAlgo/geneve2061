@@ -17,6 +17,7 @@ needs:
   - Stability
   - Independence
   - Inspiration
+  - Challenge
 vision: >-
   In 2061, part of Geneva’s winter energy comes from space. Satellites far above
   the clouds collect sunlight almost all the time, day and night, summer and
