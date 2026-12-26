@@ -36,4 +36,4 @@ This page may be updated at any time. The date at the top shows the latest versi
 
 ## Contact
 
-For any question about this page or your data, write to [contact@geneve2061.ch](mailto:contact@geneve2061.ch).
+For any question about this page or your data, [write to us.](mailto:contact@geneve2061.ch)
