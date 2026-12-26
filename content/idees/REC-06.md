@@ -11,14 +11,14 @@ summary: >-
 vision: >-
   En 2061, aucune question n’est trop étrange pour être étudiée à Genève. Des
   chercheurs étudient la sexualité et les styles de relation alternatifs, la vie
-  sans argent, les méthodes de guérison que la médecine a ignorées, et des
-  sujets dits occultes comme la magie, la télépathie ou une mère qui sent que
-  son enfant est en danger à l’autre bout du monde. D’autres travaillent sur ce
-  qu’on dit encore impossible aujourd’hui, comme l’antigravité. Ils utilisent
-  des méthodes rigoureuses, publient leurs échecs comme leurs réussites, et
-  personne ne voit sa carrière souffrir d’avoir choisi un sujet inhabituel.
-  Certaines de ces questions n’ont mené nulle part ; quelques-unes ont changé
-  notre façon de vivre.
+  sans argent, les méthodes de guérison que la médecine a ignorées, la vie
+  extraterrestre et des sujets dits occultes comme la magie, la télépathie ou
+  une mère qui sent que son enfant est en danger à l’autre bout du monde.
+  D’autres travaillent sur ce qu’on dit encore impossible aujourd’hui, comme
+  l’antigravité. Ils utilisent des méthodes rigoureuses, publient leurs échecs
+  comme leurs réussites, et personne ne voit sa carrière souffrir d’avoir choisi
+  un sujet inhabituel. Certaines de ces questions n’ont mené nulle part ;
+  quelques-unes ont changé notre façon de vivre.
 quote_text: >-
   On commence par l’impossible, puis, par créativité inversée, on trouve un
   moyen de le rendre possible.
