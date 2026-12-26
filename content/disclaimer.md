@@ -1,6 +1,6 @@
 ---
 title: Disclaimer and privacy
-updated: 30 October 2026
+updated: 26 December 2026
 ---
 ## About this site
 
