@@ -4,6 +4,15 @@ themes:
     covers: Architecture quality, public art, aesthetics
     name_fr: Beauté
     code_fr: BEA
+    intro: >-
+      On the Plaine de Plainpalais, Verity is struck by how harmonious
+      everything is, as if all the ugly buildings had been replaced with more
+      beautiful ones. There is no advertising anywhere, and even the metro
+      entrance is beautifully decorated. In Geneva 2061, beauty is a human need
+      like any other, because what we see around us every day affects how we
+      feel. The ideas below range from rules that artists and builders have
+      followed for centuries to ways of measuring beauty and writing it into
+      law.
   - code: COM
     name: Communication
     covers: News and media, internet and digital networks
@@ -23,11 +32,27 @@ themes:
     covers: "How we build: materials, cool buildings, pipes and networks, roadworks"
     name_fr: Construction
     code_fr: CON
+    intro: >-
+      Verity discovers many new buildings that blend beautifully into the
+      cityscape. What she can’t see is how they were built. In the story that
+      her guide Smaranda tells her, architects have their names engraved on
+      their buildings, so that they never build anything they are not proud of.
+      Geneva 2061 builds in that spirit, on a human scale and with materials
+      that grow or that come out of the ground nearby. The ideas below cover the
+      buildings themselves, the people who make them, and the pipes and streets
+      that connect them.
   - code: ECO
     name: Economy
     covers: Money, taxes, banks, basic income, local currencies
     name_fr: Économie
     code_fr: ECO
+    intro: >-
+      Verity can’t see the economy on her walk, but Smaranda gives her the key
+      to it: supply and demand. As long as people demand junk food or weapons,
+      someone will supply them, and when they demand something better, the
+      supply follows. The ideas below apply the same common sense to Geneva:
+      honest businesses, things that are shared and repaired, a basic income for
+      everyone, simpler taxes, and investors who think of the city of 2061.
   - code: EDU
     name: Education
     covers: Schools, universities, independent learning, lifelong learning
@@ -45,11 +70,28 @@ themes:
     covers: Production, heating and cooling, off-grid homes, free energy
     name_fr: Énergie
     code_fr: ENE
+    intro: >-
+      Back from the Geneva of 2061, Verity remembers that most households were
+      off the grid, and that Smaranda mentioned something about free energy. The
+      ideas below start with what we already know how to do: heat from the lake
+      and the ground, beautiful solar roofs, and homes that store their own
+      energy. They then move on to the research frontier: power from space, and
+      Nikola Tesla’s dream of energy for everyone. The last two look at people
+      rather than power stations: what recharges us, and why some homes simply
+      feel warmer than others.
   - code: FOD
     name: Food
     covers: Farms, markets, local sourcing, additives, eateries
     name_fr: Alimentation
     code_fr: ALI
+    intro: >-
+      Verity’s walk begins at the market on the Plaine de Plainpalais, among
+      heavenly blueberries and vegetables so fresh that they almost glow. A
+      little further on, the big fast-food chain is gone, and an authentic
+      eatery has replaced the franchise café. In Geneva 2061, food is fresh,
+      natural and local, and most people know the farmers who grow it. The ideas
+      below are about growing more of it nearby, eating it with common sense,
+      wasting almost none of it, and making sure that nobody goes without.
   - code: GOV
     name: Governance
     covers: >-
@@ -88,6 +130,15 @@ themes:
       languages
     name_fr: Patrimoine et culture
     code_fr: PAT
+    intro: >-
+      In the Old Town of 2061, the bells of Saint-Pierre still ring, and
+      Smaranda takes Verity to a 243-year-old book club where time seems to have
+      stood still. The year itself is a wink: 2061 is 1602, the year of the
+      Escalade, read backwards. Heritage is what makes Geneva different from
+      every other city: its buildings, but also its festivals, its crafts and
+      its street names. The ideas below are about keeping it alive: protecting
+      what people love, building today what will deserve protection tomorrow,
+      and celebrating the living as well as the past.
   - code: HOU
     name: Housing
     covers: >-
@@ -95,26 +146,69 @@ themes:
       speculation
     name_fr: Logement
     code_fr: LOG
+    intro: >-
+      What astonishes Verity most in 2061 is how radiant people look. What she
+      can’t see from the street is how they live. Today, Geneva lacks housing
+      because far too many people need to live where the jobs and the money are.
+      Geneva 2061 starts from another question: where, and with whom, would each
+      of us thrive? The ideas below follow from it: homes that belong to the
+      people who live in them, neighbours who choose each other, spaces to
+      share, and fair prices at every stage of life.
   - code: IND
     name: Industry
     covers: "What we make and move: crafts, manufacturing, logistics, deliveries"
     name_fr: Industrie
     code_fr: IND
+    intro: >-
+      We need inventors and entrepreneurs to make people’s lives better,
+      Smaranda tells Verity, because customers rarely ask for something that
+      doesn’t exist yet. In Geneva 2061, industry makes fewer things, but it
+      makes them well, close to home and with heart. The city has a head start:
+      its watches, jewellery and fragrances are known all over the world. The
+      ideas below build on these crafts, bring production back to the region,
+      from hemp to furniture, and turn Geneva’s commodity trading into an open
+      coordination of the world’s resources.
   - code: INT
     name: International Geneva
     covers: UN and international organisations, a renewed United Nations
     name_fr: Genève internationale
     code_fr: INT
+    intro: >-
+      When the Grooters discuss how to change Geneva, they soon realise that
+      they would have to change the whole world, because everything is
+      interconnected. Few cities are better placed to try: the Red Cross was
+      born here, and the United Nations works here. Geneva 2061 imagines an
+      International Geneva that is leaner, closer to the people of the city, and
+      better at preventing conflicts. The ideas below give every community a
+      voice, look for consent, train the pilots of Spaceship Earth, and
+      coordinate what concerns us all, even settlements in space.
   - code: JUS
     name: Justice
     covers: Law, safety, police, prisons, corruption
     name_fr: Justice
     code_fr: JUS
+    intro: >-
+      In the story that Smaranda tells Verity, most criminals are let out of
+      prison: they learn what led to their behaviour, and get help to find their
+      passions in life. Geneva 2061 looks at every conflict in the same way.
+      Behind the harm there is usually an unmet need, and the best justice is
+      the kind that prevents the next harm. The ideas below go from prevention
+      to repair: a safe floor under everyone, neighbours who get along,
+      communities that settle their own conflicts, and a few clear rules that
+      everyone understands.
   - code: LEI
     name: Leisure
     covers: Sport, games, cafés, festivals, performing arts, tourism
     name_fr: Loisirs
     code_fr: LOI
+    intro: >-
+      In the Parc des Bastions, Verity finds people playing chess on the giant
+      boards, while others play cards, read, chat or embrace on the lawn. Street
+      artists sing and play original instruments. This is what a city looks like
+      when people have time. Geneva 2061 gives them more of it, and makes it
+      easy to enjoy it together. The ideas below are about playing for joy
+      rather than to win, keeping fit outdoors, welcoming visitors as friends,
+      and making life calmer for the people who work in hotels and restaurants.
   - code: MOB
     name: Mobility
     covers: Walking, cycling, metro, vehicles
@@ -133,6 +227,14 @@ themes:
     covers: Trees, parks, biodiversity, animals, lakeshore
     name_fr: Nature
     code_fr: NAT
+    intro: >-
+      There are trees all over the Geneva of 2061, and white swans on the lake.
+      In the Parc des Bastions, dogs run around without a leash, and at the foot
+      of the Reformation Wall, Verity watches a dog and a cat play together.
+      Today, we often see nature as something outside the city that we visit at
+      weekends. In Geneva 2061, we know that we are part of it. The ideas below
+      bring trees, streams, wild animals and starry skies back into the city,
+      give pets their freedom, and ask what animals might have to tell us.
   - code: NEI
     name: Neighbourhoods
     covers: Urban form, density, local centres, villages
@@ -152,11 +254,29 @@ themes:
     covers: Demographics, ageing, migration, the Great Migration
     name_fr: Population
     code_fr: POP
+    intro: >-
+      Verity notices that even the older people of 2061 look radiant. Official
+      plans mostly ask how many people will live in Geneva, and how to house
+      them all. Geneva 2061 asks two other questions: who would truly thrive
+      here, and what does each of us need at every stage of life? Some people
+      will leave, others will be drawn to Geneva, and the city itself will stop
+      growing. The ideas below follow life from birth to old age, and prepare
+      the Great Migration, in which billions of people move freely to the places
+      where they belong.
   - code: REL
     name: Relationships
     covers: Family, couples, friendship, loneliness, community life
     name_fr: Relations
     code_fr: REL
+    intro: >-
+      In the Parc des Bastions, people embrace on the benches and on the lawn.
+      In an old book club, Verity then holds the Crystal of Love in her hands.
+      It is the most powerful of all the crystals, Smaranda tells her, but also
+      the most difficult to materialise: to get hold of it, Verity has to create
+      the world she has just walked through. The ideas below are about making
+      room for love in that world, in couples, families, friendships and
+      communities of every kind, with more tenderness, clearer agreements, and
+      no more loneliness or violence.
   - code: RES
     name: Research
     covers: Research institutions, the research frontier, AI
@@ -175,16 +295,42 @@ themes:
     covers: Recycling, repair, reuse, circular economy
     name_fr: Déchets
     code_fr: DEC
+    intro: >-
+      The Geneva that Verity discovers in 2061 is beautiful and well kept. A
+      clean city is one that collects its rubbish properly, but above all one
+      that produces very little of it. Nature shows how: in a forest, nothing is
+      thrown away, and what one living being leaves behind feeds another. The
+      ideas below follow that example: shopping without packaging, a second life
+      for objects and plastics, kitchen scraps and even toilets that feed the
+      soil, children who learn to care for the Earth, and an International
+      Geneva that works for clean oceans.
   - code: WAT
     name: Water
     covers: Lake and rivers, drinking water, rainwater, sewage, floods
     name_fr: Eau
     code_fr: EAU
+    intro: >-
+      In the Jardin Anglais, Verity sits down next to the water and watches the
+      Jet d’Eau. There are no motorboats to be heard, only sailing boats gliding
+      silently. Geneva owes a great deal to its lake and its rivers, yet today
+      it mostly pipes water, uses it and drains it away. Geneva 2061 treats it
+      as something alive. The ideas below are about a lake clean enough to drink
+      from, rivers to swim in, streets that soak up the rain, the right water
+      for the right use, and what water may still have to teach us.
   - code: WOR
     name: Work
     covers: Jobs, occupations, career guidance, placement
     name_fr: Travail
     code_fr: TRA
+    intro: >-
+      In the story that Smaranda tells Verity, career advisers help unhappy
+      people find their mission in life. Work in Geneva 2061 starts from the
+      same idea: a meaningful occupation is a human need, and nobody should have
+      to take a job just to survive. With a basic income to cover the
+      essentials, people choose work that means something to them. The ideas
+      below help each of us discover our aptitudes and our path, bring work,
+      home and friends closer together, and offer a new start to everyone whose
+      job disappears.
   - code: CAL
     name: Calm
     covers: Silent roads, silent technology, noise reduction solutions, mental calm
