@@ -24,12 +24,12 @@ needs:
 vision: >-
   In 2061, no question is too strange to be studied in Geneva. Researchers
   investigate sexuality and alternative relationship styles, life without money,
-  healing methods that medicine ignored, and so-called occult subjects like
-  magic, telepathy or a mother sensing that her child is in danger far away.
-  Others work on what is still called impossible today, such as anti-gravity.
-  They use rigorous methods, publish their failures as well as their successes,
-  and nobody’s career suffers for choosing an unusual topic. Some of these
-  questions have led nowhere; a few have changed the way we live.
+  healing methods that medicine ignored, alien life and so-called occult
+  subjects like magic, telepathy, or a mother sensing that her child is in
+  danger far away. Others work on what is still called impossible today, such as
+  anti-gravity. They use rigorous methods, publish their failures as well as
+  their successes, and nobody’s career suffers for choosing an unusual topic.
+  Some of these questions have led nowhere; a few have changed the way we live.
 quote_text: >-
   We start with the impossible, then, through reverse creativity, work out a way
   to make it possible.
