@@ -1,6 +1,6 @@
 ---
 title: Mentions légales et confidentialité
-updated: 30 octobre 2026
+updated: 26 décembre 2026
 ---
 ## À propos de ce site
 
@@ -36,4 +36,4 @@ Cette page peut être mise à jour à tout moment. La date en haut de la page in
 
 ## Contact
 
-Pour toute question sur cette page ou sur vos données, [écrivez-nous](mailto:contact@geneve2061.ch).
+Pour toute question sur cette page ou sur vos données, [écrivez-moi](mailto:contact@geneve2061.ch).
