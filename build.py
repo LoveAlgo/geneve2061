@@ -4,10 +4,12 @@ Reads content/ and data/, writes the complete static site into _site/.
 Run:  python build.py   (add --strict to stop on problems)
 """
 import copy
+import html as htmllib
 import json
 import unicodedata
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -18,7 +20,7 @@ from markupsafe import Markup, escape
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "_site"
-SITE_URL = "https://geneve2061.ch"  # used for sitemap.xml
+SITE_URL = "https://geneve2061.ch"  # used for sitemap.xml and the tags read by search engines
 LANGS = ("fr", "en")
 PREFIX = {"fr": "", "en": "en/"}
 SECTION = {"fr": {"ideas": "idees", "about": "a-propos", "disclaimer": "mentions-legales", "needs": "besoins"},
@@ -96,6 +98,43 @@ def slug(text):
     """Anchor for a need: 'Respect / Self-respect' -> 'respect-self-respect'."""
     s = unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def describe(*parts, limit=300):
+    """Description for search engines and link previews: plain text, cut after a whole sentence."""
+    parts = [re.sub(r"</?(?:em|strong|a)\b[^>]*>", "", str(p)) for p in parts if p]
+    text = " ".join(htmllib.unescape(plain(p)) for p in parts).strip()
+    sentences = re.split(r"(?<=[.?!])\s+", text)
+    out = sentences[0]
+    for x in sentences[1:]:
+        if len(out) + 1 + len(x) > limit:
+            break
+        out += " " + x
+    return out
+
+
+def first_paragraph(body):
+    """The first paragraph of a Markdown page, without headings."""
+    m = re.search(r"<p>(.*?)</p>", md(body), re.S)
+    return m.group(1) if m else ""
+
+
+def git_dates():
+    """Date of the last change of every file, from the Git history ({} if the full history is not there)."""
+    def git(*args):
+        return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True, check=True).stdout
+    try:
+        if git("rev-parse", "--is-shallow-repository").strip() != "false":
+            return {}
+        dates, day = {}, ""
+        for line in git("log", "--format=@%cs", "--name-only").splitlines():
+            if line.startswith("@"):
+                day = line[1:]
+            elif line:
+                dates.setdefault(line, day)
+        return dates
+    except (OSError, subprocess.CalledProcessError):
+        return {}
 
 
 def human_size(n):
@@ -293,9 +332,10 @@ def main():
             return p + SECTION[lang][kind] + "/"
         return p
 
-    written = []
+    written = []  # (page, source file used for its date in the sitemap)
 
-    def write(lang, rel, template, alt, **ctx):
+    def write(lang, rel, template, alt, source=None, translated=True, **ctx):
+        """translated=False: the other language has no version of this page, so the language button leads elsewhere."""
         depth = len([x for x in rel.split("/") if x])
         root = "../" * depth
         other = "en" if lang == "fr" else "fr"
@@ -312,8 +352,10 @@ def main():
             idea_url=lambda i: root + page_path(lang, "idea", i["id"]),
             needs_url=root + page_path(lang, "needs"),
             need_url=lambda n: root + page_path(lang, "needs") + "#" + slug(n),
+            site_url=SITE_URL, page_url=f"{SITE_URL}/{rel}",
+            alt_url=f"{SITE_URL}/{alt}" if translated else "",
             **ctx)
-        written.append(rel)
+        written.append((rel, source))
         target = OUT / rel / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(html, encoding="utf-8")
@@ -371,14 +413,30 @@ def main():
             f["extras_list"] = prepare_extras(f, f["id"]) or e["extras_list"]
 
     pages = {"fr": {}, "en": {}}
+    walk_src = {"en": "data/walk.yml", "fr": "data/walk_fr.yml"}
     for lang in LANGS:
         other = "en" if lang == "fr" else "fr"
-        write(lang, page_path(lang, "home"), "home.html", page_path(other, "home"), nav="walk")
+        write(lang, page_path(lang, "home"), "home.html", page_path(other, "home"), nav="walk",
+              source=walk_src[lang], page_title=site[lang].get("hero_title"), description=describe(walk[lang].get("intro")))
         write(lang, page_path(lang, "themes"), "themes.html", page_path(other, "themes"), nav="themes",
-              page_title=ui[lang]["themes_title"])
+              page_title=ui[lang]["themes_title"],
+              description=describe(ui[lang]["themes_lede"].replace("{n}", str(len(themes[lang])))))
         for t in themes[lang]:
             write(lang, page_path(lang, "theme", t["key"]), "theme.html", page_path(other, "theme", t["key"]),
-                  nav="themes", page_title=t["name"], th=t)
+                  nav="themes", page_title=t["heading"] or t["name"], th=t,
+                  description=describe(t["covers"].rstrip(".") + ".", t["intro_html"]))
+    # Two ideas with the same title: the theme is added, so that search engines can tell them apart
+    title_count = {}
+    for e, f in pairs:
+        for lang, idea in (("en", e), ("fr", f)):
+            if visible(idea):
+                k = (lang, idea.get("title"))
+                title_count[k] = title_count.get(k, 0) + 1
+
+    def search_title(lang, idea, theme):
+        title = idea.get("title") or idea["id"]
+        return f"{title} ({tkey[lang][theme]['name']})" if title_count.get((lang, title), 0) > 1 else title
+
     for e, f in pairs:
         for lang, idea, counterpart in (("en", e, f), ("fr", f, e)):
             if not visible(idea):
@@ -387,7 +445,8 @@ def main():
             alt = (page_path(other, "idea", counterpart["id"]) if visible(counterpart)
                    else page_path(other, "theme", e["theme"]))
             write(lang, page_path(lang, "idea", idea["id"]), "idea.html", alt, nav="themes",
-                  page_title=f"{idea['id']} {idea.get('title', '')}", description=idea.get("summary"),
+                  page_title=search_title(lang, idea, e["theme"]), description=describe(idea.get("summary"), limit=1000),
+                  source=f"content/{'ideas' if lang == 'en' else 'idees'}/{idea['id']}.md", translated=visible(counterpart),
                   e=idea, theme=tkey[lang][e["theme"]])
 
     about_src = {"en": "content/about.md", "fr": "content/fr/about.md"}
@@ -404,13 +463,15 @@ def main():
         photo = author_photo(meta, load_front_matter(about_src["en"])[0], "../" * depth, about_src[lang])
         html = re.sub(r"</h1>", lambda m: "</h1>" + photo, html, count=1)  # under "About the author"
         write(lang, page_path(lang, "about"), "about.html", page_path(other, "about"), nav="about",
-              page_title=meta.get("title", ui[lang]["nav_about"]), about={"title": meta.get("title", ""), "html": html})
+              page_title=meta.get("title", ui[lang]["nav_about"]), source=about_src[lang],
+              description=describe(first_paragraph(body)), about={"title": meta.get("title", ""), "html": html})
         meta, body = load_front_matter(grooters_src[lang])
         if lang == "fr":
             meta, body = typo_all(meta), fr_typo(body)
         meta["html"] = md(body)
         write(lang, page_path(lang, "grooters"), "grooters.html", page_path(other, "grooters"), nav="grooters",
-              page_title=meta.get("title", "Grooters"), page=meta)
+              page_title=meta.get("title", "Grooters"), source=grooters_src[lang],
+              description=describe(first_paragraph(body)), page=meta)
 
     disclaimer_src = {"en": "content/disclaimer.md", "fr": "content/fr/disclaimer.md"}
     for lang in LANGS:
@@ -423,7 +484,8 @@ def main():
             meta, body = typo_all(meta), fr_typo(body)
         meta["html"] = md(body)
         write(lang, page_path(lang, "disclaimer"), "disclaimer.html", page_path(other, "disclaimer"),
-              nav="disclaimer", page_title=meta.get("title", ui[lang]["footer_disclaimer"]), page=meta)
+              nav="disclaimer", page_title=meta.get("title", ui[lang]["footer_disclaimer"]),
+              source=disclaimer_src[lang], description=describe(first_paragraph(body)), page=meta)
 
     # The Universal Human Needs page, with the ideas that serve each need
     for lang in LANGS:
@@ -449,7 +511,7 @@ def main():
             groups.append(dict(name=gname, anchor="g-" + slug(g["name"]), needs=items))
         total = sum(len(g["needs"]) for g in groups)
         write(lang, rel, "needs.html", page_path(other, "needs"), nav="about",
-              page_title=needs_title[lang], description=meta.get("description"),
+              page_title=needs_title[lang], description=meta.get("description"), source=needs_src[lang],
               page=dict(title=needs_title[lang], html=html, credit=meta.get("credit", ""), groups=groups,
                         total=total))
 
@@ -478,7 +540,11 @@ def main():
             json.dumps(search[lang], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     # Sitemap and robots.txt, so search engines find every page
-    urls = "".join(f"  <url><loc>{SITE_URL}/{rel}</loc></url>\n" for rel in written)
+    # Dates only where they are reliable: pages that have a content file of their own
+    dates = git_dates()
+    urls = "".join(f"  <url><loc>{SITE_URL}/{rel}</loc>"
+                   + (f"<lastmod>{dates[src]}</lastmod>" if src in dates else "") + "</url>\n"
+                   for rel, src in written)
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n",
