@@ -113,6 +113,7 @@ questions:
 view: >-
   Geneva is the city of banks, and bankers will want to know what to invest in.
 
+
   In the short term, the next five to eight years, invest in what already works
   and already pays: renovating and cooling buildings, local food chains, repair
   and sharing businesses, car-free neighbourhoods, and a whole industry that
