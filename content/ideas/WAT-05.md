@@ -1,6 +1,7 @@
 ---
 id: WAT-05
 title: A lake that breathes
+search_title: "Lake Geneva: why its deep waters lack oxygen"
 theme: WAT
 readiness: front
 status: ready

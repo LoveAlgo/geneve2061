@@ -1,6 +1,7 @@
 ---
 id: BEA-06
 title: Zéro publicité
+search_title: "Genève zéro pub : une ville sans publicité est-elle possible ?"
 status: ready
 summary: >-
   En 2023, la Ville de Genève est passée à 1 700 voix de supprimer la publicité commerciale de ses rues,

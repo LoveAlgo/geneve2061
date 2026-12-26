@@ -1,6 +1,7 @@
 ---
 id: CON-01
 title: Four storeys, no more, for homes
+search_title: "PAV towers in Geneva: should homes be so high?"
 theme: CON
 readiness: will
 status: ready

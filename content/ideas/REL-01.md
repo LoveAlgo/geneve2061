@@ -1,6 +1,7 @@
 ---
 id: REL-01
 title: No one alone
+search_title: "Loneliness in Geneva: how to leave no one alone"
 theme: REL
 readiness: done
 status: ready

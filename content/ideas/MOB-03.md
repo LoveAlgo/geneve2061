@@ -1,6 +1,7 @@
 ---
 id: MOB-03
 title: A metro for the whole region
+search_title: "Geneva metro: the planned line and what could follow"
 theme: MOB
 readiness: eng
 status: ready

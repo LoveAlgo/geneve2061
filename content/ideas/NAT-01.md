@@ -1,6 +1,7 @@
 ---
 id: NAT-01
 title: Three trees from every window
+search_title: "Trees in Geneva: the 30% canopy goal and beyond"
 theme: NAT
 readiness: will
 status: ready

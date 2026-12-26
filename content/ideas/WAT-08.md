@@ -1,6 +1,7 @@
 ---
 id: WAT-08
 title: Swim anywhere, any day
+search_title: "Swimming in Geneva: the lake, the Rhône and the Arve"
 theme: WAT
 readiness: will
 status: ready

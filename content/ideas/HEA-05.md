@@ -1,6 +1,7 @@
 ---
 id: HEA-05
 title: Babies born outside hospitals
+search_title: "Birth centre or hospital: giving birth in Geneva"
 theme: HEA
 readiness: done
 status: ready

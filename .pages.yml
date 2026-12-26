@@ -36,6 +36,10 @@ content:
     label: Title
     type: string
     required: true
+  - name: search_title
+    label: Title for search engines (optional)
+    type: string
+    description: Shown in Google and in the browser tab instead of the title, in words people search for. The title on the page does not change.
   - name: theme
     label: Home theme
     type: select
@@ -350,6 +354,10 @@ content:
     label: Title
     type: string
     required: true
+  - name: search_title
+    label: Title for search engines (optional)
+    type: string
+    description: Shown in Google and in the browser tab instead of the title, in words people search for. The title on the page does not change.
   - name: summary
     label: Summary (one or two sentences, shown on the theme page)
     type: text

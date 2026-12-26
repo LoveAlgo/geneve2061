@@ -1,6 +1,7 @@
 ---
 id: CON-01
 title: Quatre étages, pas plus, pour les logements
+search_title: "Tours du PAV à Genève : faut-il construire si haut ?"
 status: ready
 summary: >-
   Genève prévoit des tours de logements allant jusqu’à 170 mètres. En 2061, aucun logement ne se trouve

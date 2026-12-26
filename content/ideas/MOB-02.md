@@ -1,6 +1,7 @@
 ---
 id: MOB-02
 title: Almost no private cars
+search_title: "A car-free Geneva: is it possible?"
 theme: MOB
 readiness: eng
 status: ready

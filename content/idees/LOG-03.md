@@ -1,6 +1,7 @@
 ---
 id: LOG-03
 title: Un logement pour vivre, pas pour s’enrichir
+search_title: "Spéculation immobilière à Genève : comment en sortir ?"
 status: ready
 summary: >-
   À Genève, le logement est aussi un placement financier, et la spéculation fait monter les prix pour

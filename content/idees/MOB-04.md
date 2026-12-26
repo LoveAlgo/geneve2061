@@ -2,6 +2,7 @@
 id: MOB-04
 status: ready
 title: Moins de travaux, et plus rapides
+search_title: "Chantiers à Genève : comment les rendre plus rapides ?"
 summary: Des galeries techniques sous les rues permettent de réparer conduites
   et câbles sans éventrer la chaussée, et les rares chantiers restants sont bien
   coordonnés et vite terminés.

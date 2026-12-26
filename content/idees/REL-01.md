@@ -1,6 +1,7 @@
 ---
 id: REL-01
 title: Plus personne n’est seul
+search_title: "Solitude à Genève : comment ne laisser personne seul"
 status: ready
 summary: >-
   Aujourd’hui, 11,3 % des Genevois se sentent souvent ou très souvent seuls, presque deux fois plus que

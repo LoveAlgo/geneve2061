@@ -1,6 +1,7 @@
 ---
 id: INT-01
 title: One Geneva
+search_title: "Making friends in Geneva as an expat"
 theme: INT
 readiness: will
 status: ready

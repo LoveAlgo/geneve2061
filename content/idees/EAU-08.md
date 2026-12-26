@@ -1,6 +1,7 @@
 ---
 id: EAU-08
 title: Se baigner partout, tous les jours
+search_title: "Baignade à Genève : le lac, le Rhône et l’Arve"
 status: ready
 summary: >-
   Aujourd’hui, Genève compte une trentaine de lieux de baignade officiels, mais aucun sur l’Arve et un

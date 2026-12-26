@@ -2,6 +2,7 @@
 id: INT-01
 status: ready
 title: Une seule Genève
+search_title: "Se faire des amis à Genève quand on est expatrié"
 summary: >-
   Aujourd’hui, très peu de Genevois connaissent personnellement des « internationaux », et beaucoup d’internationaux
   quittent Genève sans un seul ami genevois. En 2061, Genevois et internationaux organisent des événements

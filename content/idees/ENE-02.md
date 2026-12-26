@@ -1,6 +1,7 @@
 ---
 id: ENE-02
 title: La chaleur sous nos pieds
+search_title: "Géothermie à Genève : quel potentiel ?"
 status: ready
 summary: >-
   Aujourd’hui, Genève commence à peine à exploiter la chaleur de son sous-sol, alors que les chiffres

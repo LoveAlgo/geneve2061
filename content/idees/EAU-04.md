@@ -1,6 +1,7 @@
 ---
 id: EAU-04
 title: Un lac assez propre pour y boire
+search_title: "Triazole dans le lac Léman : d’où vient cette pollution ?"
 status: ready
 summary: >-
   Aujourd’hui, le Léman contient une substance chimique industrielle à une concentration cinq à sept fois

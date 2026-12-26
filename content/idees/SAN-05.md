@@ -2,6 +2,7 @@
 id: SAN-05
 status: ready
 title: Des bébés qui naissent hors de l’hôpital
+search_title: "Maison de naissance ou hôpital : accoucher à Genève"
 summary: La plupart des grossesses en bonne santé n’ont pas besoin d’un hôpital.
   Les maisons de naissance tenues par des sages-femmes sont aussi sûres pour le
   bébé et entraînent beaucoup moins d’interventions, mais seules environ 2

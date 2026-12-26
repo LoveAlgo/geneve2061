@@ -1,6 +1,7 @@
 ---
 id: DEC-02
 title: Tout le plastique collecté, et transformé en quelque chose de beau
+search_title: "Recyclage du plastique à Genève : que deviennent nos déchets ?"
 status: ready
 summary: >-
   Aujourd’hui, Genève recycle les bouteilles en PET, mais envoie presque tous les autres emballages plastiques

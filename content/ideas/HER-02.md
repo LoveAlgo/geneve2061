@@ -1,6 +1,7 @@
 ---
 id: HER-02
 title: Geneva’s own calendar
+search_title: "Jeûne genevois: date, plum tart and local traditions"
 theme: HER
 readiness: done
 status: ready

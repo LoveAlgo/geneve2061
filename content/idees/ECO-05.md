@@ -1,6 +1,7 @@
 ---
 id: ECO-05
 title: Monnaies locales, et au-delà de l’argent
+search_title: "Le Léman, la monnaie locale de Genève"
 status: ready
 summary: >-
   Aujourd’hui, Genève a sa propre monnaie locale, le Léman, mais peu de gens paient avec. En 2061, monnaies

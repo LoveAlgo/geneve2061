@@ -1,6 +1,7 @@
 ---
 id: HOU-07
 title: One home, one price, for every stage of life
+search_title: "Rents in Geneva: why new tenants pay more"
 theme: HOU
 readiness: will
 status: ready

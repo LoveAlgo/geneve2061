@@ -1,6 +1,7 @@
 ---
 id: JUS-07
 title: 'Repair instead of punish: from prisons to recovery houses'
+search_title: "Champ-Dollon prison: overcrowding and alternatives"
 theme: JUS
 readiness: done
 status: ready

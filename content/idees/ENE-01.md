@@ -1,6 +1,7 @@
 ---
 id: ENE-01
 title: Le lac, batterie de chaud et de froid de la ville
+search_title: "GeniLac : comment le lac chauffe et rafraîchit Genève"
 status: ready
 summary: >-
   Aujourd’hui, GeniLac utilise déjà l’eau froide des profondeurs du Léman pour rafraîchir et chauffer

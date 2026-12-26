@@ -1,6 +1,7 @@
 ---
 id: LOG-01
 title: Vivre là où l’on s’épanouit
+search_title: "Pénurie de logements à Genève : pourquoi, et que faire ?"
 status: ready
 summary: >-
   Genève manque de logements parce que beaucoup trop de gens doivent vivre là où se trouvent l’emploi

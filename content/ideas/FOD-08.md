@@ -1,6 +1,7 @@
 ---
 id: FOD-08
 title: Nobody needs food aid
+search_title: "Food aid in Geneva: how to end the need for it"
 theme: FOD
 readiness: will
 status: ready

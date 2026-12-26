@@ -1,6 +1,7 @@
 ---
 id: MOB-04
 title: Fewer and faster roadworks
+search_title: "Roadworks in Geneva: how to make them faster"
 theme: MOB
 readiness: done
 status: ready

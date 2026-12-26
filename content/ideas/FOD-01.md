@@ -1,6 +1,7 @@
 ---
 id: FOD-01
 title: Food from the Geneva basin
+search_title: "Can Geneva feed itself?"
 theme: FOD
 readiness: eng
 status: ready

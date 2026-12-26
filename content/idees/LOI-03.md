@@ -1,6 +1,7 @@
 ---
 id: LOI-03
 title: Des fitness en plein air pour tout le monde
+search_title: "Fitness en plein air à Genève : les parcs équipés"
 status: ready
 summary: >-
   Aujourd’hui, la Ville de Genève compte des équipements de fitness en plein air sur neuf sites, utilisés

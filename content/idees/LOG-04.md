@@ -1,6 +1,7 @@
 ---
 id: LOG-04
 title: Des immeubles qui appartiennent à leurs habitants
+search_title: "Coopératives d’habitation à Genève : loyers et avenir"
 status: ready
 summary: >-
   Dans une coopérative, les habitants possèdent leur immeuble ensemble et paient des loyers qui couvrent

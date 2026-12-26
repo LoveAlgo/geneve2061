@@ -1,6 +1,7 @@
 ---
 id: NAT-05
 title: 'Des animaux libres : une porte ouverte sur l’extérieur'
+search_title: "Chiens en laisse à Genève : les règles, et une autre idée"
 status: ready
 summary: >-
   Aujourd’hui, beaucoup d’animaux de compagnie passent la plus grande partie de la journée enfermés, et

@@ -1,6 +1,7 @@
 ---
 id: LEI-03
 title: Outdoor gyms for everyone
+search_title: "Outdoor gyms in Geneva: which parks have them"
 theme: LEI
 readiness: eng
 status: ready

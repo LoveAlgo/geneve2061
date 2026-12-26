@@ -1,6 +1,7 @@
 ---
 id: ECO-04
 title: Un revenu de base pour tous
+search_title: "Revenu de base en Suisse : les votes, les essais et la suite"
 status: ready
 summary: >-
   Aujourd’hui, la plupart des gens dépendent d’un emploi pour couvrir leurs besoins essentiels, et les

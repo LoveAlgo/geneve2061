@@ -1,6 +1,7 @@
 ---
 id: LOG-07
 title: Un logement, un prix, à chaque étape de la vie
+search_title: "Loyers à Genève : pourquoi les nouveaux locataires paient plus"
 status: ready
 summary: >-
   À Genève, le même appartement coûte bien plus cher à un nouvel arrivant qu’à un locataire de longue

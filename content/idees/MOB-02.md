@@ -1,6 +1,7 @@
 ---
 id: MOB-02
 title: Presque plus de voitures privées
+search_title: "Genève sans voitures : est-ce possible ?"
 status: ready
 summary: >-
   Très peu de gens possèdent une voiture en 2061. Des voitures partagées, stationnées en périphérie, servent

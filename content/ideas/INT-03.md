@@ -1,6 +1,7 @@
 ---
 id: INT-03
 title: A lean U.N.
+search_title: "UN job cuts in Geneva: what next for the UN?"
 theme: INT
 readiness: will
 status: ready

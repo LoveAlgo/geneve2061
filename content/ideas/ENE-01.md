@@ -1,6 +1,7 @@
 ---
 id: ENE-01
 title: The lake as the city’s heating and cooling battery
+search_title: "GeniLac: how the lake heats and cools Geneva"
 theme: ENE
 readiness: eng
 status: ready

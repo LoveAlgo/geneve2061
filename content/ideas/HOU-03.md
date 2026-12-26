@@ -1,6 +1,7 @@
 ---
 id: HOU-03
 title: A home is for living, not for profit
+search_title: "Property speculation in Geneva: how to end it"
 theme: HOU
 readiness: will
 status: ready

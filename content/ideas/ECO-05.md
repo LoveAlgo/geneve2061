@@ -1,6 +1,7 @@
 ---
 id: ECO-05
 title: Local currencies, and beyond money
+search_title: "The Léman, Geneva’s local currency"
 theme: ECO
 readiness: front
 status: ready

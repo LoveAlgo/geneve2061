@@ -1,6 +1,7 @@
 ---
 id: MOB-03
 title: Un métro pour toute la région
+search_title: "Métro à Genève : le projet et la suite"
 status: ready
 summary: >-
   Un réseau souterrain dessert la ville et toute la région transfrontalière, dans le prolongement du Léman

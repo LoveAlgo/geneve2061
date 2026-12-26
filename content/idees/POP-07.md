@@ -1,6 +1,7 @@
 ---
 id: POP-07
 title: Une ville qui cesse de grandir
+search_title: "Population de Genève en 2050 : jusqu’où grandir ?"
 status: ready
 summary: >-
   Aujourd’hui, les projections officielles prévoient jusqu’à 660 000 habitants dans le canton en 2050,

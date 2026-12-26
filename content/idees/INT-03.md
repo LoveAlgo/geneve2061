@@ -2,6 +2,7 @@
 id: INT-03
 status: ready
 title: Une ONU allégée
+search_title: "ONU à Genève : suppressions d’emplois et réforme"
 summary: >-
   Aujourd’hui, l’ONU maigrit parce que l’argent manque, pas par vision. En 2061, l’ONU à Genève fonctionne
   « sans la bureaucratie » : petites équipes entrepreneuriales, services partagés et messages d’une page

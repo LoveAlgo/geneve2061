@@ -1,6 +1,7 @@
 ---
 id: EAU-05
 title: Un lac qui respire
+search_title: "Lac Léman : pourquoi il manque d’oxygène en profondeur"
 status: ready
 summary: >-
   Aujourd’hui, les hivers sont devenus trop doux pour que les eaux du Léman se brassent entièrement, et

@@ -1,6 +1,7 @@
 ---
 id: HOU-04
 title: Homes owned by those who live in them
+search_title: "Housing cooperatives in Geneva: rents and future"
 theme: HOU
 readiness: done
 status: ready

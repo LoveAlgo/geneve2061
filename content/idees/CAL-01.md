@@ -2,6 +2,7 @@
 id: CAL-01
 status: ready
 title: Des rues calmes
+search_title: "Bruit routier à Genève : comment le réduire ?"
 summary: Environ 120 000 personnes à Genève vivent avec un bruit routier
   supérieur aux normes fédérales. Des quartiers où l’on se déplace à pied, des
   vitesses plus basses, des revêtements silencieux et des véhicules silencieux

@@ -1,6 +1,7 @@
 ---
 id: WAT-04
 title: A lake clean enough to drink from
+search_title: "Lake Geneva pollution: where does triazole come from?"
 theme: WAT
 readiness: will
 status: ready

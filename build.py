@@ -434,6 +434,8 @@ def main():
                 title_count[k] = title_count.get(k, 0) + 1
 
     def search_title(lang, idea, theme):
+        if idea.get("search_title"):
+            return idea["search_title"]
         title = idea.get("title") or idea["id"]
         return f"{title} ({tkey[lang][theme]['name']})" if title_count.get((lang, title), 0) > 1 else title
 
@@ -445,7 +447,8 @@ def main():
             alt = (page_path(other, "idea", counterpart["id"]) if visible(counterpart)
                    else page_path(other, "theme", e["theme"]))
             write(lang, page_path(lang, "idea", idea["id"]), "idea.html", alt, nav="themes",
-                  page_title=search_title(lang, idea, e["theme"]), description=describe(idea.get("summary"), limit=1000),
+                  page_title=search_title(lang, idea, e["theme"]), share_title=idea.get("title"),
+                  description=describe(idea.get("summary"), limit=1000),
                   source=f"content/{'ideas' if lang == 'en' else 'idees'}/{idea['id']}.md", translated=visible(counterpart),
                   e=idea, theme=tkey[lang][e["theme"]])
 

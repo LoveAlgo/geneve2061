@@ -1,6 +1,7 @@
 ---
 id: ENE-02
 title: Heat from beneath our feet
+search_title: "Geothermal energy in Geneva: what potential?"
 theme: ENE
 readiness: eng
 status: ready

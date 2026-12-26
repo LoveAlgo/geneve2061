@@ -1,6 +1,7 @@
 ---
 id: ALI-01
 title: Se nourrir du bassin genevois
+search_title: "Genève peut-elle se nourrir elle-même ?"
 status: ready
 summary: >-
   Aujourd’hui, le canton de Genève ne produit qu’environ 11 % de la nourriture que consomment ses habitants.

@@ -1,6 +1,7 @@
 ---
 id: JUS-07
 title: 'Réparer plutôt que punir : des prisons aux maisons de rétablissement'
+search_title: "Prison de Champ-Dollon : surpopulation et alternatives"
 status: ready
 summary: >-
   Aujourd’hui, Genève enferme plus de personnes par habitant que tout autre canton suisse, et la prison

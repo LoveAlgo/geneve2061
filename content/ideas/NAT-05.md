@@ -1,6 +1,7 @@
 ---
 id: NAT-05
 title: 'Free pets: an open door to the outside'
+search_title: "Dogs in Geneva: leash rules and a freer future"
 theme: NAT
 readiness: will
 status: ready

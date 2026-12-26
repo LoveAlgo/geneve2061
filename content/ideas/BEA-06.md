@@ -1,6 +1,7 @@
 ---
 id: BEA-06
 title: No advertising
+search_title: "Ad-free Geneva: can a city ban street advertising?"
 theme: BEA
 readiness: done
 status: ready

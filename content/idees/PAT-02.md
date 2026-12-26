@@ -1,6 +1,7 @@
 ---
 id: PAT-02
 title: Un calendrier genevois
+search_title: "Jeûne genevois : date, tarte aux pruneaux et traditions"
 status: ready
 summary: >-
   Aujourd’hui, Genève a quelques traditions bien à elle, comme l’Escalade et le Jeûne genevois, mais la

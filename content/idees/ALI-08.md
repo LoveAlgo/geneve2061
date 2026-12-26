@@ -1,6 +1,7 @@
 ---
 id: ALI-08
 title: Plus personne n’a besoin d’aide alimentaire
+search_title: "Aide alimentaire à Genève : comment ne plus en avoir besoin"
 status: ready
 summary: >-
   Aujourd’hui, plus de 17 000 personnes dépendent chaque semaine de l’aide alimentaire à Genève, l’une

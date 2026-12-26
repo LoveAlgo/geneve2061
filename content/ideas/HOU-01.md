@@ -1,6 +1,7 @@
 ---
 id: HOU-01
 title: Living where you thrive
+search_title: "Geneva housing shortage: causes and solutions"
 theme: HOU
 readiness: front
 status: ready

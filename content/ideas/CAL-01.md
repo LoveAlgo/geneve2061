@@ -1,6 +1,7 @@
 ---
 id: CAL-01
 title: Quiet streets
+search_title: "Road noise in Geneva: how to reduce it"
 theme: CAL
 readiness: will
 status: ready

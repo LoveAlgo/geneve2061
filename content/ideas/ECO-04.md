@@ -1,6 +1,7 @@
 ---
 id: ECO-04
 title: A basic income for everyone
+search_title: "Basic income in Switzerland: votes, trials and what next"
 theme: ECO
 readiness: will
 status: ready

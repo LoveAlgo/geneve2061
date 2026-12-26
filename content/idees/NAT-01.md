@@ -1,6 +1,7 @@
 ---
 id: NAT-01
 title: Trois arbres visibles de chaque fenêtre
+search_title: "Arbres à Genève : objectif 30 % de canopée, et au-delà"
 status: ready
 summary: >-
   Aujourd’hui, le canton veut faire passer la canopée de son aire urbaine de 23 % à 30 % d’ici 2070. En

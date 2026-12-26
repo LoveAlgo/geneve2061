@@ -1,6 +1,7 @@
 ---
 id: POP-07
 title: A city that stops growing
+search_title: "Geneva’s population in 2050: how much growth?"
 theme: POP
 readiness: will
 status: ready

@@ -1,6 +1,7 @@
 ---
 id: WAS-02
 title: Every plastic collected, and made into something beautiful
+search_title: "Plastic recycling in Geneva: what happens to our waste?"
 theme: WAS
 readiness: will
 status: ready
