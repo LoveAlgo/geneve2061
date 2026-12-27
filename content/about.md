@@ -29,7 +29,7 @@ Every idea has the same structure: what Geneva looks like in 2061; one measured 
 
 Most of Geneva 2061 is a bridge to build, not a leap of faith. Each idea is placed on one of four bridges, depending on how much of the way already exists.
 
-[[bridge-diagram]]
+\[\[bridge-diagram\]\]
 
 Before you dismiss any of these ideas as impossible, look back 34 years. In 1993, CERN, here in Geneva, put the World Wide Web into the public domain, and hardly anyone imagined how much it would change our lives. We now have the same 34 years ahead of us, and a powerful new ally in artificial intelligence to help find the solutions that are still missing. And most ideas on this site need no invention at all: only a decision. “Impossible” often just means “not yet”.
 
@@ -60,3 +60,7 @@ I use AI as an assistant to research, check sources, draft and translate. The vi
 - **Diploma of Sustainable Living**, University of Tasmania (2021)
 - **Architecture**, one year of study, University of Notre Dame Australia, Fremantle (2021)
 - **Certificate IV in Residential Drafting**, South Regional TAFE, Western Australia (2023)
+
+# Contact
+
+Do you have constructive feedback, or an idea that could be added to this site? I'd love to hear from you: \[[contact@geneve2061.ch](mailto:contact@geneve2061.ch)\]([mailto:contact@geneve2061.ch](mailto:contact@geneve2061.ch)). I read all messages.

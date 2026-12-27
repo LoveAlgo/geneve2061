@@ -1,6 +1,6 @@
 ---
 title: Disclaimer and privacy
-updated: 30 October 2026
+updated: 26 December 2026
 ---
 ## About this site
 
@@ -36,4 +36,4 @@ This page may be updated at any time. The date at the top shows the latest versi
 
 ## Contact
 
-For any question about this page or your data, write to [henrik@thegrooters.com](mailto:henrik@thegrooters.com).
+For any question about this page or your data, [write to me.](mailto:contact@geneve2061.ch)
