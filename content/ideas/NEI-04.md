@@ -2,7 +2,7 @@
 id: NEI-04
 title: Lively front, quiet back
 theme: NEI
-readiness: scale
+readiness: eng
 status: ready
 summary: >-
   Busy roads cut through many neighbourhoods, and visitors wander through residents’ streets. In 2061,

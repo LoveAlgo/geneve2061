@@ -2,7 +2,7 @@
 id: NEI-01
 title: A mosaic of neighbourhoods
 theme: NEI
-readiness: scale
+readiness: eng
 status: ready
 summary: >-
   Many parts of Geneva look and feel much the same, so people choose a home by price and commute rather
