@@ -77,8 +77,8 @@ en:
   side_compare_text: Where Geneva 2061 agrees with Grand Genève 2050 and the canton’s Plan directeur, and where it differs.
   side_compare_link: Compare the visions
   side_progress_title: The site so far
-  side_progress_ideas: ideas published
-  side_progress_themes: "themes started, out of {n}"
+  side_progress_ideas: ideas published in
+  side_progress_themes: themes
   side_progress_by: "How far along they are:"
   side_levels_title: How far along
   side_levels_text: Each idea is placed on one of four bridges, depending on how much of the way already exists.
@@ -190,8 +190,8 @@ fr:
   side_compare_text: Ce que Genève 2061 partage avec le Grand Genève 2050 et le Plan directeur du canton, et ce qui les sépare.
   side_compare_link: Comparer les visions
   side_progress_title: Le site à ce jour
-  side_progress_ideas: idées publiées
-  side_progress_themes: "thèmes entamés sur {n}"
+  side_progress_ideas: idées publiées dans
+  side_progress_themes: thèmes
   side_progress_by: "Où elles en sont :"
   side_levels_title: Où en sommes-nous ?
   side_levels_text: Chaque idée est placée sur l’un des quatre ponts, selon la part du chemin qui existe déjà.
