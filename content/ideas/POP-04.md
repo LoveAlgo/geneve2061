@@ -33,7 +33,7 @@ quote_text: >-
   The best way to understand this stage is to imagine elders in an Indigenous community. All kinds of
   people go to them for advice on relationships, career paths, conflict resolution, community organisation,
   etc.
-quote_cite: Grooters Book 3, Part 46 “Play” (to be published in 2027)
+quote_cite: Grooters Book 3, Part 46 “Play”
 today_headline: The City of Geneva is surveying 10,000 older residents about their loneliness
 today_detail: >-
   At the end of 2025, 34,369 people aged 65 or over lived in the City of Geneva, 16.3% of its population.

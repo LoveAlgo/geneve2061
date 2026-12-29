@@ -17,7 +17,7 @@ vision: >-
 quote_text: >-
   Sa seule piste était Tolède ; il embarqua donc à bord d’un dirigeable et s’y rendit sept jours avant la
   date à laquelle elle avait prévu son inversion.
-quote_cite: Grooters, Livre 3, Épilogue « 2048 » (à paraître en 2027)
+quote_cite: Grooters, Livre 3, Épilogue « 2048 »
 today_headline: >-
   Paris est à un peu plus de trois heures en train, et pourtant c’est encore la quatrième destination la plus
   fréquentée de l’aéroport de Genève

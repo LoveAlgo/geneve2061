@@ -99,7 +99,7 @@ questions:
 view: |-
   Viktor Schauberger a étudié avec soin le parcours de l’eau qui descend des montagnes, et il a découvert que la clé était dans le mouvement et la rotation de l’eau. Je n’ai pas étudié ses travaux en détail, mais j’encourage les chercheurs et les ingénieurs spécialisés dans l’eau à le faire.
 
-  Les scientifiques français à bord de l’Espérance, en route pour l’Australie en 1791, connaissaient déjà le truc : ils secouaient vigoureusement l’eau croupie du bord avant de la boire. Dans le troisième livre Grooters, encore à paraître, Sarika rappelle à Webbo que l’eau qui stagne commence à puer. Nous sommes faits de 60 à 70 % d’eau : voilà peut-être une raison de plus de rester en mouvement.
+  Les scientifiques français à bord de l’Espérance, en route pour l’Australie en 1791, connaissaient déjà le truc : ils secouaient vigoureusement l’eau croupie du bord avant de la boire. Dans le troisième livre Grooters, Sarika rappelle à Webbo que l’eau qui stagne commence à puer. Nous sommes faits de 60 à 70 % d’eau : voilà peut-être une raison de plus de rester en mouvement.
 
   Je suis conscient que certaines affirmations de Schauberger n’ont pas résisté à l’examen. C’est normal pour un pionnier. L’important est de tester ses idées, au lieu de les ignorer parce qu’il était forestier et non professeur.
 sources:

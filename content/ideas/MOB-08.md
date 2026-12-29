@@ -29,7 +29,7 @@ vision: >-
 quote_text: >-
   His only lead was Toledo, so he boarded an airship and flew there seven days
   before the date of her planned reversal.
-quote_cite: Grooters Book 3, Epilogue “2048” (to be published in 2027)
+quote_cite: Grooters Book 3, Epilogue “2048”
 today_headline: >-
   Paris is just over three hours away by train, yet it is still the
   fourth-busiest destination at Geneva Airport

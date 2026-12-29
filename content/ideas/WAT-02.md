@@ -104,7 +104,7 @@ questions:
 view: |-
   Viktor Schauberger carefully studied the course water takes when it runs down mountains, and found that the key was in the movement and the spinning of the water. I haven’t studied his work in detail, but I encourage water researchers and engineers to do so.
 
-  The French scientists aboard the Espérance, sailing to Australia in 1791, already knew the trick: they shook the stale water on board vigorously before they drank it. In the third Grooters book, still to be published, Sarika reminds Webbo that water starts to stink when it stagnates. We are made of 60 to 70% water, so perhaps this is one more reason to keep moving.
+  The French scientists aboard the Espérance, sailing to Australia in 1791, already knew the trick: they shook the stale water on board vigorously before they drank it. In the third Grooters book, Sarika reminds Webbo that water starts to stink when it stagnates. We are made of 60 to 70% water, so perhaps this is one more reason to keep moving.
 
   I am aware that some of Schauberger’s claims have not held up. That is normal for a pioneer. What matters is that we test his ideas instead of ignoring them because he was a forester and not a professor.
 sensitive: false

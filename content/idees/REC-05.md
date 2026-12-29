@@ -18,7 +18,7 @@ vision: >-
 quote_text: >-
   Tu investis dans de grands projets de recherche qui n’auraient pas trouvé d’argent ailleurs, non ? Parce
   que les meilleurs projets ont peu de chances de trouver leur place dans des environnements bureaucratiques.
-quote_cite: Grooters, Livre 3, Partie 47 « Repact » (à paraître en 2027)
+quote_cite: Grooters, Livre 3, Partie 47 « Repact »
 today_headline: >-
   Pour obtenir de l’argent public pour la recherche en Suisse, il faut un employeur
 today_detail: >-

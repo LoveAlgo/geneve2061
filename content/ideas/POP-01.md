@@ -34,7 +34,7 @@ vision: >-
 quote_text: >-
   And like in a video game, a person cannot properly access the next stage until he or she has addressed
   a certain development task, until he or she has solved a kind of life conflict.
-quote_cite: Grooters Book 3, Part 46 “Play” (to be published in 2027)
+quote_cite: Grooters Book 3, Part 46 “Play”
 today_headline: >-
   Genevans have fewer children and live longer: 1.22 children per woman, and one person in four over 65
   by 2050

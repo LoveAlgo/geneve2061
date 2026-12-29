@@ -21,7 +21,7 @@ vision: >-
 quote_text: >-
   Merci de m’avoir raconté tout ça. Oui, la jalousie est très liée à des besoins non comblés, ou perçus
   comme non comblés.
-quote_cite: Grooters, Livre 3, Partie 44 « Compersion » (à paraître en 2027)
+quote_cite: Grooters, Livre 3, Partie 44 « Compersion »
 today_headline: >-
   Le Grand Conseil genevois a demandé en juin 2026 d’enseigner la régulation des émotions à l’école primaire,
   mais la Maturité n’évalue toujours aucune compétence émotionnelle

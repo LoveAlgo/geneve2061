@@ -30,7 +30,7 @@ vision: >-
   teenagers as partners: they help run the neighbourhood, and their ideas are taken seriously.
 quote_text: >-
   For example, Party Play doesn’t need to involve drugs, and one can still evolve in a healthy way.
-quote_cite: Grooters Book 3, Part 46 “Play” (to be published in 2027)
+quote_cite: Grooters Book 3, Part 46 “Play”
 today_headline: >-
   Only one 15-year-old girl in three in Switzerland is very satisfied with her life
 today_detail: >-

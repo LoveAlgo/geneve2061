@@ -24,7 +24,7 @@ quote_text: >-
   Et comme dans un jeu vidéo, une personne ne peut pas vraiment accéder à l’étape suivante tant qu’elle
   n’a pas accompli une certaine tâche de développement, tant qu’elle n’a pas résolu une sorte de conflit
   de vie.
-quote_cite: Grooters, Livre 3, Partie 46 « Play » (à paraître en 2027)
+quote_cite: Grooters, Livre 3, Partie 46 « Play »
 today_headline: >-
   Les Genevois ont moins d’enfants et vivent plus longtemps : 1,22 enfant par femme, et une personne sur
   quatre aura plus de 65 ans en 2050

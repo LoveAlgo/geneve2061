@@ -88,7 +88,7 @@ questions:
 - Which of the 80 needs are most often unmet in people who cause harm?
 - Should circles be open to people who have not been reported to the police?
 view: |-
-  As the monk explains to Verity in the third Grooters book, still to be published: whenever there is a problem in a society, any problem, it is because one or several of the needs on the list of universal human needs have not been met. The list is like the checklist of a mechanic: when a machine doesn’t work, you go through it until you find what went wrong. The list of about 80 universal human needs that I use comes from Jane Marantz Connor and Dian Killian’s book Connecting Across Differences (2012, p. 368), which builds on the Needs Inventory of the Center for Nonviolent Communication.
+  As the monk explains to Verity in the third Grooters book: whenever there is a problem in a society, any problem, it is because one or several of the needs on the list of universal human needs have not been met. The list is like the checklist of a mechanic: when a machine doesn’t work, you go through it until you find what went wrong. The list of about 80 universal human needs that I use comes from Jane Marantz Connor and Dian Killian’s book Connecting Across Differences (2012, p. 368), which builds on the Needs Inventory of the Center for Nonviolent Communication.
 
   A good understanding of universal needs makes empathy easier, and empathy is a very important ingredient for avoiding or resolving a conflict.
 

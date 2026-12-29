@@ -21,7 +21,7 @@ vision: >-
 quote_text: >-
   Par exemple, le jeu de la fête n’a pas besoin d’impliquer des drogues, et on peut quand même évoluer
   sainement.
-quote_cite: Grooters, Livre 3, Partie 46 « Play » (à paraître en 2027)
+quote_cite: Grooters, Livre 3, Partie 46 « Play »
 today_headline: >-
   Seule une jeune fille de 15 ans sur trois en Suisse est très satisfaite de sa vie
 today_detail: >-

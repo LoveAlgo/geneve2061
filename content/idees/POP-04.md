@@ -21,7 +21,7 @@ quote_text: >-
   La meilleure façon de comprendre cette étape est d’imaginer les aînés dans une communauté autochtone.
   Toutes sortes de gens viennent leur demander conseil sur les relations, les parcours professionnels,
   la résolution de conflits, l’organisation de la communauté, etc.
-quote_cite: Grooters, Livre 3, Partie 46 « Play » (à paraître en 2027)
+quote_cite: Grooters, Livre 3, Partie 46 « Play »
 today_headline: La Ville de Genève interroge 10 000 aînés sur leur solitude
 today_detail: >-
   À fin 2025, 34 369 personnes de 65 ans ou plus vivaient en Ville de Genève, soit 16,3 % de sa population.

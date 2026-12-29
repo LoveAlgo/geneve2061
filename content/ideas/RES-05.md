@@ -29,7 +29,7 @@ vision: >-
 quote_text: >-
   You invest in great research projects that would not have found money elsewhere, don’t you? Because
   the best projects are unlikely to fit in bureaucratic environments.
-quote_cite: Grooters Book 3, Part 47 “Repact” (to be published in 2027)
+quote_cite: Grooters Book 3, Part 47 “Repact”
 today_headline: To receive public research money in Switzerland, you need an employer
 today_detail: >-
   The Swiss National Science Foundation’s largest scheme, Project Funding, generally requires applicants

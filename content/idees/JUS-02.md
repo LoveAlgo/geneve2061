@@ -84,7 +84,7 @@ questions:
 - >-
   Les cercles doivent-ils être ouverts aux personnes qui n’ont pas été signalées à la police ?
 view: |-
-  Comme le moine l’explique à Verity dans le troisième livre des Grooters, pas encore publié : chaque fois qu’il y a un problème dans une société, quel qu’il soit, c’est qu’un ou plusieurs des besoins de la liste des besoins humains universels n’ont pas été satisfaits. Cette liste est comme la liste de contrôle d’un mécanicien : quand une machine ne fonctionne pas, on la parcourt jusqu’à trouver ce qui ne va pas. La liste d’environ 80 besoins humains universels que j’utilise vient du livre de Jane Marantz Connor et Dian Killian, Connecting Across Differences (2012, p. 368), qui s’appuie sur l’inventaire des besoins du Center for Nonviolent Communication.
+  Comme le moine l’explique à Verity dans le troisième livre des Grooters : chaque fois qu’il y a un problème dans une société, quel qu’il soit, c’est qu’un ou plusieurs des besoins de la liste des besoins humains universels n’ont pas été satisfaits. Cette liste est comme la liste de contrôle d’un mécanicien : quand une machine ne fonctionne pas, on la parcourt jusqu’à trouver ce qui ne va pas. La liste d’environ 80 besoins humains universels que j’utilise vient du livre de Jane Marantz Connor et Dian Killian, Connecting Across Differences (2012, p. 368), qui s’appuie sur l’inventaire des besoins du Center for Nonviolent Communication.
 
   Une bonne compréhension des besoins universels facilite l’empathie, un ingrédient très important pour éviter ou résoudre un conflit.
 
