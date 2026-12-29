@@ -63,4 +63,4 @@ I use AI as an assistant to research, check sources, draft and translate. The vi
 
 # Contact
 
-Do you have constructive feedback, or an idea that could be added to this site? I'd love to hear from you: \[[contact@geneve2061.ch](mailto:contact@geneve2061.ch)\]([mailto:contact@geneve2061.ch](mailto:contact@geneve2061.ch)). I read all messages.
+Do you have constructive feedback, or an idea that could be added to this site? I'd love to hear from you: [contact@geneve2061.ch](mailto:contact@geneve2061.ch). I read all messages.
