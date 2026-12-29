@@ -63,4 +63,4 @@ J’utilise l’IA comme assistante pour faire des recherches, vérifier les sou
 
 # Contact
 
-Vous avez une remarque constructive, ou une idée à ajouter à ce site ? Écrivez-moi : \[[contact@geneve2061.ch](mailto:contact@geneve2061.ch)\]([mailto:contact@geneve2061.ch](mailto:contact@geneve2061.ch)). Je lis tous les messages.
+Vous avez une remarque constructive, ou une idée à ajouter à ce site ? Écrivez-moi : [contact@geneve2061.ch](mailto:contact@geneve2061.ch). Je lis tous les messages.
