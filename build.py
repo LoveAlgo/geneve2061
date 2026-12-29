@@ -482,14 +482,15 @@ def main():
             t=ui[lang], readiness_levels=[readiness[lang][l["code"]] for l in levels])
         html = re.sub(r"<p>\s*\[\[bridge-diagram\]\]\s*</p>|\[\[bridge-diagram\]\]", lambda m: bridge, md(body))
         photo = author_photo(meta, load_front_matter(about_src["en"])[0], "../" * depth, about_src[lang])
-        html = re.sub(r"</h1>", lambda m: "</h1>" + photo, html, count=1)  # under "About the author"
+        anchor = "auteur" if lang == "fr" else "author"  # so that links can point to "About the author"
+        html = re.sub(r"<h1>(.*?)</h1>", lambda m: f'<h1 id="{anchor}">{m.group(1)}</h1>' + photo, html, count=1)
         write(lang, page_path(lang, "about"), "about.html", page_path(other, "about"), nav="about",
               page_title=meta.get("title", ui[lang]["nav_about"]), source=about_src[lang],
               description=describe(first_paragraph(body)), about={"title": meta.get("title", ""), "html": html})
         meta, body = load_front_matter(grooters_src[lang])
         if lang == "fr":
             meta, body = typo_all(meta), fr_typo(body)
-        meta["html"] = md(body)
+        meta["html"] = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', md(body))
         write(lang, page_path(lang, "grooters"), "grooters.html", page_path(other, "grooters"), nav="grooters",
               page_title=meta.get("title", "Grooters"), source=grooters_src[lang],
               description=describe(first_paragraph(body)), page=meta)

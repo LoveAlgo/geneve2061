@@ -3,7 +3,7 @@ title: À propos de Genève 2061
 ---
 Genève 2061 part d’une image de l’avenir et remonte jusqu’à aujourd’hui. Les urbanistes appellent cela le *backcasting* ; dans les Grooters, Léo l’appelle la créativité inversée.
 
-Genève 2061 est une vision de [Henrik Hillerström](https://www.henrikhillerstrom.com/), fondée sur la série des Grooters, des études d’urbanisme et vingt ans de recherche indépendante. L’image vient de la balade de Verity dans Genève, dans le premier livre des Grooters, et chaque idée qui la sous-tend est confrontée à deux choses : la situation actuelle de Genève, et ce que d’autres villes ont déjà réalisé. Genève 2061 se veut cohérente avec une vision pour toute la planète, et non isolée.
+Genève 2061 est une vision de [Henrik Hillerström](#auteur), fondée sur la série des Grooters, des études d’urbanisme et vingt ans de recherche indépendante. L’image vient de la balade de Verity dans Genève, dans le premier livre des Grooters, et chaque idée qui la sous-tend est confrontée à deux choses : la situation actuelle de Genève, et ce que d’autres villes ont déjà réalisé. Genève 2061 se veut cohérente avec une vision pour toute la planète, et non isolée.
 
 ## Pourquoi 2061 ?
 
@@ -17,7 +17,7 @@ Genève 2061 est une vision de [Henrik Hillerström](https://www.henrikhillerstr
 >
 > — Bien sûr ! s’exclamèrent tous les Grooters simultanément.
 >
-> Grooters Livre 1, « Sauna et Fondue »
+> [Grooters](../grooters/) Livre 1, « Sauna et Fondue »
 
 Lu à l’envers, 2061 devient 1602 : l’année de l’Escalade, quand Genève repoussa l’attaque surprise nocturne des troupes du duc de Savoie et préserva son indépendance de ville réformée. Les Genevois la célèbrent encore chaque année en décembre.
 

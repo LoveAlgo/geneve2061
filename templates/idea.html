@@ -25,7 +25,7 @@
 {% else %}
   <h2 id="s-vision" style="margin-top:0">{{ t.h_vision }}</h2>
   <p class="vision">{{ lk(e.vision) }}</p>
-  {% if e.quote_text %}<blockquote class="quote">{{ e.quote_text }}<cite>{{ e.quote_cite }}</cite></blockquote>{% endif %}
+  {% if e.quote_text %}<blockquote class="quote">{{ e.quote_text }}<cite>{{ e.quote_cite|e|replace('Grooters', ('<a href="' ~ base ~ 'grooters/">Grooters</a>')|safe, 1) }}</cite></blockquote>{% endif %}
 
   <h2 id="s-today">{{ t.h_today }}</h2>
   <div class="now">
