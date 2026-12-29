@@ -1,6 +1,5 @@
 {% extends "base.html" %}
 {% from "macros.html" import badge, needs_block with context %}
-{% import "side.html" as side with context %}
 {% block main %}
 {# Previous / next idea within the same theme, with Themes / theme in the middle #}
 {% macro idea_nav() %}
@@ -110,9 +109,10 @@
     <dd><a href="{{ theme_url(e.theme) }}">{{ theme.name }}</a></dd>
     <dt>{{ t.side_glance_far }}</dt>
     <dd>{{ badge(e.readiness) }}<br><span class="card-note">{{ t.side_glance_missing }} {{ readiness[e.readiness].missing }}</span></dd>
+    {% if e.needs %}<dt>{{ t.h_needs }}</dt>
+    <dd>{% for n in e.needs %}<a href="{{ need_url(n) }}">{{ need_name(n) }}</a>{{ ', ' if not loop.last }}{% endfor %}</dd>{% endif %}
     {% if e.also_relevant %}<dt>{{ t.side_glance_also }}</dt>
     <dd>{% for c in e.also_relevant %}<a href="{{ theme_url(c) }}">{{ tkey[c].name }}</a>{{ ', ' if not loop.last }}{% endfor %}</dd>{% endif %}
   </dl>
 </section>
-{{ side.download() }}
 {% endblock %}

@@ -75,8 +75,8 @@
 </div>
 </main>
 <footer>
-  <p>{{ site.copyright }}</p>
-    <p>{{ site.footer|e|replace('Henrik Hillerström', '<a href="https://www.henrikhillerstrom.com">Henrik Hillerström</a>'|safe) }}</p>
+  <p>{{ site.copyright|e|replace('Henrik Hillerström', '<a href="https://www.henrikhillerstrom.com">Henrik Hillerström</a>'|safe) }}</p>
+  {% if site.footer %}<p>{{ site.footer }}</p>{% endif %}
   <p><a href="{{ base }}{{ 'mentions-legales' if lang == 'fr' else 'disclaimer' }}/"{% if nav == 'disclaimer' %} aria-current="page"{% endif %}>{{ t.footer_disclaimer }}</a></p>
 </footer>
 </body>

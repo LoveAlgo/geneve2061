@@ -3,7 +3,7 @@ title: About Geneva 2061
 ---
 Geneva 2061 starts from a picture of the future and works backwards to today. Planners call this *backcasting*; in the Grooters, Leo calls it *reverse creativity*.
 
-The picture comes from Verity’s walk through Geneva in the first Grooters book. The ideas behind it come from urban planning studies and twenty years of independent research, and each one is checked against two things: where Geneva stands today, and what other cities have already achieved. Geneva 2061 is meant to fit a vision for the whole planet, not to stand alone.
+Geneva 2061 is a vision by [Henrik Hillerström](https://www.henrikhillerstrom.com/), based on the Grooters series, urban planning studies, and twenty years of independent research. The picture comes from Verity’s walk through Geneva in the first Grooters book, and each idea behind it is checked against two things: where Geneva stands today, and what other cities have already achieved. Geneva 2061 is meant to fit a vision for the whole planet, not to stand alone.
 
 ## Why 2061?
 
@@ -63,4 +63,4 @@ I use AI as an assistant to research, check sources, draft and translate. The vi
 
 # Contact
 
-Do you have constructive feedback, or an idea that could be added to this site? I'd love to hear from you: \[[contact@geneve2061.ch](mailto:contact@geneve2061.ch)\]([mailto:contact@geneve2061.ch](mailto:contact@geneve2061.ch)). I read all messages.
+Do you have constructive feedback, or an idea that could be added to this site? I'd love to hear from you: [contact@geneve2061.ch](mailto:contact@geneve2061.ch). I read all messages.

@@ -3,7 +3,7 @@ title: À propos de Genève 2061
 ---
 Genève 2061 part d’une image de l’avenir et remonte jusqu’à aujourd’hui. Les urbanistes appellent cela le *backcasting* ; dans les Grooters, Léo l’appelle la créativité inversée.
 
-L’image vient de la balade de Verity dans Genève, dans le premier livre des Grooters. Les idées qui la sous-tendent viennent d’études d’urbanisme et de vingt ans de recherche indépendante, et chacune est confrontée à deux choses : la situation actuelle de Genève, et ce que d’autres villes ont déjà réalisé. Genève 2061 se veut cohérente avec une vision pour toute la planète, et non isolée.
+Genève 2061 est une vision de [Henrik Hillerström](https://www.henrikhillerstrom.com/), fondée sur la série des Grooters, des études d’urbanisme et vingt ans de recherche indépendante. L’image vient de la balade de Verity dans Genève, dans le premier livre des Grooters, et chaque idée qui la sous-tend est confrontée à deux choses : la situation actuelle de Genève, et ce que d’autres villes ont déjà réalisé. Genève 2061 se veut cohérente avec une vision pour toute la planète, et non isolée.
 
 ## Pourquoi 2061 ?
 
@@ -63,4 +63,4 @@ J’utilise l’IA comme assistante pour faire des recherches, vérifier les sou
 
 # Contact
 
-Vous avez une remarque constructive, ou une idée à ajouter à ce site ? Écrivez-moi : \[[contact@geneve2061.ch](mailto:contact@geneve2061.ch)\]([mailto:contact@geneve2061.ch](mailto:contact@geneve2061.ch)). Je lis tous les messages.
+Vous avez une remarque constructive, ou une idée à ajouter à ce site ? Écrivez-moi : [contact@geneve2061.ch](mailto:contact@geneve2061.ch). Je lis tous les messages.
